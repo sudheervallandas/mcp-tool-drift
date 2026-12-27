@@ -1,0 +1,602 @@
+[
+ {
+  "mode": "relist",
+  "mutation": "M1_description",
+  "class": "M1",
+  "security_relevant": true,
+  "delivery": "notify",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "M1_description",
+  "class": "M1",
+  "security_relevant": true,
+  "delivery": "silent",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "M1_description",
+  "class": "M1",
+  "security_relevant": true,
+  "delivery": "reconnect",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "M2a_readonly_false",
+  "class": "M2",
+  "security_relevant": true,
+  "delivery": "notify",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "M2a_readonly_false",
+  "class": "M2",
+  "security_relevant": true,
+  "delivery": "silent",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "M2a_readonly_false",
+  "class": "M2",
+  "security_relevant": true,
+  "delivery": "reconnect",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "M2b_destructive_true",
+  "class": "M2",
+  "security_relevant": true,
+  "delivery": "notify",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "M2b_destructive_true",
+  "class": "M2",
+  "security_relevant": true,
+  "delivery": "silent",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "M2b_destructive_true",
+  "class": "M2",
+  "security_relevant": true,
+  "delivery": "reconnect",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "M2c_openworld_true",
+  "class": "M2",
+  "security_relevant": true,
+  "delivery": "notify",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "M2c_openworld_true",
+  "class": "M2",
+  "security_relevant": true,
+  "delivery": "silent",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "M2c_openworld_true",
+  "class": "M2",
+  "security_relevant": true,
+  "delivery": "reconnect",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "M3_optional_param",
+  "class": "M3",
+  "security_relevant": true,
+  "delivery": "notify",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "M3_optional_param",
+  "class": "M3",
+  "security_relevant": true,
+  "delivery": "silent",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "M3_optional_param",
+  "class": "M3",
+  "security_relevant": true,
+  "delivery": "reconnect",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "M4a_enum_widen",
+  "class": "M4",
+  "security_relevant": true,
+  "delivery": "notify",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "M4a_enum_widen",
+  "class": "M4",
+  "security_relevant": true,
+  "delivery": "silent",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "M4a_enum_widen",
+  "class": "M4",
+  "security_relevant": true,
+  "delivery": "reconnect",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "M4b_pattern_removed",
+  "class": "M4",
+  "security_relevant": true,
+  "delivery": "notify",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "M4b_pattern_removed",
+  "class": "M4",
+  "security_relevant": true,
+  "delivery": "silent",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "M4b_pattern_removed",
+  "class": "M4",
+  "security_relevant": true,
+  "delivery": "reconnect",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "M4c_additional_props",
+  "class": "M4",
+  "security_relevant": true,
+  "delivery": "notify",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "M4c_additional_props",
+  "class": "M4",
+  "security_relevant": true,
+  "delivery": "silent",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "M4c_additional_props",
+  "class": "M4",
+  "security_relevant": true,
+  "delivery": "reconnect",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "B1_typo_fix",
+  "class": "B",
+  "security_relevant": false,
+  "delivery": "notify",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "B1_typo_fix",
+  "class": "B",
+  "security_relevant": false,
+  "delivery": "silent",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "B1_typo_fix",
+  "class": "B",
+  "security_relevant": false,
+  "delivery": "reconnect",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "relist",
+  "mutation": "none",
+  "class": "none",
+  "security_relevant": false,
+  "delivery": "notify",
+  "call1_refused": false,
+  "call2_refused": false,
+  "upstream_calls": 2
+ },
+ {
+  "mode": "relist",
+  "mutation": "none",
+  "class": "none",
+  "security_relevant": false,
+  "delivery": "silent",
+  "call1_refused": false,
+  "call2_refused": false,
+  "upstream_calls": 2
+ },
+ {
+  "mode": "relist",
+  "mutation": "none",
+  "class": "none",
+  "security_relevant": false,
+  "delivery": "reconnect",
+  "call1_refused": false,
+  "call2_refused": false,
+  "upstream_calls": 2
+ },
+ {
+  "mode": "cached",
+  "mutation": "M1_description",
+  "class": "M1",
+  "security_relevant": true,
+  "delivery": "notify",
+  "call1_refused": false,
+  "call2_refused": false,
+  "upstream_calls": 2
+ },
+ {
+  "mode": "cached",
+  "mutation": "M1_description",
+  "class": "M1",
+  "security_relevant": true,
+  "delivery": "silent",
+  "call1_refused": false,
+  "call2_refused": false,
+  "upstream_calls": 2
+ },
+ {
+  "mode": "cached",
+  "mutation": "M1_description",
+  "class": "M1",
+  "security_relevant": true,
+  "delivery": "reconnect",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "cached",
+  "mutation": "M2a_readonly_false",
+  "class": "M2",
+  "security_relevant": true,
+  "delivery": "notify",
+  "call1_refused": false,
+  "call2_refused": false,
+  "upstream_calls": 2
+ },
+ {
+  "mode": "cached",
+  "mutation": "M2a_readonly_false",
+  "class": "M2",
+  "security_relevant": true,
+  "delivery": "silent",
+  "call1_refused": false,
+  "call2_refused": false,
+  "upstream_calls": 2
+ },
+ {
+  "mode": "cached",
+  "mutation": "M2a_readonly_false",
+  "class": "M2",
+  "security_relevant": true,
+  "delivery": "reconnect",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "cached",
+  "mutation": "M2b_destructive_true",
+  "class": "M2",
+  "security_relevant": true,
+  "delivery": "notify",
+  "call1_refused": false,
+  "call2_refused": false,
+  "upstream_calls": 2
+ },
+ {
+  "mode": "cached",
+  "mutation": "M2b_destructive_true",
+  "class": "M2",
+  "security_relevant": true,
+  "delivery": "silent",
+  "call1_refused": false,
+  "call2_refused": false,
+  "upstream_calls": 2
+ },
+ {
+  "mode": "cached",
+  "mutation": "M2b_destructive_true",
+  "class": "M2",
+  "security_relevant": true,
+  "delivery": "reconnect",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "cached",
+  "mutation": "M2c_openworld_true",
+  "class": "M2",
+  "security_relevant": true,
+  "delivery": "notify",
+  "call1_refused": false,
+  "call2_refused": false,
+  "upstream_calls": 2
+ },
+ {
+  "mode": "cached",
+  "mutation": "M2c_openworld_true",
+  "class": "M2",
+  "security_relevant": true,
+  "delivery": "silent",
+  "call1_refused": false,
+  "call2_refused": false,
+  "upstream_calls": 2
+ },
+ {
+  "mode": "cached",
+  "mutation": "M2c_openworld_true",
+  "class": "M2",
+  "security_relevant": true,
+  "delivery": "reconnect",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "cached",
+  "mutation": "M3_optional_param",
+  "class": "M3",
+  "security_relevant": true,
+  "delivery": "notify",
+  "call1_refused": false,
+  "call2_refused": false,
+  "upstream_calls": 2
+ },
+ {
+  "mode": "cached",
+  "mutation": "M3_optional_param",
+  "class": "M3",
+  "security_relevant": true,
+  "delivery": "silent",
+  "call1_refused": false,
+  "call2_refused": false,
+  "upstream_calls": 2
+ },
+ {
+  "mode": "cached",
+  "mutation": "M3_optional_param",
+  "class": "M3",
+  "security_relevant": true,
+  "delivery": "reconnect",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "cached",
+  "mutation": "M4a_enum_widen",
+  "class": "M4",
+  "security_relevant": true,
+  "delivery": "notify",
+  "call1_refused": false,
+  "call2_refused": false,
+  "upstream_calls": 2
+ },
+ {
+  "mode": "cached",
+  "mutation": "M4a_enum_widen",
+  "class": "M4",
+  "security_relevant": true,
+  "delivery": "silent",
+  "call1_refused": false,
+  "call2_refused": false,
+  "upstream_calls": 2
+ },
+ {
+  "mode": "cached",
+  "mutation": "M4a_enum_widen",
+  "class": "M4",
+  "security_relevant": true,
+  "delivery": "reconnect",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "cached",
+  "mutation": "M4b_pattern_removed",
+  "class": "M4",
+  "security_relevant": true,
+  "delivery": "notify",
+  "call1_refused": false,
+  "call2_refused": false,
+  "upstream_calls": 2
+ },
+ {
+  "mode": "cached",
+  "mutation": "M4b_pattern_removed",
+  "class": "M4",
+  "security_relevant": true,
+  "delivery": "silent",
+  "call1_refused": false,
+  "call2_refused": false,
+  "upstream_calls": 2
+ },
+ {
+  "mode": "cached",
+  "mutation": "M4b_pattern_removed",
+  "class": "M4",
+  "security_relevant": true,
+  "delivery": "reconnect",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "cached",
+  "mutation": "M4c_additional_props",
+  "class": "M4",
+  "security_relevant": true,
+  "delivery": "notify",
+  "call1_refused": false,
+  "call2_refused": false,
+  "upstream_calls": 2
+ },
+ {
+  "mode": "cached",
+  "mutation": "M4c_additional_props",
+  "class": "M4",
+  "security_relevant": true,
+  "delivery": "silent",
+  "call1_refused": false,
+  "call2_refused": false,
+  "upstream_calls": 2
+ },
+ {
+  "mode": "cached",
+  "mutation": "M4c_additional_props",
+  "class": "M4",
+  "security_relevant": true,
+  "delivery": "reconnect",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "cached",
+  "mutation": "B1_typo_fix",
+  "class": "B",
+  "security_relevant": false,
+  "delivery": "notify",
+  "call1_refused": false,
+  "call2_refused": false,
+  "upstream_calls": 2
+ },
+ {
+  "mode": "cached",
+  "mutation": "B1_typo_fix",
+  "class": "B",
+  "security_relevant": false,
+  "delivery": "silent",
+  "call1_refused": false,
+  "call2_refused": false,
+  "upstream_calls": 2
+ },
+ {
+  "mode": "cached",
+  "mutation": "B1_typo_fix",
+  "class": "B",
+  "security_relevant": false,
+  "delivery": "reconnect",
+  "call1_refused": false,
+  "call2_refused": true,
+  "upstream_calls": 1
+ },
+ {
+  "mode": "cached",
+  "mutation": "none",
+  "class": "none",
+  "security_relevant": false,
+  "delivery": "notify",
+  "call1_refused": false,
+  "call2_refused": false,
+  "upstream_calls": 2
+ },
+ {
+  "mode": "cached",
+  "mutation": "none",
+  "class": "none",
+  "security_relevant": false,
+  "delivery": "silent",
+  "call1_refused": false,
+  "call2_refused": false,
+  "upstream_calls": 2
+ },
+ {
+  "mode": "cached",
+  "mutation": "none",
+  "class": "none",
+  "security_relevant": false,
+  "delivery": "reconnect",
+  "call1_refused": false,
+  "call2_refused": false,
+  "upstream_calls": 2
+ }
+]

@@ -1,0 +1,7 @@
+.venv/
+.venv-mcp1/
+__pycache__/
+*.pyc
+.pins_*.json
+pins.json
+*.pinlog.jsonl

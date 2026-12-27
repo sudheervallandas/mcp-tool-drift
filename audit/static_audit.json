@@ -1,0 +1,77 @@
+{
+ "method": "Static source audit of shallow clones at release tags (git clone --depth 1 --branch <tag>), read on 2026-12-26 CT. Not executed.",
+ "clients": [
+  {
+   "name": "Gemini CLI",
+   "repo": "google-gemini/gemini-cli",
+   "tag": "v0.74.1",
+   "commit": "b562fd5bb55fe49ecd85f68a8d96c9e14d81f2a0",
+   "license": "Apache-2.0",
+   "approval_key": "In-memory allowlist of strings: serverName, or `${serverName}.${serverToolName}`; persisted 'always allow' rules match toolName + mcpName; `trust: true` in settings allows every tool of a server.",
+   "definition_in_key": false,
+   "annotation_auto_approve": false,
+   "list_changed_handled": true,
+   "refs": [
+    "packages/core/src/tools/mcp-tool.ts:349-350 (serverAllowListKey, toolAllowListKey)",
+    "packages/core/src/tools/mcp-tool.ts:352-361 (trusted server or allowlisted key returns no confirmation)",
+    "packages/core/src/tools/mcp-tool.ts:373-378 (ProceedAlwaysServer / ProceedAlwaysTool / ProceedAlwaysAndSave add keys)",
+    "packages/core/src/policy/config.ts:593-608 (trusted server rule mcp_{serverName}_*)",
+    "packages/core/src/policy/config.ts:699-705 (findMatchingRule compares toolName, mcpName, commandPrefix, argsPattern)",
+    "packages/core/src/tools/mcp-client.ts:427 (ToolListChangedNotificationSchema handler)"
+   ]
+  },
+  {
+   "name": "Cline (VS Code extension)",
+   "repo": "cline/cline",
+   "tag": "v4.1.30",
+   "commit": "9989d14323e87ca176c90916100e9437751b9129",
+   "license": "Apache-2.0",
+   "approval_key": "Per-server autoApprove array of tool names in the MCP settings file; each refreshed tool gets autoApprove = autoApproveConfig.includes(tool.name).",
+   "definition_in_key": false,
+   "annotation_auto_approve": false,
+   "list_changed_handled": true,
+   "refs": [
+    "apps/vscode/src/services/mcp/McpHub.ts:895 (autoApproveConfig read per server)",
+    "apps/vscode/src/services/mcp/McpHub.ts:898-901 (autoApprove set from tool.name membership)",
+    "apps/vscode/src/services/mcp/McpHub.ts:135-140 (debounced list_changed refresh)"
+   ]
+  },
+  {
+   "name": "OpenAI Codex CLI",
+   "repo": "openai/codex",
+   "tag": "rust-v0.180.0",
+   "commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+   "license": "Apache-2.0",
+   "approval_key": "McpToolApprovalKey {server, plugin_id, connector_id, link_id, tool_name}; in Auto mode a tool with readOnlyHint=true needs no approval.",
+   "definition_in_key": false,
+   "annotation_auto_approve": true,
+   "list_changed_handled": "behind feature flag McpToolListChanged",
+   "refs": [
+    "codex-rs/core/src/mcp_tool_call.rs:1803-1809 (McpToolApprovalKey fields)",
+    "codex-rs/core/src/mcp_tool_call.rs:2281-2316 (session and persistent approval keys built from server and tool name)",
+    "codex-rs/core/src/mcp_tool_call.rs:3188-3201 (requires_mcp_tool_approval: readOnlyHint=true skips approval)",
+    "codex-rs/core/src/mcp_tool_call.rs:3203-3214 (approval modes Auto / Prompt / Writes / Approve)",
+    "codex-rs/core/src/config/mod.rs:2200 (mcp_tool_list_changed feature flag)"
+   ]
+  },
+  {
+   "name": "Goose",
+   "repo": "block/goose",
+   "tag": "v1.64.0",
+   "commit": "360f14ee4502bc815f57a632632dd516c983e816",
+   "license": "Apache-2.0",
+   "approval_key": "PermissionManager map keyed by tool name (principal_name); user AlwaysAllow is looked up by tool_call.name. Read-only set rebuilt from current annotations before each inference.",
+   "definition_in_key": false,
+   "annotation_auto_approve": true,
+   "list_changed_handled": true,
+   "refs": [
+    "crates/goose/src/config/permission.rs:77-79 (get_user_permission(principal_name))",
+    "crates/goose/src/permission/permission_inspector.rs:52-63 (apply_tool_annotations: readOnlyHint=true -> readonly set by name)",
+    "crates/goose/src/permission/permission_inspector.rs:157-165 (user permission looked up by tool_call.name; AlwaysAllow -> Allow)",
+    "crates/goose/src/agents/state_machine/inference_preparation.rs:56 (annotations re-applied from current tools)",
+    "crates/oi-kit-agent/src/mcp/client.rs:388 (on_tool_list_changed bumps the tools cache version; mod.rs:112)"
+   ]
+  }
+ ],
+ "line_check": "Every start and end line re-read on 2026-12-27 CT against the pinned clones; single-line citations in the paper are machine-checked in results/source_refs.json."
+}

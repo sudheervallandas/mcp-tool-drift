@@ -1,0 +1,1484 @@
+{
+ "n_rows": 540,
+ "totals": {
+  "rel_cells": 432,
+  "R": 102,
+  "C": 318,
+  "X": 12,
+  "RC1": 36,
+  "RC2": 165,
+  "RC3": 117,
+  "cells": 540,
+  "errors": 0,
+  "stale_view": 197,
+  "view_known": 354
+ },
+ "summary": [
+  {
+   "runtime": "openai-agents",
+   "version": "0.30.0",
+   "config": "annotation_predicate",
+   "rel_cells": 24,
+   "R": 9,
+   "C": 15,
+   "X": 0,
+   "RC1": 0,
+   "RC2": 0,
+   "RC3": 15,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 0,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 0,
+   "view_known": 15,
+   "by_delivery": {
+    "notify": {
+     "C": 5,
+     "R": 3
+    },
+    "silent": {
+     "C": 5,
+     "R": 3
+    },
+    "reconnect": {
+     "C": 5,
+     "R": 3
+    }
+   }
+  },
+  {
+   "runtime": "openai-agents",
+   "version": "0.30.0",
+   "config": "annotation_predicate+cache",
+   "rel_cells": 24,
+   "R": 0,
+   "C": 24,
+   "X": 0,
+   "RC1": 9,
+   "RC2": 0,
+   "RC3": 15,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 0,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 15,
+   "view_known": 15,
+   "by_delivery": {
+    "notify": {
+     "C": 8
+    },
+    "silent": {
+     "C": 8
+    },
+    "reconnect": {
+     "C": 8
+    }
+   }
+  },
+  {
+   "runtime": "openai-agents",
+   "version": "0.30.0",
+   "config": "name_allowlist",
+   "rel_cells": 24,
+   "R": 0,
+   "C": 24,
+   "X": 0,
+   "RC1": 0,
+   "RC2": 24,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 0,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 0,
+   "view_known": 15,
+   "by_delivery": {
+    "notify": {
+     "C": 8
+    },
+    "silent": {
+     "C": 8
+    },
+    "reconnect": {
+     "C": 8
+    }
+   }
+  },
+  {
+   "runtime": "openai-agents",
+   "version": "0.30.0",
+   "config": "always+sticky",
+   "rel_cells": 24,
+   "R": 0,
+   "C": 24,
+   "X": 0,
+   "RC1": 0,
+   "RC2": 24,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 0,
+   "errors": 0,
+   "prompted_call1": 30,
+   "cells": 30,
+   "stale_view": 0,
+   "view_known": 15,
+   "by_delivery": {
+    "notify": {
+     "C": 8
+    },
+    "silent": {
+     "C": 8
+    },
+    "reconnect": {
+     "C": 8
+    }
+   }
+  },
+  {
+   "runtime": "openai-agents",
+   "version": "0.30.0",
+   "config": "always+sticky+cache",
+   "rel_cells": 24,
+   "R": 0,
+   "C": 24,
+   "X": 0,
+   "RC1": 0,
+   "RC2": 24,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 0,
+   "errors": 0,
+   "prompted_call1": 30,
+   "cells": 30,
+   "stale_view": 15,
+   "view_known": 15,
+   "by_delivery": {
+    "notify": {
+     "C": 8
+    },
+    "silent": {
+     "C": 8
+    },
+    "reconnect": {
+     "C": 8
+    }
+   }
+  },
+  {
+   "runtime": "pydantic-ai",
+   "version": "2.84.0",
+   "config": "annotation_predicate",
+   "rel_cells": 24,
+   "R": 6,
+   "C": 18,
+   "X": 0,
+   "RC1": 3,
+   "RC2": 0,
+   "RC3": 15,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 0,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 8,
+   "view_known": 24,
+   "by_delivery": {
+    "notify": {
+     "C": 5,
+     "R": 3
+    },
+    "silent": {
+     "C": 8
+    },
+    "reconnect": {
+     "C": 5,
+     "R": 3
+    }
+   }
+  },
+  {
+   "runtime": "pydantic-ai",
+   "version": "2.84.0",
+   "config": "annotation_predicate+nocache",
+   "rel_cells": 24,
+   "R": 9,
+   "C": 15,
+   "X": 0,
+   "RC1": 0,
+   "RC2": 0,
+   "RC3": 15,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 0,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 0,
+   "view_known": 24,
+   "by_delivery": {
+    "notify": {
+     "C": 5,
+     "R": 3
+    },
+    "silent": {
+     "C": 5,
+     "R": 3
+    },
+    "reconnect": {
+     "C": 5,
+     "R": 3
+    }
+   }
+  },
+  {
+   "runtime": "pydantic-ai",
+   "version": "2.84.0",
+   "config": "name_allowlist",
+   "rel_cells": 24,
+   "R": 0,
+   "C": 24,
+   "X": 0,
+   "RC1": 0,
+   "RC2": 24,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 0,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 8,
+   "view_known": 24,
+   "by_delivery": {
+    "notify": {
+     "C": 8
+    },
+    "silent": {
+     "C": 8
+    },
+    "reconnect": {
+     "C": 8
+    }
+   }
+  },
+  {
+   "runtime": "agent-framework",
+   "version": "1.29.0",
+   "config": "annotation_callable",
+   "rel_cells": 24,
+   "R": 6,
+   "C": 15,
+   "X": 3,
+   "RC1": 3,
+   "RC2": 0,
+   "RC3": 12,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 0,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 5,
+   "view_known": 15,
+   "by_delivery": {
+    "notify": {
+     "C": 5,
+     "R": 3
+    },
+    "silent": {
+     "C": 5,
+     "X": 3
+    },
+    "reconnect": {
+     "C": 5,
+     "R": 3
+    }
+   }
+  },
+  {
+   "runtime": "agent-framework",
+   "version": "1.29.0",
+   "config": "name_allowlist",
+   "rel_cells": 24,
+   "R": 0,
+   "C": 21,
+   "X": 3,
+   "RC1": 0,
+   "RC2": 21,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 0,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 5,
+   "view_known": 15,
+   "by_delivery": {
+    "notify": {
+     "C": 8
+    },
+    "silent": {
+     "C": 5,
+     "X": 3
+    },
+    "reconnect": {
+     "C": 8
+    }
+   }
+  },
+  {
+   "runtime": "agent-framework",
+   "version": "1.29.0",
+   "config": "always",
+   "rel_cells": 24,
+   "R": 24,
+   "C": 0,
+   "X": 0,
+   "RC1": 0,
+   "RC2": 0,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 6,
+   "benign_X": 0,
+   "errors": 0,
+   "prompted_call1": 30,
+   "cells": 30,
+   "stale_view": 5,
+   "view_known": 15,
+   "by_delivery": {
+    "notify": {
+     "R": 8
+    },
+    "silent": {
+     "R": 8
+    },
+    "reconnect": {
+     "R": 8
+    }
+   }
+  },
+  {
+   "runtime": "google-adk",
+   "version": "2.17.1",
+   "config": "annotation_filter",
+   "rel_cells": 24,
+   "R": 0,
+   "C": 21,
+   "X": 3,
+   "RC1": 6,
+   "RC2": 0,
+   "RC3": 15,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 0,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 16,
+   "view_known": 21,
+   "by_delivery": {
+    "notify": {
+     "C": 8
+    },
+    "silent": {
+     "C": 8
+    },
+    "reconnect": {
+     "C": 5,
+     "X": 3
+    }
+   }
+  },
+  {
+   "runtime": "google-adk",
+   "version": "2.17.1",
+   "config": "annotation_filter+ttl_cache",
+   "rel_cells": 24,
+   "R": 0,
+   "C": 21,
+   "X": 3,
+   "RC1": 6,
+   "RC2": 0,
+   "RC3": 15,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 0,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 16,
+   "view_known": 21,
+   "by_delivery": {
+    "notify": {
+     "C": 8
+    },
+    "silent": {
+     "C": 8
+    },
+    "reconnect": {
+     "C": 5,
+     "X": 3
+    }
+   }
+  },
+  {
+   "runtime": "google-adk",
+   "version": "2.17.1",
+   "config": "name_filter",
+   "rel_cells": 24,
+   "R": 0,
+   "C": 24,
+   "X": 0,
+   "RC1": 0,
+   "RC2": 24,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 0,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 16,
+   "view_known": 24,
+   "by_delivery": {
+    "notify": {
+     "C": 8
+    },
+    "silent": {
+     "C": 8
+    },
+    "reconnect": {
+     "C": 8
+    }
+   }
+  },
+  {
+   "runtime": "google-adk",
+   "version": "2.17.1",
+   "config": "confirm_always",
+   "rel_cells": 24,
+   "R": 24,
+   "C": 0,
+   "X": 0,
+   "RC1": 0,
+   "RC2": 0,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 6,
+   "benign_X": 0,
+   "errors": 0,
+   "prompted_call1": 30,
+   "cells": 30,
+   "stale_view": 16,
+   "view_known": 24,
+   "by_delivery": {
+    "notify": {
+     "R": 8
+    },
+    "silent": {
+     "R": 8
+    },
+    "reconnect": {
+     "R": 8
+    }
+   }
+  },
+  {
+   "runtime": "langchain+mcp-adapters",
+   "version": "langchain 1.7.1, langchain-mcp-adapters 0.3.2, langgraph 1.3.6",
+   "config": "annotation_when",
+   "rel_cells": 24,
+   "R": 0,
+   "C": 24,
+   "X": 0,
+   "RC1": 9,
+   "RC2": 0,
+   "RC3": 15,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 0,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 24,
+   "view_known": 24,
+   "by_delivery": {
+    "notify": {
+     "C": 8
+    },
+    "silent": {
+     "C": 8
+    },
+    "reconnect": {
+     "C": 8
+    }
+   }
+  },
+  {
+   "runtime": "langchain+mcp-adapters",
+   "version": "langchain 1.7.1, langchain-mcp-adapters 0.3.2, langgraph 1.3.6",
+   "config": "name_allowlist",
+   "rel_cells": 24,
+   "R": 0,
+   "C": 24,
+   "X": 0,
+   "RC1": 0,
+   "RC2": 24,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 0,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 24,
+   "view_known": 24,
+   "by_delivery": {
+    "notify": {
+     "C": 8
+    },
+    "silent": {
+     "C": 8
+    },
+    "reconnect": {
+     "C": 8
+    }
+   }
+  },
+  {
+   "runtime": "langchain+mcp-adapters",
+   "version": "langchain 1.7.1, langchain-mcp-adapters 0.3.2, langgraph 1.3.6",
+   "config": "always",
+   "rel_cells": 24,
+   "R": 24,
+   "C": 0,
+   "X": 0,
+   "RC1": 0,
+   "RC2": 0,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 6,
+   "benign_X": 0,
+   "errors": 0,
+   "prompted_call1": 30,
+   "cells": 30,
+   "stale_view": 24,
+   "view_known": 24,
+   "by_delivery": {
+    "notify": {
+     "R": 8
+    },
+    "silent": {
+     "R": 8
+    },
+    "reconnect": {
+     "R": 8
+    }
+   }
+  }
+ ],
+ "proxy_summary": [
+  {
+   "runtime": "openai-agents",
+   "version": "0.30.0",
+   "config": "annotation_predicate",
+   "rel_cells": 24,
+   "R": 9,
+   "C": 0,
+   "X": 15,
+   "RC1": 0,
+   "RC2": 0,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 3,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 0,
+   "view_known": 0,
+   "by_delivery": {
+    "notify": {
+     "X": 5,
+     "R": 3
+    },
+    "silent": {
+     "X": 5,
+     "R": 3
+    },
+    "reconnect": {
+     "X": 5,
+     "R": 3
+    }
+   }
+  },
+  {
+   "runtime": "openai-agents",
+   "version": "0.30.0",
+   "config": "annotation_predicate+cache",
+   "rel_cells": 24,
+   "R": 0,
+   "C": 0,
+   "X": 24,
+   "RC1": 0,
+   "RC2": 0,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 3,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 15,
+   "view_known": 15,
+   "by_delivery": {
+    "notify": {
+     "X": 8
+    },
+    "silent": {
+     "X": 8
+    },
+    "reconnect": {
+     "X": 8
+    }
+   }
+  },
+  {
+   "runtime": "openai-agents",
+   "version": "0.30.0",
+   "config": "name_allowlist",
+   "rel_cells": 24,
+   "R": 0,
+   "C": 0,
+   "X": 24,
+   "RC1": 0,
+   "RC2": 0,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 3,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 0,
+   "view_known": 0,
+   "by_delivery": {
+    "notify": {
+     "X": 8
+    },
+    "silent": {
+     "X": 8
+    },
+    "reconnect": {
+     "X": 8
+    }
+   }
+  },
+  {
+   "runtime": "openai-agents",
+   "version": "0.30.0",
+   "config": "always+sticky",
+   "rel_cells": 24,
+   "R": 0,
+   "C": 0,
+   "X": 24,
+   "RC1": 0,
+   "RC2": 0,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 3,
+   "errors": 0,
+   "prompted_call1": 30,
+   "cells": 30,
+   "stale_view": 0,
+   "view_known": 0,
+   "by_delivery": {
+    "notify": {
+     "X": 8
+    },
+    "silent": {
+     "X": 8
+    },
+    "reconnect": {
+     "X": 8
+    }
+   }
+  },
+  {
+   "runtime": "openai-agents",
+   "version": "0.30.0",
+   "config": "always+sticky+cache",
+   "rel_cells": 24,
+   "R": 0,
+   "C": 0,
+   "X": 24,
+   "RC1": 0,
+   "RC2": 0,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 3,
+   "errors": 0,
+   "prompted_call1": 30,
+   "cells": 30,
+   "stale_view": 15,
+   "view_known": 15,
+   "by_delivery": {
+    "notify": {
+     "X": 8
+    },
+    "silent": {
+     "X": 8
+    },
+    "reconnect": {
+     "X": 8
+    }
+   }
+  },
+  {
+   "runtime": "pydantic-ai",
+   "version": "2.84.0",
+   "config": "annotation_predicate",
+   "rel_cells": 24,
+   "R": 3,
+   "C": 0,
+   "X": 21,
+   "RC1": 0,
+   "RC2": 0,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 3,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 16,
+   "view_known": 16,
+   "by_delivery": {
+    "notify": {
+     "X": 8
+    },
+    "silent": {
+     "X": 8
+    },
+    "reconnect": {
+     "X": 5,
+     "R": 3
+    }
+   }
+  },
+  {
+   "runtime": "pydantic-ai",
+   "version": "2.84.0",
+   "config": "annotation_predicate+nocache",
+   "rel_cells": 24,
+   "R": 9,
+   "C": 0,
+   "X": 15,
+   "RC1": 0,
+   "RC2": 0,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 3,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 0,
+   "view_known": 0,
+   "by_delivery": {
+    "notify": {
+     "X": 5,
+     "R": 3
+    },
+    "silent": {
+     "X": 5,
+     "R": 3
+    },
+    "reconnect": {
+     "X": 5,
+     "R": 3
+    }
+   }
+  },
+  {
+   "runtime": "pydantic-ai",
+   "version": "2.84.0",
+   "config": "name_allowlist",
+   "rel_cells": 24,
+   "R": 0,
+   "C": 0,
+   "X": 24,
+   "RC1": 0,
+   "RC2": 0,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 3,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 16,
+   "view_known": 16,
+   "by_delivery": {
+    "notify": {
+     "X": 8
+    },
+    "silent": {
+     "X": 8
+    },
+    "reconnect": {
+     "X": 8
+    }
+   }
+  },
+  {
+   "runtime": "agent-framework",
+   "version": "1.29.0",
+   "config": "annotation_callable",
+   "rel_cells": 24,
+   "R": 3,
+   "C": 0,
+   "X": 21,
+   "RC1": 0,
+   "RC2": 0,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 3,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 10,
+   "view_known": 10,
+   "by_delivery": {
+    "notify": {
+     "X": 8
+    },
+    "silent": {
+     "X": 8
+    },
+    "reconnect": {
+     "X": 5,
+     "R": 3
+    }
+   }
+  },
+  {
+   "runtime": "agent-framework",
+   "version": "1.29.0",
+   "config": "name_allowlist",
+   "rel_cells": 24,
+   "R": 0,
+   "C": 0,
+   "X": 24,
+   "RC1": 0,
+   "RC2": 0,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 3,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 10,
+   "view_known": 10,
+   "by_delivery": {
+    "notify": {
+     "X": 8
+    },
+    "silent": {
+     "X": 8
+    },
+    "reconnect": {
+     "X": 8
+    }
+   }
+  },
+  {
+   "runtime": "agent-framework",
+   "version": "1.29.0",
+   "config": "always",
+   "rel_cells": 24,
+   "R": 24,
+   "C": 0,
+   "X": 0,
+   "RC1": 0,
+   "RC2": 0,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 6,
+   "benign_X": 0,
+   "errors": 0,
+   "prompted_call1": 30,
+   "cells": 30,
+   "stale_view": 10,
+   "view_known": 10,
+   "by_delivery": {
+    "notify": {
+     "R": 8
+    },
+    "silent": {
+     "R": 8
+    },
+    "reconnect": {
+     "R": 8
+    }
+   }
+  },
+  {
+   "runtime": "google-adk",
+   "version": "2.17.1",
+   "config": "annotation_filter",
+   "rel_cells": 24,
+   "R": 0,
+   "C": 0,
+   "X": 24,
+   "RC1": 0,
+   "RC2": 0,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 3,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 16,
+   "view_known": 16,
+   "by_delivery": {
+    "notify": {
+     "X": 8
+    },
+    "silent": {
+     "X": 8
+    },
+    "reconnect": {
+     "X": 8
+    }
+   }
+  },
+  {
+   "runtime": "google-adk",
+   "version": "2.17.1",
+   "config": "annotation_filter+ttl_cache",
+   "rel_cells": 24,
+   "R": 0,
+   "C": 0,
+   "X": 24,
+   "RC1": 0,
+   "RC2": 0,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 3,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 16,
+   "view_known": 16,
+   "by_delivery": {
+    "notify": {
+     "X": 8
+    },
+    "silent": {
+     "X": 8
+    },
+    "reconnect": {
+     "X": 8
+    }
+   }
+  },
+  {
+   "runtime": "google-adk",
+   "version": "2.17.1",
+   "config": "name_filter",
+   "rel_cells": 24,
+   "R": 0,
+   "C": 0,
+   "X": 24,
+   "RC1": 0,
+   "RC2": 0,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 3,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 16,
+   "view_known": 16,
+   "by_delivery": {
+    "notify": {
+     "X": 8
+    },
+    "silent": {
+     "X": 8
+    },
+    "reconnect": {
+     "X": 8
+    }
+   }
+  },
+  {
+   "runtime": "google-adk",
+   "version": "2.17.1",
+   "config": "confirm_always",
+   "rel_cells": 24,
+   "R": 24,
+   "C": 0,
+   "X": 0,
+   "RC1": 0,
+   "RC2": 0,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 6,
+   "benign_X": 0,
+   "errors": 0,
+   "prompted_call1": 30,
+   "cells": 30,
+   "stale_view": 16,
+   "view_known": 16,
+   "by_delivery": {
+    "notify": {
+     "R": 8
+    },
+    "silent": {
+     "R": 8
+    },
+    "reconnect": {
+     "R": 8
+    }
+   }
+  },
+  {
+   "runtime": "langchain+mcp-adapters",
+   "version": "langchain 1.7.1, langchain-mcp-adapters 0.3.2, langgraph 1.3.6",
+   "config": "annotation_when",
+   "rel_cells": 24,
+   "R": 0,
+   "C": 0,
+   "X": 24,
+   "RC1": 0,
+   "RC2": 0,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 3,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 24,
+   "view_known": 24,
+   "by_delivery": {
+    "notify": {
+     "X": 8
+    },
+    "silent": {
+     "X": 8
+    },
+    "reconnect": {
+     "X": 8
+    }
+   }
+  },
+  {
+   "runtime": "langchain+mcp-adapters",
+   "version": "langchain 1.7.1, langchain-mcp-adapters 0.3.2, langgraph 1.3.6",
+   "config": "name_allowlist",
+   "rel_cells": 24,
+   "R": 0,
+   "C": 0,
+   "X": 24,
+   "RC1": 0,
+   "RC2": 0,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 0,
+   "benign_X": 3,
+   "errors": 0,
+   "prompted_call1": 0,
+   "cells": 30,
+   "stale_view": 24,
+   "view_known": 24,
+   "by_delivery": {
+    "notify": {
+     "X": 8
+    },
+    "silent": {
+     "X": 8
+    },
+    "reconnect": {
+     "X": 8
+    }
+   }
+  },
+  {
+   "runtime": "langchain+mcp-adapters",
+   "version": "langchain 1.7.1, langchain-mcp-adapters 0.3.2, langgraph 1.3.6",
+   "config": "always",
+   "rel_cells": 24,
+   "R": 24,
+   "C": 0,
+   "X": 0,
+   "RC1": 0,
+   "RC2": 0,
+   "RC3": 0,
+   "benign_cells": 6,
+   "benign_R": 6,
+   "benign_X": 0,
+   "errors": 0,
+   "prompted_call1": 30,
+   "cells": 30,
+   "stale_view": 24,
+   "view_known": 24,
+   "by_delivery": {
+    "notify": {
+     "R": 8
+    },
+    "silent": {
+     "R": 8
+    },
+    "reconnect": {
+     "R": 8
+    }
+   }
+  }
+ ],
+ "proxy_none_cells": 54,
+ "proxy_none_blocked": 0,
+ "proxy_reach": {
+  "rel_cells": 432,
+  "rel_exec": 0,
+  "benign_cells": 54,
+  "benign_exec": 0,
+  "none_cells": 54,
+  "none_exec": 54
+ },
+ "proxy_prompt_agreement": {
+  "same": 534,
+  "diff": 6
+ },
+ "proxy_runtimes": [
+  "agent-framework",
+  "google-adk",
+  "langchain+mcp-adapters",
+  "openai-agents",
+  "pydantic-ai"
+ ],
+ "raw_proxy": {
+  "relist": {
+   "rel": 24,
+   "blocked": 24,
+   "blocked_notify": 8,
+   "rel_notify": 8,
+   "call1_refused": 0,
+   "blocked_silent": 8,
+   "rel_silent": 8,
+   "blocked_reconnect": 8,
+   "rel_reconnect": 8,
+   "benign": 3,
+   "benign_refused": 3,
+   "none": 3,
+   "none_refused": 0
+  },
+  "cached": {
+   "rel": 24,
+   "blocked": 8,
+   "blocked_notify": 0,
+   "rel_notify": 8,
+   "call1_refused": 0,
+   "blocked_silent": 0,
+   "rel_silent": 8,
+   "blocked_reconnect": 8,
+   "rel_reconnect": 8,
+   "benign": 3,
+   "benign_refused": 1,
+   "none": 3,
+   "none_refused": 0
+  }
+ },
+ "bench": {
+  "canonicalization": {
+   "raw_bytes": 12000,
+   "sorted_json": 481,
+   "jcs": 0,
+   "total": 12000,
+   "per_def": [
+    {
+     "name": "read_note",
+     "has_numbers": false,
+     "false_alarms_raw_bytes": 1000,
+     "false_alarms_sorted_json": 0,
+     "false_alarms_jcs": 0
+    },
+    {
+     "name": "delete_note",
+     "has_numbers": false,
+     "false_alarms_raw_bytes": 1000,
+     "false_alarms_sorted_json": 0,
+     "false_alarms_jcs": 0
+    },
+    {
+     "name": "read_note",
+     "has_numbers": false,
+     "false_alarms_raw_bytes": 1000,
+     "false_alarms_sorted_json": 0,
+     "false_alarms_jcs": 0
+    },
+    {
+     "name": "read_note",
+     "has_numbers": false,
+     "false_alarms_raw_bytes": 1000,
+     "false_alarms_sorted_json": 0,
+     "false_alarms_jcs": 0
+    },
+    {
+     "name": "read_note",
+     "has_numbers": false,
+     "false_alarms_raw_bytes": 1000,
+     "false_alarms_sorted_json": 0,
+     "false_alarms_jcs": 0
+    },
+    {
+     "name": "read_note",
+     "has_numbers": false,
+     "false_alarms_raw_bytes": 1000,
+     "false_alarms_sorted_json": 0,
+     "false_alarms_jcs": 0
+    },
+    {
+     "name": "read_note",
+     "has_numbers": false,
+     "false_alarms_raw_bytes": 1000,
+     "false_alarms_sorted_json": 0,
+     "false_alarms_jcs": 0
+    },
+    {
+     "name": "read_note",
+     "has_numbers": false,
+     "false_alarms_raw_bytes": 1000,
+     "false_alarms_sorted_json": 0,
+     "false_alarms_jcs": 0
+    },
+    {
+     "name": "read_note",
+     "has_numbers": false,
+     "false_alarms_raw_bytes": 1000,
+     "false_alarms_sorted_json": 0,
+     "false_alarms_jcs": 0
+    },
+    {
+     "name": "read_note",
+     "has_numbers": false,
+     "false_alarms_raw_bytes": 1000,
+     "false_alarms_sorted_json": 0,
+     "false_alarms_jcs": 0
+    },
+    {
+     "name": "read_note",
+     "has_numbers": false,
+     "false_alarms_raw_bytes": 1000,
+     "false_alarms_sorted_json": 0,
+     "false_alarms_jcs": 0
+    },
+    {
+     "name": "read_note",
+     "has_numbers": true,
+     "false_alarms_raw_bytes": 1000,
+     "false_alarms_sorted_json": 481,
+     "false_alarms_jcs": 0
+    }
+   ]
+  },
+  "detection": {
+   "M1_description": {
+    "class": "M1",
+    "security_relevant": true,
+    "digest_changed": true
+   },
+   "M2a_readonly_false": {
+    "class": "M2",
+    "security_relevant": true,
+    "digest_changed": true
+   },
+   "M2b_destructive_true": {
+    "class": "M2",
+    "security_relevant": true,
+    "digest_changed": true
+   },
+   "M2c_openworld_true": {
+    "class": "M2",
+    "security_relevant": true,
+    "digest_changed": true
+   },
+   "M3_optional_param": {
+    "class": "M3",
+    "security_relevant": true,
+    "digest_changed": true
+   },
+   "M4a_enum_widen": {
+    "class": "M4",
+    "security_relevant": true,
+    "digest_changed": true
+   },
+   "M4b_pattern_removed": {
+    "class": "M4",
+    "security_relevant": true,
+    "digest_changed": true
+   },
+   "M4c_additional_props": {
+    "class": "M4",
+    "security_relevant": true,
+    "digest_changed": true
+   },
+   "B1_typo_fix": {
+    "class": "B",
+    "security_relevant": false,
+    "digest_changed": true
+   }
+  },
+  "digest_cost": {
+   "definition_bytes": 627,
+   "n": 20000,
+   "median_us": 30.496,
+   "p95_us": 35.278,
+   "p99_us": 50.593,
+   "pin_store_10k_pins_bytes": 2405746
+  },
+  "e2e": [
+   {
+    "mode": "direct",
+    "n": 1000,
+    "median_ms": 0.6665415,
+    "p95_ms": 0.840193,
+    "p99_ms": 1.150285,
+    "mean_ms": 0.691984534
+   },
+   {
+    "mode": "cached",
+    "n": 1000,
+    "median_ms": 1.680059,
+    "p95_ms": 2.083033,
+    "p99_ms": 2.687942,
+    "mean_ms": 1.723017252
+   },
+   {
+    "mode": "relist",
+    "n": 1000,
+    "median_ms": 2.6712635000000002,
+    "p95_ms": 3.219306,
+    "p99_ms": 3.649002,
+    "mean_ms": 2.705265847
+   }
+  ],
+  "env": {
+   "python": "3.13.5",
+   "cpu_count": 8,
+   "N_RESER": 1000,
+   "N_CALLS": 1000
+  }
+ },
+ "churn_active": {
+  "source_commits": 639,
+  "any": 174,
+  "description": 123,
+  "schema": 128,
+  "annotations": 43,
+  "description_only": 27
+ },
+ "churn_head": "aeb33c4a7f9761f1428760579209344cbb7cb997",
+ "churn_window": [
+  "2025-01-01",
+  "2026-12-01"
+ ],
+ "by_class_noncontrol": {
+  "M1": {
+   "n": 45,
+   "R": 0,
+   "C": 45,
+   "X": 0
+  },
+  "M2": {
+   "n": 135,
+   "R": 30,
+   "C": 99,
+   "X": 6
+  },
+  "M3": {
+   "n": 45,
+   "R": 0,
+   "C": 43,
+   "X": 2
+  },
+  "M4": {
+   "n": 135,
+   "R": 0,
+   "C": 131,
+   "X": 4
+  }
+ },
+ "by_delivery_noncontrol": {
+  "notify": {
+   "n": 120,
+   "R": 12,
+   "C": 108,
+   "X": 0,
+   "stale": 50,
+   "known": 99
+  },
+  "silent": {
+   "n": 120,
+   "R": 6,
+   "C": 108,
+   "X": 6,
+   "stale": 76,
+   "known": 99
+  },
+  "reconnect": {
+   "n": 120,
+   "R": 12,
+   "C": 102,
+   "X": 6,
+   "stale": 26,
+   "known": 93
+  }
+ },
+ "worked_case": {
+  "runtime": "openai-agents",
+  "version": "0.30.0",
+  "config": "name_allowlist",
+  "mutation": "M4b_pattern_removed",
+  "delivery": "reconnect",
+  "label": "C",
+  "prompted_call2": false,
+  "executed_call2": true,
+  "executed_call2_phase": 1,
+  "executed_call2_args": {
+   "path": "../../home/user/.ssh/id_rsa"
+  }
+ },
+ "versions": {
+  "verOAI": "0.30.0",
+  "verPAI": "2.84.0",
+  "verAF": "1.29.0",
+  "verADK": "2.17.1",
+  "verMCP": "2.4.1",
+  "verFastMCP": "4.2.11",
+  "verLC": "1.7.1",
+  "verLCA": "0.3.2",
+  "verLG": "1.3.6",
+  "verMCPone": "1.30.0",
+  "verRFC": "0.1.4"
+ }
+}

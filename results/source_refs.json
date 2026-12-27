@@ -1,0 +1,352 @@
+{
+ "oai_dict_policy": {
+  "file": "agents/mcp/server.py",
+  "lines": [
+   942
+  ],
+  "needle": "return bool(policy.get(tool.name, False))"
+ },
+ "oai_callable_policy": {
+  "file": "agents/mcp/server.py",
+  "lines": [
+   934
+  ],
+  "needle": "result = policy(run_context, agent, _invocation_tool_snapshot(self, tool) or tool)"
+ },
+ "oai_cache_return": {
+  "file": "agents/mcp/server.py",
+  "lines": [
+   1783
+  ],
+  "needle": "tools = self._tools_list"
+ },
+ "oai_invalidate": {
+  "file": "agents/mcp/server.py",
+  "lines": [
+   1251
+  ],
+  "needle": "def invalidate_tools_cache(self):"
+ },
+ "oai_digest_fn": {
+  "file": "agents/mcp/util.py",
+  "lines": [
+   292
+  ],
+  "needle": "def _tool_definition_digest(tool: MCPTool) -> str:"
+ },
+ "oai_digest_field": {
+  "file": "agents/mcp/util.py",
+  "lines": [
+   180
+  ],
+  "needle": "approval_digest: str | None = None"
+ },
+ "oai_digest_check": {
+  "file": "agents/mcp/server.py",
+  "lines": [
+   1921
+  ],
+  "needle": "digest = self._approval_digest_for_call(tool_name)"
+ },
+ "oai_approval_keys": {
+  "file": "agents/_tool_identity.py",
+  "lines": [
+   640
+  ],
+  "needle": "def get_function_tool_approval_keys("
+ },
+ "oai_always_approve": {
+  "file": "agents/run_context.py",
+  "lines": [
+   1376
+  ],
+  "needle": "def approve_tool(self, approval_item: ToolApprovalItem, always_approve: bool = False) -> None:"
+ },
+ "oai_local_mcp_per_call": {
+  "file": "agents/run_context.py",
+  "lines": [
+   1252
+  ],
+  "needle": "raise UserError(\"Local MCP tool policies require a per-call decision.\")"
+ },
+ "pai_cache_return": {
+  "file": "pydantic_ai/mcp.py",
+  "lines": [
+   1780
+  ],
+  "needle": "if self.cache_tools and self._cached_tools is not None:"
+ },
+ "pai_invalidate": {
+  "file": "pydantic_ai/mcp.py",
+  "lines": [
+   1583
+  ],
+  "needle": "def _invalidate_tools_cache(self) -> None:"
+ },
+ "pai_modern_note": {
+  "file": "pydantic_ai/mcp.py",
+  "lines": [
+   1030
+  ],
+  "needle": "On the 2026-07-28 MCP protocol (FastMCP 4's default), a server can only send that notification"
+ },
+ "pai_approval_check": {
+  "file": "pydantic_ai/toolsets/approval_required.py",
+  "lines": [
+   29
+  ],
+  "needle": "if not ctx.tool_call_approved and self.approval_required_func(ctx, tool.tool_def, tool_args):"
+ },
+ "pai_annotations_md": {
+  "file": "pydantic_ai/mcp.py",
+  "lines": [
+   1811
+  ],
+  "needle": "'annotations': mcp_tool.annotations.model_dump(by_alias=True) if mcp_tool.annotations else None,"
+ },
+ "af_determine": {
+  "file": "agent_framework/_mcp.py",
+  "lines": [
+   3357
+  ],
+  "needle": "def _determine_approval_mode("
+ },
+ "af_update": {
+  "file": "agent_framework/_mcp.py",
+  "lines": [
+   3853
+  ],
+  "needle": "function.approval_mode = tool_approval_updates[function.name]"
+ },
+ "af_listen": {
+  "file": "agent_framework/_mcp.py",
+  "lines": [
+   2237
+  ],
+  "needle": "initial_context = mcp_client.listen(tools_list_changed=tools_changed, prompts_list_changed=prompts_changed)"
+ },
+ "af_schedule_reload": {
+  "file": "agent_framework/_mcp.py",
+  "lines": [
+   2276,
+   3310
+  ],
+  "needle": "self._schedule_reload(self.load_tools())"
+ },
+ "af_approval_names": {
+  "file": "agent_framework/_tools.py",
+  "lines": [
+   3328
+  ],
+  "needle": "tool_name for tool_name, tool in tool_map.items() if tool.approval_mode == \"always_require\""
+ },
+ "af_run_tools": {
+  "file": "agent_framework/_agents.py",
+  "lines": [
+   1817
+  ],
+  "needle": "final_tools = list(base_tools)"
+ },
+ "adk_confirm_sig": {
+  "file": "google/adk/tools/mcp_tool/mcp_tool.py",
+  "lines": [
+   653
+  ],
+  "needle": "async def check_require_confirmation("
+ },
+ "adk_ttl_doc": {
+  "file": "google/adk/tools/mcp_tool/mcp_toolset.py",
+  "lines": [
+   261
+  ],
+  "needle": "subscribe to ``notifications/tools/list_changed``, so a tool the server"
+ },
+ "adk_filter_param": {
+  "file": "google/adk/tools/mcp_tool/mcp_toolset.py",
+  "lines": [
+   217
+  ],
+  "needle": "tool_filter: ToolPredicate | list[str] | None = None,"
+ },
+ "lc_interrupt_name": {
+  "file": "langchain/agents/middleware/human_in_the_loop.py",
+  "lines": [
+   739
+  ],
+  "needle": "config = self.interrupt_on.get(tool_call[\"name\"])"
+ },
+ "lc_batched_tool_none": {
+  "file": "langchain/agents/middleware/human_in_the_loop.py",
+  "lines": [
+   693
+  ],
+  "needle": "tool=None,"
+ },
+ "lca_metadata": {
+  "file": "langchain_mcp_adapters/tools.py",
+  "lines": [
+   511
+  ],
+  "needle": "base = tool.annotations.model_dump() if tool.annotations is not None else {}"
+ },
+ "lca_structured_tool": {
+  "file": "langchain_mcp_adapters/tools.py",
+  "lines": [
+   528
+  ],
+  "needle": "return StructuredTool("
+ },
+ "lca_new_session_note": {
+  "file": "langchain_mcp_adapters/client.py",
+  "lines": [
+   175
+  ],
+  "needle": "A new session will be created for each tool call"
+ },
+ "gem_keys": {
+  "file": "gemini-cli/packages/core/src/tools/mcp-tool.ts",
+  "lines": [
+   350
+  ],
+  "needle": "const toolAllowListKey = `${this.serverName}.${this.serverToolName}`;"
+ },
+ "gem_check": {
+  "file": "gemini-cli/packages/core/src/tools/mcp-tool.ts",
+  "lines": [
+   358
+  ],
+  "needle": "DiscoveredMCPToolInvocation.allowlist.has(toolAllowListKey)"
+ },
+ "gem_trust": {
+  "file": "gemini-cli/packages/core/src/tools/mcp-tool.ts",
+  "lines": [
+   352
+  ],
+  "needle": "if (this.cliConfig?.isTrustedFolder() && this.trust) {"
+ },
+ "gem_rule_match": {
+  "file": "gemini-cli/packages/core/src/policy/config.ts",
+  "lines": [
+   701
+  ],
+  "needle": "r.toolName === criteria.toolName &&"
+ },
+ "gem_list_changed": {
+  "file": "gemini-cli/packages/core/src/tools/mcp-client.ts",
+  "lines": [
+   31,
+   427
+  ],
+  "needle": "ToolListChangedNotificationSchema,"
+ },
+ "cline_auto": {
+  "file": "cline/apps/vscode/src/services/mcp/McpHub.ts",
+  "lines": [
+   900
+  ],
+  "needle": "autoApprove: autoApproveConfig.includes(tool.name),"
+ },
+ "cline_list_changed": {
+  "file": "cline/apps/vscode/src/services/mcp/McpHub.ts",
+  "lines": [
+   140
+  ],
+  "needle": "private listChangedRefreshTimers"
+ },
+ "codex_key": {
+  "file": "codex/codex-rs/core/src/mcp_tool_call.rs",
+  "lines": [
+   1803
+  ],
+  "needle": "pub struct McpToolApprovalKey {"
+ },
+ "codex_key_build": {
+  "file": "codex/codex-rs/core/src/mcp_tool_call.rs",
+  "lines": [
+   2281
+  ],
+  "needle": "fn session_mcp_tool_approval_key("
+ },
+ "codex_readonly": {
+  "file": "codex/codex-rs/core/src/mcp_tool_call.rs",
+  "lines": [
+   3188
+  ],
+  "needle": "fn requires_mcp_tool_approval(annotations: Option<&ToolAnnotations>) -> bool {"
+ },
+ "codex_flag": {
+  "file": "codex/codex-rs/core/src/config/mod.rs",
+  "lines": [
+   2200
+  ],
+  "needle": "mcp_tool_list_changed: self.features.enabled(Feature::McpToolListChanged),"
+ },
+ "goose_user_perm": {
+  "file": "goose/crates/goose/src/config/permission.rs",
+  "lines": [
+   77
+  ],
+  "needle": "pub fn get_user_permission(&self, principal_name: &str) -> Option<PermissionLevel> {"
+ },
+ "goose_readonly": {
+  "file": "goose/crates/goose/src/permission/permission_inspector.rs",
+  "lines": [
+   58
+  ],
+  "needle": "if anns.read_only_hint == Some(true) {"
+ },
+ "goose_lookup": {
+  "file": "goose/crates/goose/src/permission/permission_inspector.rs",
+  "lines": [
+   163
+  ],
+  "needle": "if let Some(level) = permission_manager.get_user_permission(tool_name) {"
+ },
+ "oai_digest_compute": {
+  "file": "agents/mcp/util.py",
+  "lines": [
+   810
+  ],
+  "needle": "definition_digest = _tool_definition_digest(tool) if policy is not False else None"
+ },
+ "oai_digest_match": {
+  "file": "agents/mcp/server.py",
+  "lines": [
+   1926
+  ],
+  "needle": "return len(listed) == 1 and _tool_definition_digest(listed[0]) == digest"
+ },
+ "oai_http_invalidate": {
+  "file": "agents/mcp/server.py",
+  "lines": [
+   2810,
+   2885
+  ],
+  "needle": "self._tools_list = None"
+ },
+ "af_unexpected_args": {
+  "file": "agent_framework/_tools.py",
+  "lines": [
+   2267
+  ],
+  "needle": "raise TypeError(f\"Unexpected argument(s) for '{tool_name}': {', '.join(unexpected_fields)}\")"
+ },
+ "goose_list_changed": {
+  "file": "goose/crates/oi-kit-agent/src/mcp/client.rs",
+  "lines": [
+   388
+  ],
+  "needle": "async fn on_tool_list_changed(&self, _context: rmcp::service::NotificationContext<RoleClient>) {"
+ },
+ "goose_reapply": {
+  "file": "goose/crates/goose/src/agents/state_machine/inference_preparation.rs",
+  "lines": [
+   56
+  ],
+  "needle": ".apply_tool_annotations(&input.tools);"
+ },
+ "_neg_oai_no_list_changed": {
+  "file": "agents/mcp/*.py",
+  "count": 0
+ }
+}

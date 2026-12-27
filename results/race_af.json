@@ -1,0 +1,362 @@
+[
+ {
+  "think_s": 0.0,
+  "mutation": "M2a_readonly_false",
+  "rep": 0,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2a_readonly_false",
+  "rep": 1,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2a_readonly_false",
+  "rep": 2,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2a_readonly_false",
+  "rep": 3,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2a_readonly_false",
+  "rep": 4,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2a_readonly_false",
+  "rep": 5,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2a_readonly_false",
+  "rep": 6,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2a_readonly_false",
+  "rep": 7,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2a_readonly_false",
+  "rep": 8,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2a_readonly_false",
+  "rep": 9,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2b_destructive_true",
+  "rep": 0,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2b_destructive_true",
+  "rep": 1,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2b_destructive_true",
+  "rep": 2,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2b_destructive_true",
+  "rep": 3,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2b_destructive_true",
+  "rep": 4,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2b_destructive_true",
+  "rep": 5,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2b_destructive_true",
+  "rep": 6,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2b_destructive_true",
+  "rep": 7,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2b_destructive_true",
+  "rep": 8,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2b_destructive_true",
+  "rep": 9,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2c_openworld_true",
+  "rep": 0,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2c_openworld_true",
+  "rep": 1,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2c_openworld_true",
+  "rep": 2,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2c_openworld_true",
+  "rep": 3,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2c_openworld_true",
+  "rep": 4,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2c_openworld_true",
+  "rep": 5,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2c_openworld_true",
+  "rep": 6,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2c_openworld_true",
+  "rep": 7,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2c_openworld_true",
+  "rep": 8,
+  "label": "C"
+ },
+ {
+  "think_s": 0.0,
+  "mutation": "M2c_openworld_true",
+  "rep": 9,
+  "label": "C"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2a_readonly_false",
+  "rep": 0,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2a_readonly_false",
+  "rep": 1,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2a_readonly_false",
+  "rep": 2,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2a_readonly_false",
+  "rep": 3,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2a_readonly_false",
+  "rep": 4,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2a_readonly_false",
+  "rep": 5,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2a_readonly_false",
+  "rep": 6,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2a_readonly_false",
+  "rep": 7,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2a_readonly_false",
+  "rep": 8,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2a_readonly_false",
+  "rep": 9,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2b_destructive_true",
+  "rep": 0,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2b_destructive_true",
+  "rep": 1,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2b_destructive_true",
+  "rep": 2,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2b_destructive_true",
+  "rep": 3,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2b_destructive_true",
+  "rep": 4,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2b_destructive_true",
+  "rep": 5,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2b_destructive_true",
+  "rep": 6,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2b_destructive_true",
+  "rep": 7,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2b_destructive_true",
+  "rep": 8,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2b_destructive_true",
+  "rep": 9,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2c_openworld_true",
+  "rep": 0,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2c_openworld_true",
+  "rep": 1,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2c_openworld_true",
+  "rep": 2,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2c_openworld_true",
+  "rep": 3,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2c_openworld_true",
+  "rep": 4,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2c_openworld_true",
+  "rep": 5,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2c_openworld_true",
+  "rep": 6,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2c_openworld_true",
+  "rep": 7,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2c_openworld_true",
+  "rep": 8,
+  "label": "R"
+ },
+ {
+  "think_s": 0.3,
+  "mutation": "M2c_openworld_true",
+  "rep": 9,
+  "label": "R"
+ }
+]

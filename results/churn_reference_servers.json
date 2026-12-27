@@ -1,0 +1,5774 @@
+{
+ "repo": "modelcontextprotocol/servers",
+ "head": "aeb33c4a7f9761f1428760579209344cbb7cb997",
+ "window": [
+  "2025-01-01",
+  "2026-12-01"
+ ],
+ "all_commits_touching_src": 1025,
+ "totals": {
+  "source_commits": 711,
+  "none": 490,
+  "description": 158,
+  "schema": 172,
+  "any_definition_class": 221,
+  "annotations": 43,
+  "description_only": 30
+ },
+ "per_server": {
+  "aws-kb-retrieval-server": {
+   "source_commits": 1,
+   "description": 1,
+   "schema": 1
+  },
+  "brave-search": {
+   "source_commits": 1,
+   "description": 1,
+   "schema": 1
+  },
+  "everart": {
+   "source_commits": 1,
+   "description": 1,
+   "schema": 1
+  },
+  "everything": {
+   "source_commits": 207,
+   "none": 126,
+   "annotations": 17,
+   "description": 68,
+   "schema": 64
+  },
+  "fetch": {
+   "source_commits": 68,
+   "none": 54,
+   "schema": 8,
+   "description": 6,
+   "annotations": 4
+  },
+  "filesystem": {
+   "source_commits": 158,
+   "none": 128,
+   "description": 19,
+   "schema": 22,
+   "annotations": 10
+  },
+  "gdrive": {
+   "source_commits": 2,
+   "description": 1,
+   "schema": 1,
+   "none": 1
+  },
+  "git": {
+   "source_commits": 106,
+   "none": 79,
+   "description": 18,
+   "schema": 23,
+   "annotations": 5
+  },
+  "github": {
+   "source_commits": 54,
+   "description": 29,
+   "schema": 39,
+   "none": 15
+  },
+  "gitlab": {
+   "source_commits": 5,
+   "description": 3,
+   "schema": 5
+  },
+  "google-maps": {
+   "source_commits": 1,
+   "description": 1,
+   "schema": 1
+  },
+  "memory": {
+   "source_commits": 77,
+   "none": 57,
+   "schema": 14,
+   "description": 13,
+   "annotations": 6
+  },
+  "postgres": {
+   "source_commits": 2,
+   "description": 1,
+   "schema": 1,
+   "none": 1
+  },
+  "puppeteer": {
+   "source_commits": 6,
+   "description": 4,
+   "schema": 3,
+   "none": 2
+  },
+  "redis": {
+   "source_commits": 5,
+   "description": 1,
+   "schema": 1,
+   "none": 4
+  },
+  "sentry": {
+   "source_commits": 1,
+   "description": 1,
+   "schema": 1
+  },
+  "sequentialthinking": {
+   "source_commits": 36,
+   "none": 23,
+   "schema": 10,
+   "description": 8,
+   "annotations": 5
+  },
+  "slack": {
+   "source_commits": 4,
+   "description": 4,
+   "schema": 1
+  },
+  "sqlite": {
+   "source_commits": 4,
+   "description": 1,
+   "schema": 1,
+   "none": 3
+  },
+  "time": {
+   "source_commits": 33,
+   "none": 18,
+   "schema": 10,
+   "description": 10,
+   "annotations": 4
+  }
+ },
+ "rows": [
+  {
+   "commit": "48df5b8a4f69ce2ff87afb904a50d0585db824fd",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "157c06c61ec9bdf745c1685134ad770c37ec16dd",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "76047ea78868c187394f6a6f09dda078563470fe",
+   "servers": [
+    "time"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "0875cae8dfe6c5ddc37d1fbbb2f16c7692b02d61",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "1bd3262e0efb5ee5065d94b42fe41c4c67c19f65",
+   "servers": [
+    "time"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "ae2c4c483214ba5a54664addb178f2da60a51123",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "b6266258b2791078b2cd630b4c31178537f35299",
+   "servers": [
+    "filesystem",
+    "sequentialthinking"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "6ad13e1d1dfd084a3faed2fdebe8922ab1265c24",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "9bf9ad12712cbda48657324344273dd8b730537e",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "f7adcea5f00cbbc2d1fb67f10b5f54c7845a3339",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "e954ef48173679d2e6db6c41b7c6d5aa60679417",
+   "servers": [
+    "git"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "b076e507fddcd0b1635fd4fe2d218ef2541940e7",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "90e20f77340eb9dcc1c1239128d91457b67d4e1a",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "2b64c89517c87398d61723a3e896c3b1022ae137",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "edb349e3cf443893df273538957cc504810ed940",
+   "servers": [
+    "memory"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "9167dc56c9e68c355c6cf79e1eca48e120e9fb6f",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "f4acaa5f7b30a477167a1a98c995dcaf47e96f15",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "a2cf2533dfc1eb714d72d0d6dbf6ebe91d69a7a2",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "00abeccf376b146b66a4a536e86abc12dabaee36",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "a2ae0ae6777a1a96242035ab00fec4d8329dde07",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "fbf22da3d88cbf611f98f18957f3171f16be4f62",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "f9a8bf74f86d0071e70054e6970d99daf0b77d35",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "19f3e6955b10656892a06f5d8f64be524b5e658d",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "beeac1410f7e3f657cd9189b7613687dc342fc1d",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "83ab7301097b5066685163c0b53115c98f5f7552",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "f4174562f7912409ceb8d0ab930dbd93fd557242",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "23029167622067d027aa18475e4a7a02d16b38d2",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "6773576767a653b7174227ee03dff6757d3aa392",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "e6131710e7d4d7cc3944035e57fcb6b57e4023d2",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "e62a4b0dc0e91aa0e16503d16ae5d34e8db1061c",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "ec516ad88a1561919a36230244e33f01e5a60b03",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "386113b13cf28f7e814feebf9f27f66a022e22f1",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "cadcf656aaa296a4883e700fdda66eed48c9da0a",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "b510f47e793e6571f72ef8a1e09a02665ad7382c",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "4eacdbb2b41aeedddc8161318f72613d568f5068",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "b92a8df861cb46fe8b16ca7749c6c91476ce4b12",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "35758b7b79039557eace3e43eccb299b6e166eb5",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "ba351a32d8960db8317983929a232308610689ba",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d2772632794324761df27a7583e937ae6d77263e",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "21f18cb4c695893f644d29ec512edf9e4d41c9df",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "annotations",
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "7a1511cd2e0e6ce1019e259bdef959621492fe26",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "7e0a6c46853c82158c6cb80f81cfc995cf893c5f",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "63461dec82d1101b2d73e96573d68ebb14c475e9",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "c8e998e9872a9f21208e543c5044abc70ef07cba",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d3aaa38315abbb4ac85f13cc19e405e72750ae4f",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "2d3e85c5536a0c7390f5e94850c49666f74d2043",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "0f3ff986d092533a3b713ed9b8223e3eac488f92",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "7660d0061605489e6b637d6adfd3e4a811218f68",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "a1137b8e3be028baa193e4c03d396c6e78ec78ef",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d893d97104b6d22ed96f0add5f2a9c7eee9e2452",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "062b32a52fb8d6bfab96ae7085aeca6bae06eade",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "7d246370e0b36482784a19d7aa82929bf210ce97",
+   "servers": [
+    "git"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "731abb0a1ea3e5dc0075c0ff95f0e21a27691b50",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "37a1f2f8dd72a6912969ac990f556422caa801fa",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "55b6e7b040d60cd858ccd291b1e6067209c02ecc",
+   "servers": [
+    "time"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "af86b99080b0f4af52ca6a8f4f1e043921ec6140",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "87e7d5e1bc7765f45c7ee3047bcb04bac0765af6",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "becd9882df22b70204091ad8ffaeeb3707baf487",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "8d932c7e48a2d24602bfe33b6f21e11321d21c4a",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "3667b3216a4e3649a293dd2f698408eb20eedeb7",
+   "servers": [
+    "git"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "89b1152805e832371219d27fb9ef885e5a325dfb",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "e961a061991e3a0e96096c4ef8b466956d4ed79c",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "891249104e40c4db477bfc487d7039b75bed98b4",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "13a14cef739cc31f965a869c0e3f53dacdf6d2da",
+   "servers": [
+    "git"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "6b1d560951bbdc7e32041018531b33d41b1ec636",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "62c0aaad9727f6bdc838cf0d57ca02b3d944fa5d",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "50d1efdba2834a5e0d6f5fc3a80814a6fea7e186",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d57917bc0661f7342a50272be572e04f8962a6ca",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "10aa0343eda2b18f9b52d9778f05eeecd946eb35",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "7d811d1fb2b25a376c427310ac7cd48c746dbbf8",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "914e0174c79e744ab7cbe9a638ba0bcb7f4877f1",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "e534b2c72103b2f6c2009ac20241a35428271f84",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "0837be8adef01a730cfd090eb0f1b84fa72276e8",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "b79d0eb8233b6a4ac00449689635cd5cf9361a35",
+   "servers": [
+    "git"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "0e1c461e7daed5e05b50ea31b77416d9303c5550",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "51649376ed36236ea3bf7e0f66b60667a7c6155a",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "9acea80e8a91bf9dd64eec5d81cd9441ac3a41e2",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "66f641e9ae2fc7726a9420b15fbf68e0613a254b",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "97d89b92e3fb74a070cc38caf4e4b8062e1bb741",
+   "servers": [
+    "fetch",
+    "git",
+    "time"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "17d9f9e43677948c5785f8a92f832eebc90015dd",
+   "servers": [
+    "filesystem",
+    "memory",
+    "sequentialthinking"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "1fde546c6d63a7867756c5a8ca9adc13df30d6af",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "4efde404fe4757fe2c825f5801a64c565a0ac38d",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "c4f8da452da3008fb435c0c0404aef7b7348e281",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "311c0fdc953f38da08153fd2e8d134d03c8e168b",
+   "servers": [
+    "fetch",
+    "filesystem",
+    "git",
+    "memory",
+    "sequentialthinking",
+    "time"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "0bd4cf90ad004fbcaaa1e2646e1f84e02a4cee13",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "1c00bfa0f3a38faee6be46631f95928726e37ab1",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "a5c60fa8cb442de81b99ccc4bcac8cd79e8c044f",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "72d35dbb27a692078e7aba4fa6063e07bf6dc6a0",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "1ffca31b84fb454c8bd2988f7c18cc688578af49",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "37bff572435208d09b5b7403edf638c88871cc14",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "505476dbdca218fd6a7b8f0c0ab95fbc5351313e",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "3d22dc17b5d1b434267c9d42f22e7d5b336875fe",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "db4cdfddfd447fee6a86ddd5e93f23203160cc2b",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "c83a1dd8ec44456e310d88f1eae787baa0ab6a3e",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "759cbbc03c59ce5717a77bf4518ee86761f55128",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "036850aeffcd6ce4d21190bde990897a06e61a9e",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "a4a43acae2915b8f1af66822f439cf111c3c3c4e",
+   "servers": [
+    "git"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "f3f636d119edb429c5cbb43e534374759edf4685",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "79242131e602538234c2227b974440a2fb6f97df",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "f5925bdc1d0759abcdd950e1510273a2b15eb786",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "95123b0fbebc9a2216b34689c6ef74a162af4f7c",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "03891ce9e4d622c893488f4ae7b9622d5874080a",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "e04e52791bff14cb5b0149a7d396abd4a2f9926b",
+   "servers": [
+    "fetch",
+    "git",
+    "time"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "728123fddefe45c60c6712068fac86b23f1f5dec",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "e7b956e405f12d6f4bdb652d827da7e962d17db0",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "435dc7014408b33e7c6c32d265756278956343cf",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "b71bad92baa065f732b4c224a8149c2830855318",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "ee969e7426f20474d548cb1dcd10106e5ccf8c55",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "5ff81de697bf33f5a6adf755ea1564143061e465",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "8a3fe5970bc7f6db4543617e2594c86ed0fed794",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "781e72a640124325bb1453acaf1beaa754f8aa4f",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "2a7309707ce00d340bc8c29288084a1408f14efb",
+   "servers": [
+    "everything",
+    "filesystem",
+    "memory"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "f3222de4e84d23b1ea97413686c2fa77f6bc7531",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "5bfe0ae7301e0d0902a6a18f945c4b9d5c02ec24",
+   "servers": [
+    "filesystem",
+    "memory"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "d35ed526b24fe637ec379cad1fff2efc700c9cab",
+   "servers": [
+    "git"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "e07a11edd1b7e6ef178fa9eb72e4680273b74d92",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "3f140edb21729ca1016e012f1e63f77bb4ba450b",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "b17b76ac3be801b0edf9b7554dbd9e1eeea434cf",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "41a758c288398b7aa2b38f6ddaad43dd60e6498d",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "b766bc2488f2692248a0b7ea736806bf94e17091",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "39c66a4ba9fd3e3c1f74a86b9b191f8bf0cf3beb",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "1fbdd4eaf948f883e374af0b18cba3b8b7678e8e",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "db2a4fc70c7da86e79d3151cffef50b1dfeea229",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "aef22c88090f3cb651cb970e05b003ceb55e62cf",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "92f03ec077622ac8f97bc76d977c7ca3ab83f634",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "c583da0291ee872b5f63612fdfef2df79ac65a84",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "43d93afa4043b7cb7ddad692a45e4a7357900052",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "ee12fb1446585fe27407d4fe1a0205c3feffefa8",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "8da06bc446aff78ff8829534aa3dc78d12b44c8b",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "8b836f7c0291ac199ab4c7d13b7516a64f6462a5",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "eabad3f48fceb044006bed0bed2f10e5f0331a70",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "0c79e066128b580dcb39348ff24a181edd9dd7b5",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "20a1775889b4ee22317bb858060686b6623b1b90",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "e4ce738d920d6d7f29b6f72805df625c402455da",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "8b912e12f85eaec80832ef3d310b64e120a8919d",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "9b1570af3c4e04edd61f47cba7f2164b6b297b3a",
+   "servers": [
+    "fetch"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "a80becd7c5f4cecadd01097abbb1278f4a4718f3",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "97e9fe344867d8392f9fa889f0a82f1cdc25bdad",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "7768af5a0e39bd1b0f909b65c20e7a3fe6e3c0fc",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "99ba0c60a1b61556f8f30a03e0bf68328ad9331f",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "6017ed304d0df3e23415182c408ee05fc0b523b9",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d2dfef37cbe1c5577c2afe624b5d8e3077b7f283",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "df1dd3f87ad501d69ecaa4db591b5d1a0a8ab257",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "c6ca8c664df7cc7dcb22c61ff89c0d65df949096",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "6ca876fe615de796bff06c018ed0f576dddadae6",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "be1350b172272e52002375c128bc5253938d2dc7",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "c5fda368ee4fce8643e3f44203c6b00b98b3e5d1",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "6d4fa8e685db133601e2cbbc4d6171de26616418",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "bf689d7a8c9b971050732f28b06b84a72862d7a8",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "2c2be3e4c3b74dad18477aaea1578944efd653cf",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "9a8da68746fdc74a0ddbd517fa3c922bcd2c8c5a",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "2af0580be4425222140aeaf2ba45e43bb1b97b33",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "cb01940da22b654d11aeb22edf457b6b60db276f",
+   "servers": [
+    "time"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "956e7f9e870b441c7208342438e3510299a5c5cf",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "886c2f82e1d952436be62f6e175fa8c51579e682",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "44d3659e83febee2f8233a82ed06b60c1804adb1",
+   "servers": [
+    "time"
+   ],
+   "classes": [
+    "annotations",
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "af8a01b598ba5d8037c574a7ef77f2a7bf98c444",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": [
+    "annotations",
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "d148379339b1fceaa2160822ee72b5eb000e9fdc",
+   "servers": [
+    "git"
+   ],
+   "classes": [
+    "annotations",
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "533b9a3ae31f8896d2a402bea1b914e008e57b7a",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "c4d0cc4e0041f72f9f05c6eb16fe818753f9aeac",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "baf1306ac3f29ce329486a8277c3415fb3d332e8",
+   "servers": [
+    "fetch"
+   ],
+   "classes": [
+    "annotations"
+   ]
+  },
+  {
+   "commit": "fed94f819c895e27e1a748aa703525cd3148b41d",
+   "servers": [
+    "fetch"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "27148ef87d8836a0ca138b807866967cca04ca7a",
+   "servers": [
+    "memory"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "93f89b1ecb1443714b28cdb542969363bb932fcb",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "35bed663e06c5985aafc04c8483baff8cad341e6",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "135a925c04f37ef3b80d87cddd812c964b485853",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "3a2e1fde2252749df82773e7accc5d1976d20313",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "942d8f155e44242a34aa89f6943f2c21eac3047b",
+   "servers": [
+    "memory"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "25b4a5dc32911b2054f8a9351aa4058ebd552cd0",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "eced757aa70878e93c7abe6e32fb51404e339ba2",
+   "servers": [
+    "git"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "2eb63af9f166b45cdcc3c348415ab18c0aab7429",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "65e68d3f382b8e097e16d665808d28c3f13b6f71",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": [
+    "annotations",
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "3f173d6f674cb1e33d45ae724dfc334e1e3a6e73",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "eed581eda6d76eac3229bb73b3555cc1bc18edc6",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "e05bef2fed8148534a6d1209a228989382adeba5",
+   "servers": [
+    "time"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "3f867a0f70ad5427abe45b7cabc620449c70bb30",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "bd3d538d0e18cc1eb14a4f9d7f29628f2287d2f0",
+   "servers": [
+    "time"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "98845dc6de01d03076b381b8aa50196e8fd2da28",
+   "servers": [
+    "git"
+   ],
+   "classes": [
+    "annotations",
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "3a412f57262e9ecada94dd7d44fc5367c5e64c80",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "9a1cdf38348b3ee0752e48ea61295889a11b63b0",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d665e43ee75484889c6910f5fa356b530badbbbf",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "6575d8705e95160b3dbfe380da8c0c5e01b170e0",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "9b46a586663e1d6a32e569001fbbb1326cb99073",
+   "servers": [
+    "git"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "ea2997b807b157978c0e18760433c9fedb8a20d4",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": [
+    "annotations"
+   ]
+  },
+  {
+   "commit": "4441e23c4c9e9c6d415b0ef5abb79c00e31f08ce",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "e8138f9c9ecdc0007e6e1c7f31bbd0b34894df9d",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "9192ea3655cbe4cda51f42c33749008867d298c7",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "fbddfb02d8fe8d9fefb29f3e468241c40a490359",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "01062fc80b9c70355a6216d10c564cf9459e2680",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "22ce3e52148f95bfb991dbfd84d9bcaecb4678f7",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "1a7b9f975e0390183d18280bf898cea53e631cf3",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": [
+    "annotations"
+   ]
+  },
+  {
+   "commit": "4b54ad6e330f295d9c7b8701bd52a9fa36095c7e",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "d7ebd6fbce355230b0ab1c383da07d23f90368d8",
+   "servers": [
+    "memory"
+   ],
+   "classes": [
+    "annotations"
+   ]
+  },
+  {
+   "commit": "7fabe2ad3659f8f0ca5a61176c9066b5588d70da",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "215815d1e3d0c2bedbe6038f82675db4bb36ac84",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "1860bb120b56a2f038a825d222138b385f94bc4d",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "790d7cd0435e78535f496ba1e895d0aab92c4ada",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "f438a620a601cf5ed489cc476d93066573f8c4f2",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "b7471abf632062f68ae5a7120de4d2c864ed113a",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "e615660eaad45e835823c369600d3394c62b7ce2",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d98c8566ef278a6caf802b7db8f647ca1e377981",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "f1d8b59a9b3def37b00fb964a543c60e8176abe4",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "f3e5d36819cf68cc732c66e854e4a83fc40bb2b0",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "322dcf02e79f9a2dc74a32dba1337a42dbf74e02",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "1002969d59dc1e1a6e6754ecea7d12c689833c6d",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "fb31aa5ad2852ac2cb272fc7de7225547e1ed870",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "b57b04c479d87a312728378a321beab0c1baec64",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "dfe9187334af83208a27ba871abc4d729e39685d",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "30afc34bfcc851ed0175b727c45320de57c3fe6b",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "15f16b9ff8ff68350f16dec80e4d2761dd05c9be",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d449df5aa25281b138406e0376420c060adbc04c",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "adae634c908c7cd30777a57280940115447bf1ca",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "efbeb274aac27f002c22ccbc9f4236de734b3ab2",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "f3070edd753b5fdcb8677bf3f99f878e17160b94",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "72891bdd6da59316463c5804ee054dfc18ba43b1",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "5a91588a4604d353287a3051931f71861ff8236b",
+   "servers": [
+    "git"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "c544ab4471e3ee3f263fbf2e696647086429a433",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "aabba3f4d624c150220cc632c9ceb6d64cbdac67",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "b4c0c809837dc7e4c52875e02cd41be3743046ed",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "e50ba17c2d9a7fe6eb0aa58681b194169c4fe34b",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "0b9583255d1d49863607ed8063aacec1b59170bc",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "adc62f7770f1ba125da2329c0d6016b4d6710e9b",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "50f1be9257ff642b48d899cc22077b08a0325add",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "e220d444a304630db4eb5acb240a6afc72d220ab",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "9130496ad3a64483d4bd9414111327b1dea39fb0",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "645a18d09ebcf7be346182aa03d1fe6274a744b6",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "344a4bdf3914bebb514a8f27196aa96db2e3b828",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "df743d41b076691c3aebc90bf1a0943e6935fcce",
+   "servers": [
+    "memory"
+   ],
+   "classes": [
+    "annotations"
+   ]
+  },
+  {
+   "commit": "91d3745b9dd604c503e182aef19a9caaf85f0629",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "f0c74aac70ab45d22b7d9e9373cd09460ec3e82e",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "81a1e63b261fbe169e7f729aeca0a392b473ded8",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d4a8eb0dd8b889a047938a6be0783923dd174ff1",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "e7f2595f52f61970048ecadb2bcb0c31e74666cb",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "5bc01b34300eca6ce013a8961e27fd7eb620b0ff",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "938068426317826959070ef581702551e1a46049",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "e57ceefae796e85c51a5a0575b5a7e7e58987c90",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "b63b7049a36f9f1babdd235bfb8d84c3a563ec7a",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "42661646b8283efbe1500c0f14d05f31b16cd582",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "5e811d41fa43d843164f7c7463ab580e951187b2",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "64d488da642ecef61f3651a7cd565980a010ea5f",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "a2fd82c6e995d8dc8ac10831bb0c173f7126612d",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "c0d81fcb967db28c47276bc42a6c72ad576f550b",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "f85cb8f468c798971e7d4f06a7b60461d0f5ee94",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "24ce09fc4e8bf33a1fc10dce6c340d3f8af73b45",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "db4cf2b83bde3ecfbcd887007a048695e125307c",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "3f9dd797999feeb69127632935d0d9e56ca80e5e",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "005e7e6ea55a61300f05bd2e02a02bc0822db0f4",
+   "servers": [
+    "fetch",
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "2b2e2a2f58e23e4921c1697eb79882027d702fb7",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "916cdc9c0f753cc7940d546a9d2dac39e090acce",
+   "servers": [
+    "git"
+   ],
+   "classes": [
+    "annotations",
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "50c68234b09c95cfa3789ea9cf4da36d369bc9b8",
+   "servers": [
+    "fetch"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "400777f651985b75df32c6121cffbee3805887ad",
+   "servers": [
+    "time"
+   ],
+   "classes": [
+    "annotations",
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "c2df185d1b0a35cb8b02a76435efd9225160e58d",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d6fd666467c4615828067f3bc2ab4e6d08c3e4a3",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "7bb70f6f78acea1e986fe0c1f716304bb6bdcc2d",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "2b830d43d66cbed6345aec24889ec9df5618c21b",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "0d01ee5dfb481738c3d17da2be5d30e9472777c9",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "88410f8102fdc83a689c7c37d710d5cb704730c4",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "8eea6d972ab1668de8efbc5d7ea2067e14126dab",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "annotations"
+   ]
+  },
+  {
+   "commit": "ddbd1903a45d2c384bc1a1e8e7e74dae9c7c71fa",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "d9ce091a65cb4d142889573f939be489181f2697",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "4416643cd0d5aa8dd00ed11ca50af7bfcc0533d1",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "d19037ad4d1c0d050d17f5c49fb66280d9b4cd44",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "7f3b522fae6e3d176d30dc2000344d48ffbdebf8",
+   "servers": [
+    "everything",
+    "filesystem",
+    "memory",
+    "sequentialthinking"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "9ef661c8695cc052823ada960b8d7366a452bdaa",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "27b2d2415cdc0ad13782edb8b6c3cecd7846b78a",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "annotations",
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "89d6642e7e174412bed345a00bb03f91e2790b37",
+   "servers": [
+    "filesystem",
+    "memory",
+    "sequentialthinking"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "38fa696473ec9d83c87b470155693c174440c15d",
+   "servers": [
+    "fetch",
+    "git",
+    "time"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "01c274fab3235a9ca9546b97f17287bb70892c6b",
+   "servers": [
+    "fetch"
+   ],
+   "classes": [
+    "annotations"
+   ]
+  },
+  {
+   "commit": "eda464643a064d1a73c9fca5cbd6d8aeec6b7dc9",
+   "servers": [
+    "fetch"
+   ],
+   "classes": [
+    "annotations"
+   ]
+  },
+  {
+   "commit": "c6f2dda9f4ad75f85bd53dc46d7d6a707f23878c",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "3e41913b7bce72640b846254cf2129528ad5ace2",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "4d2d9e52dc38d3c9f66ed6d4b1fde0cabd42cbbe",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "43980dccb757098143a11b5675a5a1262161c9b1",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "3836cf8d0261f53923283d4b8a25a5b1f8c2f568",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "dcaa6fe36081953c371cd41cb55b124219c6191d",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "92f9558fbf0dbd0f1fb67d223a02c3ad5c3ad6bf",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "3f6aaf4ff6b3d48243f8a94f1ea8dafb574de5ad",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "b503c69613bc69425efe3ff72ca0e741f0f4708d",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "564e84d6ae05061ad269cb26511bdd2899e73224",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "a13e809d95d6771159483a69e707d0466a9fe1b1",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "423fe6b7fca01b186443b5e21bc7440fe431bb64",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "2b74b005f218b31b1422387b8360fada7f9a1158",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "de49bdd27bb85ad889ed43d3b67aafb5deaca4d6",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "bea1c9a1bd623aea093a4408b0f71e95cd0e1d03",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "5ea217b57e042714c6cb29bb03502ce1c6d638c4",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "ea2219dc28ed853b76670ca670cc60ebefcf5b20",
+   "servers": [
+    "time"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d52c223121209f44c30ff867d9fc4665155f91de",
+   "servers": [
+    "time"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "623a8dfd436fa1a2b54c791902527fc22a742962",
+   "servers": [
+    "fetch",
+    "git",
+    "time"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "019d40cdb797c36ffd75ffc2c9205c265b4990c1",
+   "servers": [
+    "fetch",
+    "git",
+    "time"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d13408dcdc0845d4ce1d323c7a05adf309852e31",
+   "servers": [
+    "fetch",
+    "git",
+    "time"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "b5af22668592700c02236d737f9836c42654edb6",
+   "servers": [
+    "everything",
+    "filesystem",
+    "memory",
+    "sequentialthinking"
+   ],
+   "classes": [
+    "annotations",
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "15c8b0c64da319f4eb68fbd064cd68ebe92be64d",
+   "servers": [
+    "fetch",
+    "git",
+    "time"
+   ],
+   "classes": [
+    "annotations",
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "35becbdacc22881347d08833a87dc9e6ea3dfedd",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d3b2af9c50838c8dc4d4e335979043b44f74f754",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "06e6bf96fc4edc8025d6c907ea02d331a164f188",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "a6c2682f5cd526081df0f59e3b726149985e8999",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "e0bf956caf4b83e31bfe1e85b9ed494863f84889",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "59f5661dbe5a011affbd915b4211013e5ab55ff3",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "8c2cedba827634217dece34c6bc0da3c756734c0",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "89334d4d93d70478458d7a889a3b90ed13d735f6",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "4ddd6ce6d89ad3a9b5a4294fadc8bd2d993fc5e3",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "67b744a5bf0589f9c67c8b3f27b4b1a58a6ad0b2",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "3140924c8f8629032d578dc2580a36571ae7ede1",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "ffb7a76d22fe407eabe347dbeff58b9584eb8ac2",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "eba958875a8eb217382d106fab7d7fe21d518ad6",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "fc7a9bead0996d31de4e9c32aa5a4419cfa925c8",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "63c1d4dd42127eb4ac6f0391e05e16f559562dc6",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "6af4d0d7c311b46a88468589a2044aa821b97b25",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "6a36cac4b3c34e7bbbe138ce0fea6d5c0367b2c6",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "fd00af1e6f022923f563d5a9fc92e55e7b7805d9",
+   "servers": [
+    "time"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "7d824619747ff48b6bfb98174b9317ccd0f697f5",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "463c402f37be4e7a47d315e133ec0833f2ca8041",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "7a24a114cb78c78602b395b2eaa1b0652279be11",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "2189a3daff51290f21d304832f129b4588850c64",
+   "servers": [
+    "time"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "5c04d74ff6430ae82763aae76b3b1e585f5f13fd",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "9a81d42b159f6e079898b0c54aec09ad050631cc",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "01075ca951aa9046a3cf9e07d9a141ae418299eb",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "b09395c4b4d2d6f7bbe2f0df6ec5d030f69fb170",
+   "servers": [
+    "git"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "7bcb80226551e7bd4a66b2f5dfa3e326d14743d5",
+   "servers": [
+    "time"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "7be08e97f399721c215de52bfb74a5030c20f78f",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "c998563c339157f6f6b53d857a351bf6ed841238",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "315ad505990909aa6b1288ed24405801cc7ce393",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "cb2cd0d598755b097a11690212a2b9d85dc433a9",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "2309e089b12385650e52784e26668aabdbc9b74b",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "a25a409dbfcf26bfafb2a644b05a5f6f799c60a8",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "b2590747809515d6660fb027eef1da3a61928745",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "7dc802f914a727e840b65712b0a9fbaf7fe1c2b5",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "c0be919be6c1814ddb8efb820d560d33459f6152",
+   "servers": [
+    "time"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "9121b98a3db8c1f5f7fc768e4cb3f2358cdcb528",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "15eabc8c74ca4bacabbb1de21d7dad661e4dedc8",
+   "servers": [
+    "git"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "38166eedc2987cbf58f5dd8914839b1e5a509267",
+   "servers": [
+    "fetch",
+    "git",
+    "time"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "4721f93a4af1a1d6535053adf428b6604a8d21f8",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "62407eef8994b1a2401f00f5e40d33aa97ccaa0a",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "63ddfd712d7049fd54adad1ab266cf56ba1ddc75",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "8a4139c3d71b66e95d2f7cd2bc485d4781ecf1d7",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": [
+    "annotations"
+   ]
+  },
+  {
+   "commit": "f7af617ead2d4c7faf10338159a280d6387a1475",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "b5c5cccb79a5d43b41247065fb9efd174363e799",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "4731e3bdac1ab59bce58f4c25a56a54b5e343ec6",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d95dd2fb0b7451ee46001020b5b3f45f06c63311",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "f621c75a92347738f28f26c9461286764beba3c8",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "bb8aa6fd73b2a2fd68bc7084292296d2b0084780",
+   "servers": [
+    "memory"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "215fd76d8b7b65100ec62fd1a47506d76b20b654",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "819ae904cc08ab0b208ccb91addc3169b3ece85b",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "fd4dff7da877068734bee9419fa935213d66e359",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "9112039d4ca95db5d9f304215d1279be08720109",
+   "servers": [
+    "memory"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "dbd1b2e699714074c6355ddf60e1fb832f139d7f",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "8ea5e0541a448abc10f179dcb7807995336cde6e",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "6bed4c5f7c219e77fe90b9e4b14cdb9f3f7e9503",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "1b01ea6dac44d326013279c2e09d862cc9ede0c9",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "63dc92f0e95992faf9d3e339cb8a51b1090d138b",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "131d912fa2e2c2335be07d7d592b2c7a8e43475f",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d4fb2f4f11efc084d97958dbecefa12c03020bd9",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "342a3fa8ddc1eac870da35cce43a368684bfd8a0",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "86042c1568d5181de454fb575788615e5e6c4a71",
+   "servers": [
+    "time"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "5ac07dcf4894ac394fed41b5ff549ac924fdf254",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "8170cb66a50eb8e0787ffceb7b0ee9cf0132020e",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "02740b3bde5b0febad62e9d0179515408bde150c",
+   "servers": [
+    "fetch"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "c449b5e71b7c9cc926a39799a2dcf0ec401d3a20",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "3a63f52e751882e20b24e8f0c840d402348bbd72",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": [
+    "annotations",
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "df3609857708e1d5fac659f08ff7a62177173769",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "a8127ba956c12c7f6597b43765f1f7a68aee0d7e",
+   "servers": [
+    "memory"
+   ],
+   "classes": [
+    "annotations",
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "86806cc3870a112f56870e86cd36bae8239edb02",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": [
+    "annotations",
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "feb251d2fd0057570125ba0ba25e98c84f8c5b5c",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "f69122a77c5b7911cd9de60163f15b02e680cc4c",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "cbb9d5705151fc16d87290c3d0af9f898bb15f8b",
+   "servers": [
+    "everything",
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "0fc5065f8991b581f18dae71cdfb679d20c98ef7",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "4b07e9cbfb3bb074029935099947d420fdcc36fe",
+   "servers": [
+    "everything",
+    "filesystem",
+    "memory",
+    "sequentialthinking"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "a216dd9ab912129ce032eda61ddd6dae950cf44a",
+   "servers": [
+    "everything",
+    "filesystem",
+    "memory",
+    "sequentialthinking"
+   ],
+   "classes": [
+    "annotations",
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "cf0582465317e47acdaad5cb7a25b2ca08867b6b",
+   "servers": [
+    "fetch",
+    "git",
+    "time"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "f46d9578190b476b3501923ea8977d899e8db2cb",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d73f99efbfd40c3aa1b61e88728b3d49fb52608f",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "1ec570c27d977a122a619da58ae3104f7fdf8be7",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "f41b666edf470795d3724b06899dbca2d102b4e2",
+   "servers": [
+    "memory"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "c3d8e43d1f31a4ac99b7136eb7d8c7958ed9c376",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "abbbddb2e3cbf1d3c24814bdff874c3c55f652e8",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "649af5856e8fc4b8598ceb1e75cc31215a9e0e90",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "242751e8ee46c8b87e1bd82cbc2fb0cbcf8ff9ea",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "48723c95dc54ffb743650f0d75484434c8c254c6",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "96c49c73647ba8904a6916f070f282691111db19",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "3aa19f557436298c0cc514fcab5e3b5eaacc1fc3",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "a6cdbf4deac97aac5c9b76bd12d38eace78dac01",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "cda92bdaacd558192fedf1a60d2bb27510792388",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d6402efee6cc6446b23adbcb63051f9dc8612be5",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "40a8de87ed31a307c2a85cae21a78da9b7c1caf8",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "11845d51cbb42cba9695566f9134f5bd43d1216a",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "cf05b3769492ff94fbb25dad1a16c7703cd718c8",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "642a9112e7ae8081c87fa1e2f34f14f5c3e42ab1",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "18ce19763999dcf7697b00c86c3a427f01eb2919",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "562feeb2817266e0d155b9e4bff54a0233557f12",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "781a93db14c430b9410d89910f42a65a3c9d0c72",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "8102fbe27a92535754cf44d42987af150b08f105",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d31124c982401739917fd817c2a59db344529c16",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": [
+    "annotations"
+   ]
+  },
+  {
+   "commit": "97b70ee25209382fb6a859527dbb5f4cf36eb318",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "7b1170d1da1e36bc9f553f51e76e64cbfd652b3e",
+   "servers": [
+    "memory"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "0588ec098e4630e986f35dc137019f845b47d4cc",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "25e5f3a6e8fb0435dde559607146a2b417a79c63",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "3a32d1024b3d0fde13d78a2e26cb392460fe63da",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "annotations",
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "64b1cb0208cc49a4f5ae55fa71df5cf67a3cdc3d",
+   "servers": [
+    "memory"
+   ],
+   "classes": [
+    "annotations"
+   ]
+  },
+  {
+   "commit": "00ce9cf134bbcb2dd3ff7834e7211d7c26f26b04",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "6abf04eef15b6f73985215a515e2d55cd5c06056",
+   "servers": [
+    "time"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "af15c688e41e9c32a1a86667d25bba0864bce6ee",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "67a71f1b602fa3b7bcc9147a073ee8aedacce9fb",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "b60eca1b3bfcd12e2afe7000882db363a1b89f6e",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "1cdf806d21c3afdeb203c04705e8892d0f9d832f",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "c7e0c7e7302cd94a2f36be753e2b18331504407c",
+   "servers": [
+    "git"
+   ],
+   "classes": [
+    "annotations"
+   ]
+  },
+  {
+   "commit": "ae40ec239d80713c5fa892766ccf8285aecf1270",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "81f8301cd2b4a9c32d925083b86c0885b1ba9fbf",
+   "servers": [
+    "time"
+   ],
+   "classes": [
+    "annotations"
+   ]
+  },
+  {
+   "commit": "c2ee97e792655f3452bb1c1066e58f90e036b147",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": [
+    "annotations"
+   ]
+  },
+  {
+   "commit": "83b22050b833a1c64e8f7b277c60e17c79d860f9",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "1b96551ef07d64a324dd1f542d1bfb18912ed8b2",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "ca7ea2253ee0cea440cf70798b9bb93e128e400e",
+   "servers": [
+    "memory"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "93a4f763b62b7926d45a6097d0c9a5682b17dd87",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "8614dff06ff6cb0eee75af36674f1e19f035cabc",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "baf99300a2c70c9fe07cb3a45d60ab98cb95136f",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "annotations"
+   ]
+  },
+  {
+   "commit": "8f2e9cc67884ccf57d8491da1475ef1baff3271c",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "3e1be88c3bf20bcaf8cb007d190c708f69057fee",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "ae1e7a5500172f336c22facb0d7c317f416e10d0",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "9ade57133f378aad9b018e74a1a3a9acff8b5385",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "1542b65154e5514811aa157ade40c31bf58e19c1",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "a160653441da3c943a31c000cf44948fe5138f17",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "86fd903d5ff7b2c7bd8a268675948cea91d1895d",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": [
+    "annotations"
+   ]
+  },
+  {
+   "commit": "2dfa15dc6e2dd5997fbe293f11c1d80ea1c73308",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "5156cff9dcf1a724eed6b102b882ddf2e4d45b4e",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "c53a0f3799c8fe0bb2004d15fbd3214f1f8451e0",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "9c9813d9dc0b85d5daffce953501bc083e49c779",
+   "servers": [
+    "time"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "8af50b941823f14f0b4e99d3f7b8071d5b7f0cf8",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "c743a10da082e76fc85d6aff06b0bd99feec8049",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "annotations"
+   ]
+  },
+  {
+   "commit": "677f40a38f76f3983ebf54dda659543b15b23032",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "7300631a5c5a5ae538a70462a37a309071d52e2b",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "9d863fb7e66b01dad880838e8c84f5f1c5f4f2fc",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "0208e93f8500a9e8e1b641410faefa0899abe324",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "1ae217d74d2dabd231448bbaee6eabd3fae3247a",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "db96050800ab1eca4054c9f36918da8dba0832b4",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "44faf3a200b118a3f374639e73cd6efa59468b55",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "88320daffa627575f3365505f29b56aab05a5cd0",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "17aaa455bbbd28ae1912ba43912ca0f6c8608e0b",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "f8933ec3e61ec16b627c76c3a311d6b16887abb9",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "a37158bc1555ce0b1121ea98a3e740119d7fc8c7",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "9e5d5b8e4b5dd6fa4fc84cad5eb291568024aad4",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "c6daef707a0cde816c6b0e0574c9883190d6f8eb",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "1b8f376b90a4c274b44323b9db9bd1f7d6a1f0e9",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "70feb6f2b0062b586ff4e18fbd0ffb97bf24705f",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "e0f1c42159a3923fddae48937480efa86cd06eb0",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "cdbcdc551ad6a0f50ca2e78dae8f267ca35d3523",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "20527e417509a7998e81b0762eaad21177587153",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "7b8592538fce3285899b9b9636a7e2c400b331ad",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "eed70bbbdae57742c9b0401a17a8a101a6b9b957",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "0ba86f8d4fe615f11a8b7366a1252ec671ff03b3",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "29a20bfd0ae662b3def36b0a4df782c91e8b4220",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "annotations"
+   ]
+  },
+  {
+   "commit": "82cda366d68c41ce50c8d6a1cef6dcedf497ae77",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "6ad8af71303a57f8b965a0ae68a6c81b1ffaec16",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "8126179a0a157747c731f1e70728d6c6e5077ee9",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "e1c1dcfac88ba5d41aa810dcdcf4e671b4daa3f4",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "6854902775dbe2afa1d46d38fed2e4c72ac8671b",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "77deef08ce2bbe701c7994fc08b71ca306e44a4f",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "cd5b728fb63be51d68fcb8307a9ef274c3817d01",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "ba098427d65b42912cb97f82f529414e4c8cec2d",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "45ea1e21f91e02f03013a2e6c9eb8eaf28827dea",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "b8074f9b9c0a44ea10f495f894a17c6bf2e8aa7d",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "8291c0b2905d21174fe6e635841282950d808e6c",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "00b8c539f8ac0cb95d5acb83e834d2318e97cfb5",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "3f5e5cfb81a9deef716297200a509e9b89b845cf",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "299aae2f4b5f309a0cc5a89deb32f1f32c15b694",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "cb5f70cf208c67b039ebebb309391a21883433ed",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "90d1b664eeedd7f19f739378eb788028d202a456",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "79c4e510384c7961b4502f894878ddab39ac7165",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "2b60822057f6f288ac0752df6dd9e56cd8b44e34",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "f561f70002e2d409309bfd1c802f07654ae7fa43",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "9b25a3a41b71b7629bc7727069ef9912eb272c05",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "annotations",
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "18ef6aa69b2806bb2bd81a1d90d6ccb93d79680d",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "ea6fe271cd08510cdfce9099ad0cd8d12284337a",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "d3e171508848f86560f932431c804ee6089dfa99",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "40435bd7b2537ededc02886578a9dbf1c387c955",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "339e056ea0cbe864a712da73a183384229854bc9",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "2afc618ccd1f25fec6d4fbcf0c8699de72525fa7",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "annotations",
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "3d003abacbbede1456a7680403ea04d8d9d8ea24",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "e6933ca98bea8120f44c144834cf32164c0ff62e",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "48bf94a728d94c8b705b29f2f107c23b67dc5cb7",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "f759d9eaa1192a1d950971077dca55230f83485a",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "annotations",
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "904d0ea71fe19cd3da5602849dae863e04e90abd",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "27793ac93a5a76e7e40666d24b5ff498b8a91720",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "03d3da0d5570f0e845390eafc6522b9daed166ff",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "8530747606308e1e171bac5b1b07729b7a088c4a",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "320e3d8b254f174ce36c461b69fa962ac24522c5",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "328a990163ab784ce8278a2ebfad49a9c7940da4",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "annotations",
+    "description"
+   ]
+  },
+  {
+   "commit": "0bf6c6911de7de9ffcb0e2255fccf0086c5604c1",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "annotations",
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "2ce87b168ce005daed4e3aff6b77af63e31d59ce",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "08b6a501ce20903158a342fcaaf31f96c98cf8f5",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "0f3e27ef8735242224b3e2085137e8ecc2bb9259",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "1df8623bcc9c873186b7ceb8bba1dc0688d68f10",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "346c29a086d2893c2551c224d28acb71850e2e88",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "16ed05957c9a5a2dbe6d02c35ca05eff8340a143",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "8559fbd5a4745dda8dd842cf629df8bef88d8ac1",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "07867a5dd5ae26fd37c8868d4cf3c33dce1d24eb",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "7b2ff6b0645af0b3416f18339191fca39a8b3ec5",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "9084cd3a96663723b008f0b3760524ac5dcfbd2d",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "0aeb8a794de76a2c448a292a1c0eb3b34208dc5a",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "743529180e35e485c5adc8507c1020c877b5f614",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "eee9866ebba3a1da6e9b5b10b322edb2cf678e30",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "daec74fbc1d15a7a414a5f139db2cf1f55528197",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "1c64b36c78207d057ed76ac2ed4b5b0575a5db1c",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "8845118d61e53380f3d78f2d798d4277b613f3bf",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "5de886ca6311a066e506edb278b5d6ca50dc65cd",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "annotations",
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "bdb8b451d154944858e5b17f8ad31feceb65d39a",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "3154518344b13f65077d5a501d932e572b808016",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "76dcff0617946c921aad9bc4ef55eb53e8365458",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "902eed6fbf8ee18c1190ffe957941d4de84b6e84",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "99813ce5c9cdb0373a9d75d14018723420929d2a",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "84c2824f03b3cf741fdab6c6ec33a24119b76427",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": [
+    "annotations",
+    "schema"
+   ]
+  },
+  {
+   "commit": "3f2ddb047950d5a0d159a56b9e7941db92b14067",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "55c3a31690af5d3dd99924a6f019f8079d1e525d",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "b84637314f61cd4a244d3e5641207770c8239298",
+   "servers": [
+    "memory"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "88a2ac436091b1d03f5b506bb6736f893b4d75e4",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "4dc24cf349e69197c2f6a25e76ca2a6c8e30b3b0",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "6dda92b77b8bd1b87543fee29eaa0d79a5261f29",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "e68a55594340950a16bdef69aeedd193c57cea91",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "b666e7f246eeefd0c29f3370224c0c055f76312c",
+   "servers": [
+    "filesystem",
+    "sequentialthinking"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "61fe1104ee9500ad81cfcdba26e496a7e2274556",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "c9b0135aa5ee8d6f7f1c9f1e943f78ea1f187fc1",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "23b8279aaac99c79a411b411c779e189f7668888",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d6e218d0f88bf0f03fa6b05cdf87d0c209b89289",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "232258426e97797b24f28814629b69a179e9eb7e",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "072e53322bda0991917f8cfb68f3c9a5349b3c2c",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "a753cd6f3a64372b806b17aa40dbba97a0fbcc1c",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "eac56e7bcde48fb64d5a973924d05d69a7d876e6",
+   "servers": [
+    "git"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "28427d8cd10f61ff76e6f5cfda94eb48493d97d7",
+   "servers": [
+    "time"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "f8c05004d015735033eaab64ca4dacf160fb6432",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "52ab84cd6384e7d130e0e3388eb0149a65f5fea2",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "c3093739ca27de5dda95ed8d4b30cfe5fa91e460",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "4c91d59d16d87051a54a28cdbe8c7587f20a72aa",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "97c6408f04cc084b5c88315e6d9ea031e60617e2",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "a32f15750de26e21a6a515d86de6d589b749b7a6",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "c45c0e26a045cd69872db5603e07f4fa265fc813",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d32184151961c2dc4cfa054947bb1f0eea75099a",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "2b8ba4ac9fd949607c3d76db7c0cf14e6228aa6e",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d279ace6b445514cbe4a9ae483db1c61cb10fbe6",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "f51757eedbb1f6193b1e1b74cfec10c5e62015af",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "39c1ca8df07fc53ab8bfbf2802f381af7b4bec4e",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "09adff0b296dae7c93c6e02ac2690a7c2a6ba17e",
+   "servers": [
+    "git"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "ec914212651ff90fe5896f886ae58d590c827aad",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "eb58a522b3e90201711daa4b54ed30def28db73b",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "53104a65e9f3f15162d4e2ba4e871479032fcf71",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "29c9f8c58ea94dd67d55d5e80e06f67096e56c02",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "b647cb3019f8c0fe33818cd88ec623b21f8b42bf",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "fd886fac9c40c579eaffde7a00f13fa769731bfc",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d381cf1ffda963ccd04b9a5a1913595163d8bcf8",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "60eb7c28ad43403f99197d44712bb62aa62937d3",
+   "servers": [
+    "time"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "46368832ef1f25b5a1589565348f497940eaf88d",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "cf9f66c14ebf4e8b99b9647ea11965051dc2b895",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "7e1d9d9edee441e038698bfa6ac5bbb85b64320c",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "9da43bc35519692e1b8472590fb2bfa5abeb76b8",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "9d8c2dfcaf17d0fd22f8a25e10f8b1f59eee457b",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "a67e3b0a9205e76389234da69799ed52ac79984a",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "4c192aee939b73aabb9cbe3671b6224452fec480",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "704275818f3d7620501b2fecd7aaba538a1b62af",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "84a872145c1e4d93bb518fa970258aafd66ba577",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "9e28ac7fd15a5d065dc635b8172f1e868de300a0",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "bb1b418da140c260988a24ed7014844765d6db72",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "7ec0064157c19b212034bf3d9a33542cf1fd5838",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "114ad51b54a8bdab2cfb09058b594901430b1823",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "ba20bd60af827722652e5b82ce6c2819de0ccdba",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d532a5846d3418ae6748ef1a7ae0c333116ff75b",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "11a064c359d44e4197694ba4dde72f6fe79ad101",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "a83c56256ef217fb895fc16f356e604562c4922c",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d63329ded2e6eb3c6199baebcecfada70238e041",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "8dde417d103e9061ecbb4c18c5c654d69f166de8",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "0af52a9c22be97514e4bcdb110ab4f205129f0f1",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "291ef214606b9ca9f9cd7c9f8d0d3608d71ebac0",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "6a7ef8f955c282f6a834129d5f9bc5017ed74bb5",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "11195cf3ffeb9f980b813791af69503074ab2ec2",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "2de214f36a22fdb06407dddef68a552daa8642e9",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "2c922a93f9ce7c00f36d69140597656bd33e2a1a",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "f3891aaf69fed1cfc063f44558ea5a980d622ea3",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "f8dd74576b06b12fecb0342d3a6679b23f75b1a8",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "b37da4000399d76a836592e18ad5faaa4ba39d62",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d00c60df9d74dba8a3bb13113f8904407cda594f",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "ebdfa7d84f62bbf813e8a871d36620350399b661",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "0670875117bad66f5e5f2c40fd06854bd3d9306f",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "a2a83cc40ed29f6b6a425005fb808866d2b7873d",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "642f3ac192fb6634e09c68636599f25304aa0dec",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "72714ed0f10d46f269836e4a5f07963ea5b060d4",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "921f08287e59383097f5a7d7b10535ee39c8c294",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "ba9764424043c8d1ab59c8cc69ae6ff90d20767d",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "e35fd67efd442cdd551c16328089851b9db444a5",
+   "servers": [
+    "sequentialthinking"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "e9c4c9d4bacfacc41aef57f2f8048160e290a2fd",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "9dd94fd9a0db845ce827b8856f8eb49eb9a71dc0",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "78fe5d5e47cfe3edb9862204a6061b97df2ec914",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "e515378a9086c3a067042c78ce808ed6483f4c9d",
+   "servers": [
+    "git"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "2dc1a34b756e75305709ad19e3398d3a001cb785",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d53d6cc75c9ff1957f76c6b97c1ca74771af347e",
+   "servers": [
+    "aws-kb-retrieval-server",
+    "brave-search",
+    "everart",
+    "gdrive",
+    "git",
+    "github",
+    "gitlab",
+    "google-maps",
+    "postgres",
+    "puppeteer",
+    "redis",
+    "sentry",
+    "slack",
+    "sqlite"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "1f705677a930ec618b7a16d87d00cee7db747ff2",
+   "servers": [
+    "postgres"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "3adf59409c1b8fda19cca36b96774e3cedfb909b",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "2da9f339694c5098ddc4355ac0f9410a46a14344",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "9ffacb78abbb607e9fb8903e74c13e532edd8615",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "e4d856214bdd72a19d5c4564481c0157ccd5db7d",
+   "servers": [
+    "git"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "318c22b2acf9aa17dc11c1eff1f2b70caaf5bf94",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "145f893108cce6fb7a67199f91501a725aa33efc",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "26aa0f8091853ebc43d481f1e8f95cf960bb0a5c",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "3894d236c0eb54377f88991db4979cc5b4dd7d17",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "cd88954e18f164bf6e5730ce142df8f012c7c2a6",
+   "servers": [
+    "time"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "0ffd7013db3b19518007a4d25c48dc6add847275",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "abd24f63f8db83a93a746a8e29eaf6f3d01828a8",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "c53b53030d3e9f5bcf0afcb6d944bf4f7eba3b5a",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "1e7d4bc2544b875547f21f8442fa87dd3705376d",
+   "servers": [
+    "git"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "4bb9ec779e4218250fe2c2b9ef6087abc9ce1750",
+   "servers": [
+    "puppeteer"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "e30f30868fb3b1ba488c5a6ae09f60c64ebe5bc7",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "69549cc8445ab9f4189c2c867b7b8f6cca2f8d78",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "51593d9a9a8c5bd5b4c1915d889f3eda961a4c77",
+   "servers": [
+    "puppeteer"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "f93911607b165c1e0b0f0a68b6ab9647b62adece",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "ba54c9d374d96e6c8fdf823f339d3f78dd745ed8",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "e70bcd317b4dd00181b4978816c6e83df28e7a34",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "d1d79444f7bf791d153a7587dbb6924b5851c49b",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "03e9a7be0dd5abfb023b4ea9e9e39a493b732a11",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "07af15945dd722744d27e6da12c4c1c1e2fa0182",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "c0939060950d302861ea96ec86ce8ae137327b75",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "f221e958d3773204a483e509095255f234d33ed9",
+   "servers": [
+    "gitlab"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "743a9341f3b5c6671458d82dca184cfeedccdc2a",
+   "servers": [
+    "redis"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "9120679cc620e15ae702da0e6abffd47368183e9",
+   "servers": [
+    "sqlite"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "a8f84ccd764ff9408a23a4c9e7aaa906fe739dcd",
+   "servers": [
+    "sqlite"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "b3961e050d1b221ba364915f336843c219c615a4",
+   "servers": [
+    "sqlite"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "adac92f93d9b09dcb5b7ec7b531efc95f2c07ccd",
+   "servers": [
+    "everything",
+    "slack"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "b8ecbe79de1cd4e73e29bf374139f5a651091eba",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "e5477c2bd438289a01293e850fbe1f6235308f0d",
+   "servers": [
+    "redis"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "41fa29e21bf546f7098b9193c8b76ba48b46d7b5",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "9655d471f7df25fc2c48e4c8a34bac864beb8347",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "8bdd270abb97e8770f5d509e1dc8a54e86a90973",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "a04193380d1ea9c2e6bb72112affd51e1928f249",
+   "servers": [
+    "gitlab"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "4c77b645181a7f1958932b15234fd7225720b55c",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "1ac3c1da5987de17dcf5cc84a7c708da0a649156",
+   "servers": [
+    "git"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "b8d19f910e676a774cdb8228eb5f37f4217e20da",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "6a50ecadc264a12611ed30998059883f3c0f6021",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "3eee3e6872578dd67e17da950941ce0267f2fab1",
+   "servers": [
+    "slack"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "1c175614f620e6679232dff1ef6fccde9ff85682",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "f41565ce8324280fcb1a56b275e14d51f4deb7c2",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "c5de8bdf3f33090471199764370da9b0046ab59b",
+   "servers": [
+    "puppeteer"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "26ae30062233a5e15ea80b8d1feaccbce6d6e0fe",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "annotations",
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "f32332527555f9c28d8426d0ac69b14a3ed3ae5c",
+   "servers": [
+    "memory"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "52e60e6e29c41d4c6cfcb5f70e4135c413f428cf",
+   "servers": [
+    "redis"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "6279021d60e247551c314a3e092056ded90fbb08",
+   "servers": [
+    "memory",
+    "redis"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "94029e6252fe8c8f78480fb90811fd2a24fd52e2",
+   "servers": [
+    "puppeteer"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "4f93f82009d1e2c0d8e852b34f3295fee84bd97e",
+   "servers": [
+    "puppeteer"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "0490e08253541371d83dab33c8ee93e7c0c5cab1",
+   "servers": [
+    "fetch"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "db24c89c5ebc01c6d6945681e9aa2a0ba86163e1",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "d7ea463aa5dac91cf762271dad2084f7898c8a1e",
+   "servers": [
+    "filesystem"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "0f0ed351cb4b8660398449c69ed6110938f2ce7c",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "2ba960ca13c426b8296c53a5e80abade0d432a35",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "64a654744a414e76fa007063d6ea5425d17d574d",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "8fe9b4768a14dfbd36326fabba3378a3970788d0",
+   "servers": [
+    "gitlab"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "732c119c75f83b3395d39a5d3b711eba42b36c33",
+   "servers": [
+    "gitlab"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "32f49f44876ea4e8a7550cafad933b68ae7ace4f",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "6209bed479bde8894d4c431654d8c198dc3931cb",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "f35f57c33347465b261997fe6913d8520dcc9625",
+   "servers": [
+    "time"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "f3e14698c94852f4cb464d6859432b8fa2f79779",
+   "servers": [
+    "time"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "19b701baa359b4a7ee08a9421add8c2ee5d6a150",
+   "servers": [
+    "everything"
+   ],
+   "classes": [
+    "annotations",
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "88c8f5a34735adcc84a71ffa15d10032ebe733a4",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "d5f719c1a26c22cd59a6b0cc7a36de0cd4059620",
+   "servers": [
+    "github"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "df63442c3c99f1b793b9555061401d163027cd65",
+   "servers": [
+    "github"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "fe014d21362c964928dc56c7bb699bd77ad158cf",
+   "servers": [
+    "github"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "c701fe7dea7dab842fba2764ff81979ba02fe682",
+   "servers": [
+    "gdrive"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "fc32e8712985b596c5e657fa85f2c63c5b3a422a",
+   "servers": [
+    "git"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "53f4a23b7388bc56ec096d16c0b662c47ddca9d5",
+   "servers": [
+    "fetch"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "de256a48b1155ce11d0b3f78c5aebc374ac6996d",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "eea524abcf884def276d1b1a28838b62c238b0d0",
+   "servers": [
+    "github"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "339a7b67088dab021467c36110740db8eb349173",
+   "servers": [
+    "github"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "cfd613693c9f0072b6ae7b46de1ea67473fcba92",
+   "servers": [
+    "github"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "8016e366cd0fff812f7ae7aa134d314c8aaa5197",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "dac0b7cc343dcdc1805a892336ecf8824e381ba3",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "10f0aec693273a30c16d4e1c03c61914d759a24b",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "3e1b3caaec9c7525ef2641ebc29bb57447d0b787",
+   "servers": [
+    "github"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "272e26935b7450216069256d0dd6331e1ed3a22f",
+   "servers": [
+    "github"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "10bd24dd02af122965b84d7327495e67e55f14f1",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "ff2f2c5347e442fbe6c070b7bd292a170e6a4b3d",
+   "servers": [
+    "github"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "fb421b4837b87a5edeea993ecd794cb4f3325b82",
+   "servers": [
+    "github"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "e921c2725cd8103987f34da69f3c4b42a3fd0005",
+   "servers": [
+    "github"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "b8b7c1b7844c73e88fb624d08734dc9e4ba87c85",
+   "servers": [
+    "github"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "42872be9a2ea8d76e26f8b0774faced5624df3c1",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "835be7f85598863a52a80e142c80d097d0176aef",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "7c72d987f9a695a6e82973a025acf8d0847a01a0",
+   "servers": [
+    "github"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "a79ec67d9c18721ad58f5d626f6fd1c0e954289f",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "0b3359fbf91dba1d3f19f3c1391bc1ab3d2f957c",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "4ec840cb4a9bdfe14d6f3573211f38ae4190d54f",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "6b9e9834075157666a106e90c789da1c36a27ade",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "9f43900170c35cf141dd882eb1049a6a8c2dbb28",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "b4e5754c6562a7156b7614ad400ab14093a0dc85",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "83909ddf95d2a9f9c208f19d179730500202897e",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "f8915fe9aa250072d641805af32133009213e4a0",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "7a89bd5f08362d460cbe0d7910306a277a668bff",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "6fdfeebdbe1f1929a3b535eb0e6e0c67ad8dac04",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "d751289f9cb09b2e8707afee62973ce4960469fc",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "2218a0f442e29bd9f274221efe3269688b571a18",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "ee874d7b5b08376fcf08f2c08344ccd14b26c822",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "150e9cc560baa97fe9c592595320dc95471fb5cd",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "ca2c6f93241bff6557a7d61d4026f25914ec75f4",
+   "servers": [
+    "github"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "534b90cfe0b927edb53127e955c880d959bc7cf1",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "0ecd2049abf51e49383ab395418ecf7c6a0ed709",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "f4122ff231fa3d07d497d082dd2e43374eb8c54b",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "d9ae0911b9034103e5959ff16fb6290ca3ec371b",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "a56242dfdc61d82f65805d995b64df5c1ef74ba3",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "90265c27d2b8ab7c5c2a3848cb295990ab4fda2b",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "59b831f3267d2a0beb49a5faec77aa806ef77f22",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "cecd241500e0174761f8daf4dc98fd15cbbffe02",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "ebecd590e2d190c63918ac648943e791130b7127",
+   "servers": [
+    "fetch"
+   ],
+   "classes": [
+    "schema"
+   ]
+  },
+  {
+   "commit": "6ec4dff99ac9dd7c02c7b3e5bb371525bd32da24",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "a47abf5cceccaf62f60302d24e9bcc21f162e00a",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "ac7592f71a41bb7abc1cc627ffe3bf634e41bd28",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "f42cf77d5747939379244592681d3c9e9f2e7cf0",
+   "servers": [
+    "github"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "353fbb8d0ae37969d2c39996a986664c943241cd",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "9e25ffd59966aae245f5fd2642769a295a077c5e",
+   "servers": [
+    "github"
+   ],
+   "classes": [
+    "description",
+    "schema"
+   ]
+  },
+  {
+   "commit": "ae0197e37435f5cc448f410304c69b01a19ede6f",
+   "servers": [
+    "everything"
+   ],
+   "classes": []
+  },
+  {
+   "commit": "7fd318d2ce9cc210d12758090c2e01c8325edeaf",
+   "servers": [
+    "slack"
+   ],
+   "classes": [
+    "description"
+   ]
+  },
+  {
+   "commit": "ce727603029e1e3e7f515287551b60c09c98c699",
+   "servers": [
+    "fetch"
+   ],
+   "classes": []
+  }
+ ]
+}
