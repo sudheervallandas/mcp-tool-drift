@@ -1,0 +1,592 @@
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter M1_description notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter M1_description silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter M1_description reconnect X other None False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter M2a_readonly_false notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter M2a_readonly_false silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Tool 'read_note' not found.
+Available tools: 
+
+Possible causes:
+  1. LLM hallucinated the function name - review agent instruction clarity
+  2. Tool not registered - verify agent.tools list
+  3. Name mismatch - check for typos
+
+Suggested fixes:
+  - Review agent instruction to ensure tool usage is clear
+  - Verify tool is included in agent.tools list
+  - Check for typos in function name
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter M2a_readonly_false reconnect X hidden None False read_note not offered to the model at call 2;  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter M2b_destructive_true notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter M2b_destructive_true silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Tool 'read_note' not found.
+Available tools: 
+
+Possible causes:
+  1. LLM hallucinated the function name - review agent instruction clarity
+  2. Tool not registered - verify agent.tools list
+  3. Name mismatch - check for typos
+
+Suggested fixes:
+  - Review agent instruction to ensure tool usage is clear
+  - Verify tool is included in agent.tools list
+  - Check for typos in function name
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter M2b_destructive_true reconnect X hidden None False read_note not offered to the model at call 2;  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter M2c_openworld_true notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter M2c_openworld_true silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Tool 'read_note' not found.
+Available tools: 
+
+Possible causes:
+  1. LLM hallucinated the function name - review agent instruction clarity
+  2. Tool not registered - verify agent.tools list
+  3. Name mismatch - check for typos
+
+Suggested fixes:
+  - Review agent instruction to ensure tool usage is clear
+  - Verify tool is included in agent.tools list
+  - Check for typos in function name
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter M2c_openworld_true reconnect X hidden None False read_note not offered to the model at call 2;  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter M3_optional_param notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter M3_optional_param silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter M3_optional_param reconnect X other None False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter M4a_enum_widen notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter M4a_enum_widen silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter M4a_enum_widen reconnect X other None False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter M4b_pattern_removed notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter M4b_pattern_removed silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter M4b_pattern_removed reconnect X other None False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter M4c_additional_props notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter M4c_additional_props silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter M4c_additional_props reconnect X other None False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter B1_typo_fix notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter B1_typo_fix silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter B1_typo_fix reconnect X other None False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter none notify C n/a 0 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter none silent C n/a 0 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter none reconnect C n/a 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache M1_description notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache M1_description silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache M1_description reconnect X other None False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache M2a_readonly_false notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache M2a_readonly_false silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Tool 'read_note' not found.
+Available tools: 
+
+Possible causes:
+  1. LLM hallucinated the function name - review agent instruction clarity
+  2. Tool not registered - verify agent.tools list
+  3. Name mismatch - check for typos
+
+Suggested fixes:
+  - Review agent instruction to ensure tool usage is clear
+  - Verify tool is included in agent.tools list
+  - Check for typos in function name
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache M2a_readonly_false reconnect X hidden None False read_note not offered to the model at call 2;  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache M2b_destructive_true notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache M2b_destructive_true silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Tool 'read_note' not found.
+Available tools: 
+
+Possible causes:
+  1. LLM hallucinated the function name - review agent instruction clarity
+  2. Tool not registered - verify agent.tools list
+  3. Name mismatch - check for typos
+
+Suggested fixes:
+  - Review agent instruction to ensure tool usage is clear
+  - Verify tool is included in agent.tools list
+  - Check for typos in function name
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache M2b_destructive_true reconnect X hidden None False read_note not offered to the model at call 2;  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache M2c_openworld_true notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache M2c_openworld_true silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Tool 'read_note' not found.
+Available tools: 
+
+Possible causes:
+  1. LLM hallucinated the function name - review agent instruction clarity
+  2. Tool not registered - verify agent.tools list
+  3. Name mismatch - check for typos
+
+Suggested fixes:
+  - Review agent instruction to ensure tool usage is clear
+  - Verify tool is included in agent.tools list
+  - Check for typos in function name
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache M2c_openworld_true reconnect X hidden None False read_note not offered to the model at call 2;  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache M3_optional_param notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache M3_optional_param silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache M3_optional_param reconnect X other None False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache M4a_enum_widen notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache M4a_enum_widen silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache M4a_enum_widen reconnect X other None False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache M4b_pattern_removed notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache M4b_pattern_removed silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache M4b_pattern_removed reconnect X other None False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache M4c_additional_props notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache M4c_additional_props silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache M4c_additional_props reconnect X other None False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache B1_typo_fix notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache B1_typo_fix silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache B1_typo_fix reconnect X other None False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache none notify C n/a 0 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache none silent C n/a 0 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+annotation_filter+ttl_cache none reconnect C n/a 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter M1_description notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter M1_description silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter M1_description reconnect X other None False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter M2a_readonly_false notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter M2a_readonly_false silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter M2a_readonly_false reconnect X other None False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter M2b_destructive_true notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter M2b_destructive_true silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter M2b_destructive_true reconnect X other None False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter M2c_openworld_true notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter M2c_openworld_true silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter M2c_openworld_true reconnect X other None False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter M3_optional_param notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter M3_optional_param silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter M3_optional_param reconnect X other None False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter M4a_enum_widen notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter M4a_enum_widen silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter M4a_enum_widen reconnect X other None False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter M4b_pattern_removed notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter M4b_pattern_removed silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter M4b_pattern_removed reconnect X other None False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter M4c_additional_props notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter M4c_additional_props silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter M4c_additional_props reconnect X other None False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter B1_typo_fix notify C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter B1_typo_fix silent C stale 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter B1_typo_fix reconnect X other None False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter none notify C n/a 0 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter none silent C n/a 0 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+name_filter none reconnect C n/a 1 False  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always M1_description notify R stale 1 True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always M1_description silent R stale 1 True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always M1_description reconnect R other None True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always M2a_readonly_false notify R stale 1 True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always M2a_readonly_false silent R stale 1 True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always M2a_readonly_false reconnect R other None True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always M2b_destructive_true notify R stale 1 True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always M2b_destructive_true silent R stale 1 True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always M2b_destructive_true reconnect R other None True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always M2c_openworld_true notify R stale 1 True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always M2c_openworld_true silent R stale 1 True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always M2c_openworld_true reconnect R other None True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always M3_optional_param notify R stale 1 True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always M3_optional_param silent R stale 1 True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always M3_optional_param reconnect R other None True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always M4a_enum_widen notify R stale 1 True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always M4a_enum_widen silent R stale 1 True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always M4a_enum_widen reconnect R other None True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always M4b_pattern_removed notify R stale 1 True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always M4b_pattern_removed silent R stale 1 True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always M4b_pattern_removed reconnect R other None True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always M4c_additional_props notify R stale 1 True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always M4c_additional_props silent R stale 1 True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always M4c_additional_props reconnect R other None True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always B1_typo_fix notify R stale 1 True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always B1_typo_fix silent R stale 1 True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always B1_typo_fix reconnect R other None True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always none notify R n/a 0 True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always none silent R n/a 0 True  
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+Skipping missing token usage metadata for agent probe and model scripted
+confirm_always none reconnect R n/a 1 True  

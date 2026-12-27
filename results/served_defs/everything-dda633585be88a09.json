@@ -1,0 +1,66 @@
+{
+ "deps": {
+  "@modelcontextprotocol/sdk": "1.24.0",
+  "cors": "2.8.5",
+  "express": "5.2.1",
+  "jszip": "3.10.1",
+  "zod": "3.25.76",
+  "zod-to-json-schema": "3.25.0"
+ },
+ "key": "everything-dda633585be88a09",
+ "ok": true,
+ "protocol": "2025-06-18",
+ "rev": "0aeb8a794de76a2c448a292a1c0eb3b34208dc5a",
+ "server": "everything",
+ "tools": [
+  {
+   "description": "Echoes back the input string",
+   "execution": {
+    "taskSupport": "forbidden"
+   },
+   "inputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false,
+    "properties": {
+     "message": {
+      "description": "Message to echo",
+      "type": "string"
+     }
+    },
+    "required": [
+     "message"
+    ],
+    "type": "object"
+   },
+   "name": "echo",
+   "title": "Echo Tool"
+  },
+  {
+   "description": "Adds two numbers",
+   "execution": {
+    "taskSupport": "forbidden"
+   },
+   "inputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false,
+    "properties": {
+     "a": {
+      "description": "First number",
+      "type": "number"
+     },
+     "b": {
+      "description": "Second number",
+      "type": "number"
+     }
+    },
+    "required": [
+     "a",
+     "b"
+    ],
+    "type": "object"
+   },
+   "name": "add",
+   "title": "Add Tool"
+  }
+ ]
+}

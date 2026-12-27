@@ -1,0 +1,117 @@
+{
+ "deps": {
+  "@modelcontextprotocol/sdk": "1.24.0",
+  "cors": "2.8.5",
+  "express": "5.2.1",
+  "jszip": "3.10.1",
+  "zod": "3.25.76",
+  "zod-to-json-schema": "3.25.0"
+ },
+ "key": "everything-3138efca3797550d",
+ "ok": true,
+ "protocol": "2025-06-18",
+ "rev": "1df8623bcc9c873186b7ceb8bba1dc0688d68f10",
+ "server": "everything",
+ "tools": [
+  {
+   "description": "Echoes back the input string",
+   "execution": {
+    "taskSupport": "forbidden"
+   },
+   "inputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false,
+    "properties": {
+     "message": {
+      "description": "Message to echo",
+      "type": "string"
+     }
+    },
+    "required": [
+     "message"
+    ],
+    "type": "object"
+   },
+   "name": "echo",
+   "title": "Echo Tool"
+  },
+  {
+   "description": "Adds two numbers",
+   "execution": {
+    "taskSupport": "forbidden"
+   },
+   "inputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false,
+    "properties": {
+     "a": {
+      "description": "First number",
+      "type": "number"
+     },
+     "b": {
+      "description": "Second number",
+      "type": "number"
+     }
+    },
+    "required": [
+     "a",
+     "b"
+    ],
+    "type": "object"
+   },
+   "name": "add",
+   "title": "Add Tool"
+  },
+  {
+   "description": "Toggles simulated logging on or off.",
+   "execution": {
+    "taskSupport": "forbidden"
+   },
+   "inputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "properties": {},
+    "type": "object"
+   },
+   "name": "toggle-logging",
+   "title": "Toggle Logging"
+  },
+  {
+   "description": "Toggles simulated resource subscription updates on or off.",
+   "execution": {
+    "taskSupport": "forbidden"
+   },
+   "inputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "properties": {},
+    "type": "object"
+   },
+   "name": "toggle-subscriber-updates",
+   "title": "Toggle Subscriber Updates"
+  },
+  {
+   "description": "Demonstrates a long running operation with progress updates",
+   "execution": {
+    "taskSupport": "forbidden"
+   },
+   "inputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false,
+    "properties": {
+     "duration": {
+      "default": 10,
+      "description": "Duration of the operation in seconds",
+      "type": "number"
+     },
+     "steps": {
+      "default": 5,
+      "description": "Number of steps in the operation",
+      "type": "number"
+     }
+    },
+    "type": "object"
+   },
+   "name": "long-running-operation",
+   "title": "Long Running Operation Tool"
+  }
+ ]
+}

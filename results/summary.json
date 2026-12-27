@@ -751,9 +751,9 @@
    "version": "2.84.0",
    "config": "annotation_predicate",
    "rel_cells": 24,
-   "R": 3,
+   "R": 6,
    "C": 0,
-   "X": 21,
+   "X": 18,
    "RC1": 0,
    "RC2": 0,
    "RC3": 0,
@@ -763,11 +763,12 @@
    "errors": 0,
    "prompted_call1": 0,
    "cells": 30,
-   "stale_view": 16,
-   "view_known": 16,
+   "stale_view": 8,
+   "view_known": 8,
    "by_delivery": {
     "notify": {
-     "X": 8
+     "X": 5,
+     "R": 3
     },
     "silent": {
      "X": 8
@@ -829,8 +830,8 @@
    "errors": 0,
    "prompted_call1": 0,
    "cells": 30,
-   "stale_view": 16,
-   "view_known": 16,
+   "stale_view": 8,
+   "view_known": 8,
    "by_delivery": {
     "notify": {
      "X": 8
@@ -848,9 +849,9 @@
    "version": "1.29.0",
    "config": "annotation_callable",
    "rel_cells": 24,
-   "R": 3,
+   "R": 6,
    "C": 0,
-   "X": 21,
+   "X": 18,
    "RC1": 0,
    "RC2": 0,
    "RC3": 0,
@@ -860,11 +861,12 @@
    "errors": 0,
    "prompted_call1": 0,
    "cells": 30,
-   "stale_view": 10,
-   "view_known": 10,
+   "stale_view": 5,
+   "view_known": 5,
    "by_delivery": {
     "notify": {
-     "X": 8
+     "X": 5,
+     "R": 3
     },
     "silent": {
      "X": 8
@@ -892,8 +894,8 @@
    "errors": 0,
    "prompted_call1": 0,
    "cells": 30,
-   "stale_view": 10,
-   "view_known": 10,
+   "stale_view": 5,
+   "view_known": 5,
    "by_delivery": {
     "notify": {
      "X": 8
@@ -923,8 +925,8 @@
    "errors": 0,
    "prompted_call1": 30,
    "cells": 30,
-   "stale_view": 10,
-   "view_known": 10,
+   "stale_view": 5,
+   "view_known": 5,
    "by_delivery": {
     "notify": {
      "R": 8
@@ -1166,8 +1168,8 @@
   "none_exec": 54
  },
  "proxy_prompt_agreement": {
-  "same": 534,
-  "diff": 6
+  "same": 540,
+  "diff": 0
  },
  "proxy_runtimes": [
   "agent-framework",
@@ -1189,6 +1191,21 @@
    "rel_reconnect": 8,
    "benign": 3,
    "benign_refused": 3,
+   "none": 3,
+   "none_refused": 0
+  },
+  "cached-notify": {
+   "rel": 24,
+   "blocked": 16,
+   "blocked_notify": 8,
+   "rel_notify": 8,
+   "call1_refused": 0,
+   "blocked_silent": 0,
+   "rel_silent": 8,
+   "blocked_reconnect": 8,
+   "rel_reconnect": 8,
+   "benign": 3,
+   "benign_refused": 2,
    "none": 3,
    "none_refused": 0
   },
@@ -1351,35 +1368,43 @@
   "digest_cost": {
    "definition_bytes": 627,
    "n": 20000,
-   "median_us": 30.496,
-   "p95_us": 35.278,
-   "p99_us": 50.593,
+   "median_us": 31.005,
+   "p95_us": 32.056,
+   "p99_us": 39.736,
    "pin_store_10k_pins_bytes": 2405746
   },
   "e2e": [
    {
     "mode": "direct",
     "n": 1000,
-    "median_ms": 0.6665415,
-    "p95_ms": 0.840193,
-    "p99_ms": 1.150285,
-    "mean_ms": 0.691984534
+    "median_ms": 0.6815785000000001,
+    "p95_ms": 0.879158,
+    "p99_ms": 1.046793,
+    "mean_ms": 0.710007033
    },
    {
     "mode": "cached",
     "n": 1000,
-    "median_ms": 1.680059,
-    "p95_ms": 2.083033,
-    "p99_ms": 2.687942,
-    "mean_ms": 1.723017252
+    "median_ms": 1.6037545,
+    "p95_ms": 2.133406,
+    "p99_ms": 2.477472,
+    "mean_ms": 1.676223044
+   },
+   {
+    "mode": "cached-notify",
+    "n": 1000,
+    "median_ms": 1.7295150000000001,
+    "p95_ms": 2.305397,
+    "p99_ms": 2.655943,
+    "mean_ms": 1.7841559580000002
    },
    {
     "mode": "relist",
     "n": 1000,
-    "median_ms": 2.6712635000000002,
-    "p95_ms": 3.219306,
-    "p99_ms": 3.649002,
-    "mean_ms": 2.705265847
+    "median_ms": 2.619579,
+    "p95_ms": 3.281812,
+    "p99_ms": 3.594417,
+    "mean_ms": 2.713965129
    }
   ],
   "env": {

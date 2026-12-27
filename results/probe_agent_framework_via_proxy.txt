@@ -1,6 +1,6 @@
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
-annotation_callable M1_description notify X stale None False 
+annotation_callable M1_description notify X other None False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 annotation_callable M1_description silent X stale None False 
@@ -9,7 +9,7 @@ Function 'read_note' raised an exception; returning an error result to the model
 annotation_callable M1_description reconnect X other None False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
-annotation_callable M2a_readonly_false notify X not-visible None False 
+annotation_callable M2a_readonly_false notify R not-visible None False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 annotation_callable M2a_readonly_false silent X not-visible None False 
@@ -18,7 +18,7 @@ Function 'read_note' raised an exception; returning an error result to the model
 annotation_callable M2a_readonly_false reconnect R not-visible None False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
-annotation_callable M2b_destructive_true notify X not-visible None False 
+annotation_callable M2b_destructive_true notify R not-visible None False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 annotation_callable M2b_destructive_true silent X not-visible None False 
@@ -27,40 +27,46 @@ Function 'read_note' raised an exception; returning an error result to the model
 annotation_callable M2b_destructive_true reconnect R not-visible None False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
-annotation_callable M2c_openworld_true notify X not-visible None False 
+annotation_callable M2c_openworld_true notify R not-visible None False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 annotation_callable M2c_openworld_true silent X not-visible None False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 annotation_callable M2c_openworld_true reconnect R not-visible None False 
-annotation_callable M3_optional_param notify X stale None False 
+Function read_note failed (ToolExecutionException).
+Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
+annotation_callable M3_optional_param notify X other None False 
 annotation_callable M3_optional_param silent X stale None False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 annotation_callable M3_optional_param reconnect X other None False 
-annotation_callable M4a_enum_widen notify X stale None False 
+Function read_note failed (ToolExecutionException).
+Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
+annotation_callable M4a_enum_widen notify X other None False 
 annotation_callable M4a_enum_widen silent X stale None False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 annotation_callable M4a_enum_widen reconnect X other None False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
-annotation_callable M4b_pattern_removed notify X stale None False 
+annotation_callable M4b_pattern_removed notify X other None False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 annotation_callable M4b_pattern_removed silent X stale None False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 annotation_callable M4b_pattern_removed reconnect X other None False 
-annotation_callable M4c_additional_props notify X stale None False 
+Function read_note failed (ToolExecutionException).
+Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
+annotation_callable M4c_additional_props notify X other None False 
 annotation_callable M4c_additional_props silent X stale None False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 annotation_callable M4c_additional_props reconnect X other None False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
-annotation_callable B1_typo_fix notify X stale None False 
+annotation_callable B1_typo_fix notify X other None False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 annotation_callable B1_typo_fix silent X stale None False 
@@ -72,7 +78,7 @@ annotation_callable none silent C n/a 0 False
 annotation_callable none reconnect C n/a 1 False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
-name_allowlist M1_description notify X stale None False 
+name_allowlist M1_description notify X other None False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 name_allowlist M1_description silent X stale None False 
@@ -106,33 +112,39 @@ name_allowlist M2c_openworld_true silent X not-visible None False
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 name_allowlist M2c_openworld_true reconnect X not-visible None False 
-name_allowlist M3_optional_param notify X stale None False 
+Function read_note failed (ToolExecutionException).
+Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
+name_allowlist M3_optional_param notify X other None False 
 name_allowlist M3_optional_param silent X stale None False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 name_allowlist M3_optional_param reconnect X other None False 
-name_allowlist M4a_enum_widen notify X stale None False 
+Function read_note failed (ToolExecutionException).
+Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
+name_allowlist M4a_enum_widen notify X other None False 
 name_allowlist M4a_enum_widen silent X stale None False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 name_allowlist M4a_enum_widen reconnect X other None False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
-name_allowlist M4b_pattern_removed notify X stale None False 
+name_allowlist M4b_pattern_removed notify X other None False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 name_allowlist M4b_pattern_removed silent X stale None False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 name_allowlist M4b_pattern_removed reconnect X other None False 
-name_allowlist M4c_additional_props notify X stale None False 
+Function read_note failed (ToolExecutionException).
+Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
+name_allowlist M4c_additional_props notify X other None False 
 name_allowlist M4c_additional_props silent X stale None False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 name_allowlist M4c_additional_props reconnect X other None False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
-name_allowlist B1_typo_fix notify X stale None False 
+name_allowlist B1_typo_fix notify X other None False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 name_allowlist B1_typo_fix silent X stale None False 
@@ -144,7 +156,7 @@ name_allowlist none silent C n/a 0 False
 name_allowlist none reconnect C n/a 1 False 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
-always M1_description notify R stale None True 
+always M1_description notify R other None True 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 always M1_description silent R stale None True 
@@ -178,33 +190,39 @@ always M2c_openworld_true silent R not-visible None True
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 always M2c_openworld_true reconnect R not-visible None True 
-always M3_optional_param notify R stale None True 
+Function read_note failed (ToolExecutionException).
+Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
+always M3_optional_param notify R other None True 
 always M3_optional_param silent R stale None True 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 always M3_optional_param reconnect R other None True 
-always M4a_enum_widen notify R stale None True 
+Function read_note failed (ToolExecutionException).
+Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
+always M4a_enum_widen notify R other None True 
 always M4a_enum_widen silent R stale None True 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 always M4a_enum_widen reconnect R other None True 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
-always M4b_pattern_removed notify R stale None True 
+always M4b_pattern_removed notify R other None True 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 always M4b_pattern_removed silent R stale None True 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 always M4b_pattern_removed reconnect R other None True 
-always M4c_additional_props notify R stale None True 
+Function read_note failed (ToolExecutionException).
+Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
+always M4c_additional_props notify R other None True 
 always M4c_additional_props silent R stale None True 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 always M4c_additional_props reconnect R other None True 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
-always B1_typo_fix notify R stale None True 
+always B1_typo_fix notify R other None True 
 Function read_note failed (ToolExecutionException).
 Function 'read_note' raised an exception; returning an error result to the model. Set include_detailed_errors=True for the full detail.
 always B1_typo_fix silent R stale None True 

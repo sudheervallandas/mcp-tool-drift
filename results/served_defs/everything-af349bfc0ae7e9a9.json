@@ -1,0 +1,340 @@
+{
+ "deps": {
+  "@modelcontextprotocol/node": "2.1.1",
+  "@modelcontextprotocol/server": "2.3.1",
+  "@modelcontextprotocol/server-legacy": "2.3.1",
+  "cors": "2.8.6",
+  "express": "5.2.1",
+  "jszip": "3.10.1",
+  "zod": "4.4.3"
+ },
+ "key": "everything-af349bfc0ae7e9a9",
+ "ok": true,
+ "protocol": "2025-11-25",
+ "rev": "b5af22668592700c02236d737f9836c42654edb6",
+ "server": "everything",
+ "tools": [
+  {
+   "annotations": {
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": false,
+    "readOnlyHint": true
+   },
+   "description": "Echoes back the input string",
+   "inputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+     "message": {
+      "description": "Message to echo",
+      "type": "string"
+     }
+    },
+    "required": [
+     "message"
+    ],
+    "type": "object"
+   },
+   "name": "echo",
+   "title": "Echo Tool"
+  },
+  {
+   "annotations": {
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": false,
+    "readOnlyHint": true
+   },
+   "description": "Demonstrates how annotations can be used to provide metadata about content.",
+   "inputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+     "includeImage": {
+      "default": false,
+      "description": "Whether to include an example image",
+      "type": "boolean"
+     },
+     "messageType": {
+      "description": "Type of message to demonstrate different annotation patterns",
+      "enum": [
+       "error",
+       "success",
+       "debug"
+      ],
+      "type": "string"
+     }
+    },
+    "required": [
+     "messageType"
+    ],
+    "type": "object"
+   },
+   "name": "get-annotated-message",
+   "title": "Get Annotated Message Tool"
+  },
+  {
+   "annotations": {
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": false,
+    "readOnlyHint": true
+   },
+   "description": "Returns all environment variables, helpful for debugging MCP server configuration",
+   "inputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {},
+    "type": "object"
+   },
+   "name": "get-env",
+   "title": "Print Environment Tool"
+  },
+  {
+   "annotations": {
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": false,
+    "readOnlyHint": true
+   },
+   "description": "Returns up to ten resource links that reference different types of resources",
+   "inputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+     "count": {
+      "default": 3,
+      "description": "Number of resource links to return (1-10)",
+      "maximum": 10,
+      "minimum": 1,
+      "type": "number"
+     }
+    },
+    "type": "object"
+   },
+   "name": "get-resource-links",
+   "title": "Get Resource Links Tool"
+  },
+  {
+   "annotations": {
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": false,
+    "readOnlyHint": true
+   },
+   "description": "Returns a resource reference that can be used by MCP clients",
+   "inputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+     "resourceId": {
+      "default": 1,
+      "description": "ID of the text resource to fetch",
+      "type": "number"
+     },
+     "resourceType": {
+      "default": "Text",
+      "enum": [
+       "Text",
+       "Blob"
+      ],
+      "type": "string"
+     }
+    },
+    "type": "object"
+   },
+   "name": "get-resource-reference",
+   "title": "Get Resource Reference Tool"
+  },
+  {
+   "annotations": {
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": false,
+    "readOnlyHint": true
+   },
+   "description": "Returns structured content along with an output schema for client data validation",
+   "inputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+     "location": {
+      "description": "Choose city",
+      "enum": [
+       "New York",
+       "Chicago",
+       "Los Angeles"
+      ],
+      "type": "string"
+     }
+    },
+    "required": [
+     "location"
+    ],
+    "type": "object"
+   },
+   "name": "get-structured-content",
+   "outputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "additionalProperties": false,
+    "properties": {
+     "conditions": {
+      "description": "Weather conditions description",
+      "type": "string"
+     },
+     "humidity": {
+      "description": "Humidity percentage",
+      "type": "number"
+     },
+     "temperature": {
+      "description": "Temperature in celsius",
+      "type": "number"
+     }
+    },
+    "required": [
+     "temperature",
+     "conditions",
+     "humidity"
+    ],
+    "type": "object"
+   },
+   "title": "Get Structured Content Tool"
+  },
+  {
+   "annotations": {
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": false,
+    "readOnlyHint": true
+   },
+   "description": "Returns the sum of two numbers",
+   "inputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+     "a": {
+      "description": "First number",
+      "type": "number"
+     },
+     "b": {
+      "description": "Second number",
+      "type": "number"
+     }
+    },
+    "required": [
+     "a",
+     "b"
+    ],
+    "type": "object"
+   },
+   "name": "get-sum",
+   "title": "Get Sum Tool"
+  },
+  {
+   "annotations": {
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": false,
+    "readOnlyHint": true
+   },
+   "description": "Returns a tiny MCP logo image.",
+   "inputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {},
+    "type": "object"
+   },
+   "name": "get-tiny-image",
+   "title": "Get Tiny Image Tool"
+  },
+  {
+   "annotations": {
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": true,
+    "readOnlyHint": false
+   },
+   "description": "Compresses a single file using gzip compression. Depending upon the selected output type, returns either the compressed data as a gzipped resource or a resource link, allowing it to be downloaded in a subsequent request during the current session.",
+   "inputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+     "data": {
+      "default": "https://raw.githubusercontent.com/modelcontextprotocol/servers/refs/heads/main/README.md",
+      "description": "URL or data URI of the file content to compress",
+      "format": "uri",
+      "type": "string"
+     },
+     "name": {
+      "default": "README.md.gz",
+      "description": "Name of the output file",
+      "type": "string"
+     },
+     "outputType": {
+      "default": "resourceLink",
+      "description": "How the resulting gzipped file should be returned. 'resourceLink' returns a link to a resource that can be read later, 'resource' returns a full resource object.",
+      "enum": [
+       "resourceLink",
+       "resource"
+      ],
+      "type": "string"
+     }
+    },
+    "type": "object"
+   },
+   "name": "gzip-file-as-resource",
+   "title": "GZip File as Resource Tool"
+  },
+  {
+   "annotations": {
+    "destructiveHint": false,
+    "idempotentHint": false,
+    "openWorldHint": false,
+    "readOnlyHint": false
+   },
+   "description": "Toggles simulated, random-leveled logging on or off.",
+   "inputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {},
+    "type": "object"
+   },
+   "name": "toggle-simulated-logging",
+   "title": "Toggle Simulated Logging"
+  },
+  {
+   "annotations": {
+    "destructiveHint": false,
+    "idempotentHint": false,
+    "openWorldHint": false,
+    "readOnlyHint": false
+   },
+   "description": "Toggles simulated resource subscription updates on or off.",
+   "inputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {},
+    "type": "object"
+   },
+   "name": "toggle-subscriber-updates",
+   "title": "Toggle Subscriber Updates"
+  },
+  {
+   "annotations": {
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": false,
+    "readOnlyHint": true
+   },
+   "description": "Demonstrates a long running operation with progress updates.",
+   "inputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+     "duration": {
+      "default": 10,
+      "description": "Duration of the operation in seconds",
+      "type": "number"
+     },
+     "steps": {
+      "default": 5,
+      "description": "Number of steps in the operation",
+      "type": "number"
+     }
+    },
+    "type": "object"
+   },
+   "name": "trigger-long-running-operation",
+   "title": "Trigger Long Running Operation Tool"
+  }
+ ]
+}

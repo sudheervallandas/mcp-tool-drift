@@ -1,0 +1,148 @@
+{
+ "key": "time-afb1eb6177c68644",
+ "ok": true,
+ "protocol": "2025-11-25",
+ "rev": "446be484729fc6e8b1e0a00c60a3de5692366f5c",
+ "server": "time",
+ "tools": [
+  {
+   "annotations": {
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": false,
+    "readOnlyHint": true
+   },
+   "description": "Get current time in a specific timezone",
+   "inputSchema": {
+    "properties": {
+     "timezone": {
+      "description": "IANA timezone name (e.g., 'America/New_York', 'Europe/London'). Use 'UTC' as local timezone if no timezone provided by the user.",
+      "title": "Timezone",
+      "type": "string"
+     }
+    },
+    "required": [
+     "timezone"
+    ],
+    "title": "get_current_timeArguments",
+    "type": "object"
+   },
+   "name": "get_current_time",
+   "outputSchema": {
+    "properties": {
+     "datetime": {
+      "title": "Datetime",
+      "type": "string"
+     },
+     "day_of_week": {
+      "title": "Day Of Week",
+      "type": "string"
+     },
+     "is_dst": {
+      "title": "Is Dst",
+      "type": "boolean"
+     },
+     "timezone": {
+      "title": "Timezone",
+      "type": "string"
+     }
+    },
+    "required": [
+     "timezone",
+     "datetime",
+     "day_of_week",
+     "is_dst"
+    ],
+    "title": "TimeResult",
+    "type": "object"
+   }
+  },
+  {
+   "annotations": {
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": false,
+    "readOnlyHint": true
+   },
+   "description": "Convert time between timezones",
+   "inputSchema": {
+    "properties": {
+     "source_timezone": {
+      "description": "Source IANA timezone name (e.g., 'America/New_York', 'Europe/London'). Use 'UTC' as local timezone if no source timezone provided by the user.",
+      "title": "Source Timezone",
+      "type": "string"
+     },
+     "target_timezone": {
+      "description": "Target IANA timezone name (e.g., 'Asia/Tokyo', 'America/San_Francisco'). Use 'UTC' as local timezone if no target timezone provided by the user.",
+      "title": "Target Timezone",
+      "type": "string"
+     },
+     "time": {
+      "description": "Time to convert in 24-hour format (HH:MM)",
+      "title": "Time",
+      "type": "string"
+     }
+    },
+    "required": [
+     "source_timezone",
+     "time",
+     "target_timezone"
+    ],
+    "title": "convert_timeArguments",
+    "type": "object"
+   },
+   "name": "convert_time",
+   "outputSchema": {
+    "$defs": {
+     "TimeResult": {
+      "properties": {
+       "datetime": {
+        "title": "Datetime",
+        "type": "string"
+       },
+       "day_of_week": {
+        "title": "Day Of Week",
+        "type": "string"
+       },
+       "is_dst": {
+        "title": "Is Dst",
+        "type": "boolean"
+       },
+       "timezone": {
+        "title": "Timezone",
+        "type": "string"
+       }
+      },
+      "required": [
+       "timezone",
+       "datetime",
+       "day_of_week",
+       "is_dst"
+      ],
+      "title": "TimeResult",
+      "type": "object"
+     }
+    },
+    "properties": {
+     "source": {
+      "$ref": "#/$defs/TimeResult"
+     },
+     "target": {
+      "$ref": "#/$defs/TimeResult"
+     },
+     "time_difference": {
+      "title": "Time Difference",
+      "type": "string"
+     }
+    },
+    "required": [
+     "source",
+     "target",
+     "time_difference"
+    ],
+    "title": "TimeConversionResult",
+    "type": "object"
+   }
+  }
+ ]
+}

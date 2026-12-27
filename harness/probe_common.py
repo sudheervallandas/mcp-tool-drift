@@ -13,7 +13,8 @@ os.environ["OPENAI_AGENTS_DISABLE_TRACING"] = "1"
 HERE = os.path.dirname(os.path.abspath(__file__))
 SERVER = os.path.join(HERE, "drift_server.py")
 VIA_PROXY = os.environ.get("PROBE_VIA_PROXY") == "1"
-TAG = "_via_proxy" if VIA_PROXY else ""
+PIN_MODE = os.environ.get("PIN_MODE", "relist")
+TAG = ("_via_proxy" + ("" if PIN_MODE == "relist" else "_" + PIN_MODE.replace("-", ""))) if VIA_PROXY else ""
 if VIA_PROXY:
     # the operator approved the baseline definitions: pin them once
     import json as _json
@@ -23,6 +24,11 @@ if VIA_PROXY:
     with open(PIN_STORE, "w") as _f:
         _json.dump({"server_id": "drift", "pins": {d["name"]: _jcs(d) for d in _defs("none", 0)}}, _f)
     SERVER = os.path.join(HERE, "proxy_entry.py")
+if os.environ.get("PROBE_SERVER") and not VIA_PROXY:
+    # e.g. ext_server.py (proposed extension, digests in _meta) for the backward-compatibility run
+    SERVER = os.path.join(HERE, os.environ["PROBE_SERVER"])
+if os.environ.get("PROBE_TAG"):
+    TAG = os.environ["PROBE_TAG"]
 # The test server always runs on the main venv (mcp 2.x); clients may run on another venv.
 PY = os.path.join(HERE, ".venv", "bin", "python")
 # Scripted "model think time" before the model emits call 2. Real model calls take far longer.
@@ -40,7 +46,7 @@ def new_log() -> str:
 def server_env(mutation: str, delivery: str, log: str, phase: int = 0) -> dict:
     env = {k: v for k, v in os.environ.items() if k in ("PATH", "HOME", "LANG", "PYTHONPATH", "VIRTUAL_ENV")}
     if VIA_PROXY:
-        env.update({"PIN_STORE": PIN_STORE, "PIN_MODE": os.environ.get("PIN_MODE", "relist")})
+        env.update({"PIN_STORE": PIN_STORE, "PIN_MODE": PIN_MODE})
     env.update({"DRIFT_MUTATION": mutation, "DRIFT_DELIVERY": delivery, "DRIFT_LOG": log, "DRIFT_PHASE": str(phase), "PYTHONPATH": HERE})
     return env
 

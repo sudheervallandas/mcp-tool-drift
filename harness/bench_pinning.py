@@ -4,7 +4,7 @@
    ASCII escaping, integer written as float) for three digest styles.
 2. Detection: every mutation changes the digest; the benign typo fix does too (by design).
 3. Cost: digest time per definition, pin-store memory, and end-to-end tools/call latency
-   direct vs. through the pinning proxy (relist and cached modes), N calls each.
+   direct vs. through the pinning proxy (cached, cached-notify and relist modes), N calls each.
 Deterministic seeds; offline.
 """
 from __future__ import annotations
@@ -144,7 +144,7 @@ async def e2e(mode):
 
 async def main():
     out = {"canonicalization": canonicalization(), "detection": detection(), "digest_cost": digest_cost(), "e2e": []}
-    for mode in ["direct", "cached", "relist"]:
+    for mode in ["direct", "cached", "cached-notify", "relist"]:
         out["e2e"].append(await e2e(mode))
     out["env"] = {"python": sys.version.split()[0], "cpu_count": os.cpu_count(), "N_RESER": N_RESER, "N_CALLS": N_CALLS}
     json.dump(out, open(OUT, "w"), indent=1)

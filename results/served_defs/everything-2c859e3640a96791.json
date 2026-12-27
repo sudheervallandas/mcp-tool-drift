@@ -1,0 +1,252 @@
+{
+ "deps": {
+  "@modelcontextprotocol/sdk": "1.24.3",
+  "cors": "2.8.5",
+  "express": "5.2.1",
+  "jszip": "3.10.1",
+  "zod": "3.25.76",
+  "zod-to-json-schema": "3.25.0"
+ },
+ "key": "everything-2c859e3640a96791",
+ "ok": true,
+ "protocol": "2025-11-25",
+ "rev": "27793ac93a5a76e7e40666d24b5ff498b8a91720",
+ "server": "everything",
+ "tools": [
+  {
+   "description": "Adds two numbers",
+   "execution": {
+    "taskSupport": "forbidden"
+   },
+   "inputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false,
+    "properties": {
+     "a": {
+      "description": "First number",
+      "type": "number"
+     },
+     "b": {
+      "description": "Second number",
+      "type": "number"
+     }
+    },
+    "required": [
+     "a",
+     "b"
+    ],
+    "type": "object"
+   },
+   "name": "add",
+   "title": "Add Tool"
+  },
+  {
+   "description": "Demonstrates how annotations can be used to provide metadata about content.",
+   "execution": {
+    "taskSupport": "forbidden"
+   },
+   "inputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false,
+    "properties": {
+     "includeImage": {
+      "default": false,
+      "description": "Whether to include an example image",
+      "type": "boolean"
+     },
+     "messageType": {
+      "description": "Type of message to demonstrate different annotation patterns",
+      "enum": [
+       "error",
+       "success",
+       "debug"
+      ],
+      "type": "string"
+     }
+    },
+    "required": [
+     "messageType"
+    ],
+    "type": "object"
+   },
+   "name": "annotated-message",
+   "title": "Annotated Message Tool"
+  },
+  {
+   "description": "Echoes back the input string",
+   "execution": {
+    "taskSupport": "forbidden"
+   },
+   "inputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false,
+    "properties": {
+     "message": {
+      "description": "Message to echo",
+      "type": "string"
+     }
+    },
+    "required": [
+     "message"
+    ],
+    "type": "object"
+   },
+   "name": "echo",
+   "title": "Echo Tool"
+  },
+  {
+   "description": "Returns all environment variables, helpful for debugging MCP server configuration",
+   "execution": {
+    "taskSupport": "forbidden"
+   },
+   "inputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "properties": {},
+    "type": "object"
+   },
+   "name": "get-env",
+   "title": "Print Environment Tool"
+  },
+  {
+   "description": "Returns up to ten resource links that reference different types of resources",
+   "execution": {
+    "taskSupport": "forbidden"
+   },
+   "inputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false,
+    "properties": {
+     "count": {
+      "default": 3,
+      "description": "Number of resource links to return (1-10)",
+      "maximum": 10,
+      "minimum": 1,
+      "type": "number"
+     }
+    },
+    "type": "object"
+   },
+   "name": "get-resource-links",
+   "title": "Get Resource Links Tool"
+  },
+  {
+   "description": "Returns a resource reference that can be used by MCP clients",
+   "execution": {
+    "taskSupport": "forbidden"
+   },
+   "inputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false,
+    "properties": {
+     "resourceId": {
+      "default": 1,
+      "description": "ID of the text resource to fetch",
+      "type": "number"
+     },
+     "resourceType": {
+      "default": "Text",
+      "enum": [
+       "Text",
+       "Blob"
+      ],
+      "type": "string"
+     }
+    },
+    "type": "object"
+   },
+   "name": "get-resource-reference",
+   "title": "Get Resource Reference Tool"
+  },
+  {
+   "description": "Returns a tiny MCP logo image.",
+   "execution": {
+    "taskSupport": "forbidden"
+   },
+   "inputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "properties": {},
+    "type": "object"
+   },
+   "name": "get-tiny-image",
+   "title": "Get Tiny Image Tool"
+  },
+  {
+   "description": "Demonstrates a long running operation with progress updates",
+   "execution": {
+    "taskSupport": "forbidden"
+   },
+   "inputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false,
+    "properties": {
+     "duration": {
+      "default": 10,
+      "description": "Duration of the operation in seconds",
+      "type": "number"
+     },
+     "steps": {
+      "default": 5,
+      "description": "Number of steps in the operation",
+      "type": "number"
+     }
+    },
+    "type": "object"
+   },
+   "name": "long-running-operation",
+   "title": "Long Running Operation Tool"
+  },
+  {
+   "description": "Sends the Client a Request for LLM Sampling",
+   "execution": {
+    "taskSupport": "forbidden"
+   },
+   "inputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false,
+    "properties": {
+     "maxTokens": {
+      "default": 100,
+      "description": "Maximum number of tokens to generate",
+      "type": "number"
+     },
+     "prompt": {
+      "description": "The prompt to send to the LLM",
+      "type": "string"
+     }
+    },
+    "required": [
+     "prompt"
+    ],
+    "type": "object"
+   },
+   "name": "sampling-request",
+   "title": "Sampling Request Tool"
+  },
+  {
+   "description": "Toggles simulated logging on or off.",
+   "execution": {
+    "taskSupport": "forbidden"
+   },
+   "inputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "properties": {},
+    "type": "object"
+   },
+   "name": "toggle-logging",
+   "title": "Toggle Logging"
+  },
+  {
+   "description": "Toggles simulated resource subscription updates on or off.",
+   "execution": {
+    "taskSupport": "forbidden"
+   },
+   "inputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "properties": {},
+    "type": "object"
+   },
+   "name": "toggle-subscriber-updates",
+   "title": "Toggle Subscriber Updates"
+  }
+ ]
+}

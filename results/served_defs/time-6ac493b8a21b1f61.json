@@ -1,0 +1,7 @@
+{
+ "error": "RuntimeError('uv sync: .\\n\\n         At least one file selection option must be defined in the `tool.hatch.build.targets.wheel` table, see: https://hatch.pypa.io/latest/config/build/\\n\\n         As an example, if you intend to ship a directory named `foo` that resides within a `src` directory located at the root of your project, you can define the following:\\n\\n         [tool.hatch.build.targets.wheel]\\n         packages = [\"src/foo\"]\\n\\nhint: Build failures usually indicate a problem with the package or the build environment\\n')",
+ "key": "time-6ac493b8a21b1f61",
+ "ok": false,
+ "rev": "f3e14698c94852f4cb464d6859432b8fa2f79779",
+ "server": "time"
+}

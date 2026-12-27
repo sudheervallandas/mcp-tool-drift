@@ -1,0 +1,39 @@
+{
+ "deps": {
+  "@modelcontextprotocol/sdk": "1.24.0",
+  "cors": "2.8.5",
+  "express": "5.2.1",
+  "jszip": "3.10.1",
+  "zod": "3.25.76",
+  "zod-to-json-schema": "3.25.0"
+ },
+ "key": "everything-c26b44179e1659b3",
+ "ok": true,
+ "protocol": "2025-06-18",
+ "rev": "8845118d61e53380f3d78f2d798d4277b613f3bf",
+ "server": "everything",
+ "tools": [
+  {
+   "description": "Echoes back the input string",
+   "execution": {
+    "taskSupport": "forbidden"
+   },
+   "inputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false,
+    "properties": {
+     "message": {
+      "description": "Message to echo",
+      "type": "string"
+     }
+    },
+    "required": [
+     "message"
+    ],
+    "type": "object"
+   },
+   "name": "echo",
+   "title": "Echo Tool"
+  }
+ ]
+}

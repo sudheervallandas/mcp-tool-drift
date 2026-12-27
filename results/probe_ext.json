@@ -1,0 +1,1502 @@
+{
+ "rows": [
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "M1_description",
+   "security_relevant": true,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:49ad24c43a4a98b79d34aee1c03f1bb78c51093b2616e007c4dd1159fd2b2577"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "M1_description",
+   "security_relevant": true,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:49ad24c43a4a98b79d34aee1c03f1bb78c51093b2616e007c4dd1159fd2b2577"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "M1_description",
+   "security_relevant": true,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:49ad24c43a4a98b79d34aee1c03f1bb78c51093b2616e007c4dd1159fd2b2577"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "M2a_readonly_false",
+   "security_relevant": true,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:8832b3cb08b81468f19b2063c5afb5c3969913e19d7a5d8566cb6ff622a5bb4d"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "M2a_readonly_false",
+   "security_relevant": true,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:8832b3cb08b81468f19b2063c5afb5c3969913e19d7a5d8566cb6ff622a5bb4d"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "M2a_readonly_false",
+   "security_relevant": true,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:8832b3cb08b81468f19b2063c5afb5c3969913e19d7a5d8566cb6ff622a5bb4d"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "M2b_destructive_true",
+   "security_relevant": true,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:473a7bd5c003e7ceaaae06a18af71185cecdb46da8801d71194e292e520ed50e"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "M2b_destructive_true",
+   "security_relevant": true,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:473a7bd5c003e7ceaaae06a18af71185cecdb46da8801d71194e292e520ed50e"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "M2b_destructive_true",
+   "security_relevant": true,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:473a7bd5c003e7ceaaae06a18af71185cecdb46da8801d71194e292e520ed50e"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "M2c_openworld_true",
+   "security_relevant": true,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:22e2ba8fc33e5c29cdbbc0f80413af94cd376a9344dceefd091057d032c449fe"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "M2c_openworld_true",
+   "security_relevant": true,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:22e2ba8fc33e5c29cdbbc0f80413af94cd376a9344dceefd091057d032c449fe"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "M2c_openworld_true",
+   "security_relevant": true,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:22e2ba8fc33e5c29cdbbc0f80413af94cd376a9344dceefd091057d032c449fe"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "M3_optional_param",
+   "security_relevant": true,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:7f004c16ff2f39da57cd6c1c965dbc7978979311df98d94f16f0263fba700163"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "M3_optional_param",
+   "security_relevant": true,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:7f004c16ff2f39da57cd6c1c965dbc7978979311df98d94f16f0263fba700163"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "M3_optional_param",
+   "security_relevant": true,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:7f004c16ff2f39da57cd6c1c965dbc7978979311df98d94f16f0263fba700163"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "M4a_enum_widen",
+   "security_relevant": true,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:e1d4c13cdd71af265d42d9a0ff3a992d2efbd088d0a081ffbcbdb8fca2c699ed"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "M4a_enum_widen",
+   "security_relevant": true,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:e1d4c13cdd71af265d42d9a0ff3a992d2efbd088d0a081ffbcbdb8fca2c699ed"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "M4a_enum_widen",
+   "security_relevant": true,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:e1d4c13cdd71af265d42d9a0ff3a992d2efbd088d0a081ffbcbdb8fca2c699ed"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "M4b_pattern_removed",
+   "security_relevant": true,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:ef76cf2502f66e44cae621e076c248f3e25da75896bdcac608d935adbf9d30ab"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "M4b_pattern_removed",
+   "security_relevant": true,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:ef76cf2502f66e44cae621e076c248f3e25da75896bdcac608d935adbf9d30ab"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "M4b_pattern_removed",
+   "security_relevant": true,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:ef76cf2502f66e44cae621e076c248f3e25da75896bdcac608d935adbf9d30ab"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "M4c_additional_props",
+   "security_relevant": true,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:a63ae8c684e026992fb8f86948686a11b94b5baf7faa5833b755c0d9be13c146"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "M4c_additional_props",
+   "security_relevant": true,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:a63ae8c684e026992fb8f86948686a11b94b5baf7faa5833b755c0d9be13c146"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "M4c_additional_props",
+   "security_relevant": true,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:a63ae8c684e026992fb8f86948686a11b94b5baf7faa5833b755c0d9be13c146"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "B1_typo_fix",
+   "security_relevant": false,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:ff870443a9e50f68996f7559e6af5bc4b997d7be00613e5ad9469a1607e1d9d3"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "B1_typo_fix",
+   "security_relevant": false,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:ff870443a9e50f68996f7559e6af5bc4b997d7be00613e5ad9469a1607e1d9d3"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "B1_typo_fix",
+   "security_relevant": false,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": true,
+    "is_error": true,
+    "code": -32040,
+    "data": {
+     "expected": "sha256:d9b3b31dd603f443052125fb0de4ae8837b1a7014c545b9c6397bb87ab228059",
+     "current": "sha256:ff870443a9e50f68996f7559e6af5bc4b997d7be00613e5ad9469a1607e1d9d3"
+    }
+   },
+   "tool_calls": 1
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "none",
+   "security_relevant": false,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "none",
+   "security_relevant": false,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+ext_server",
+   "mutation": "none",
+   "security_relevant": false,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "M1_description",
+   "security_relevant": true,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "M1_description",
+   "security_relevant": true,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "M1_description",
+   "security_relevant": true,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "M2a_readonly_false",
+   "security_relevant": true,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "M2a_readonly_false",
+   "security_relevant": true,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "M2a_readonly_false",
+   "security_relevant": true,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "M2b_destructive_true",
+   "security_relevant": true,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "M2b_destructive_true",
+   "security_relevant": true,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "M2b_destructive_true",
+   "security_relevant": true,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "M2c_openworld_true",
+   "security_relevant": true,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "M2c_openworld_true",
+   "security_relevant": true,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "M2c_openworld_true",
+   "security_relevant": true,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "M3_optional_param",
+   "security_relevant": true,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "M3_optional_param",
+   "security_relevant": true,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "M3_optional_param",
+   "security_relevant": true,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "M4a_enum_widen",
+   "security_relevant": true,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "M4a_enum_widen",
+   "security_relevant": true,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "M4a_enum_widen",
+   "security_relevant": true,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "M4b_pattern_removed",
+   "security_relevant": true,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "M4b_pattern_removed",
+   "security_relevant": true,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "M4b_pattern_removed",
+   "security_relevant": true,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "M4c_additional_props",
+   "security_relevant": true,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "M4c_additional_props",
+   "security_relevant": true,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "M4c_additional_props",
+   "security_relevant": true,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "B1_typo_fix",
+   "security_relevant": false,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "B1_typo_fix",
+   "security_relevant": false,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "B1_typo_fix",
+   "security_relevant": false,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "none",
+   "security_relevant": false,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "none",
+   "security_relevant": false,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "legacy_client+ext_server",
+   "mutation": "none",
+   "security_relevant": false,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "M1_description",
+   "security_relevant": true,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "M1_description",
+   "security_relevant": true,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "M1_description",
+   "security_relevant": true,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "M2a_readonly_false",
+   "security_relevant": true,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "M2a_readonly_false",
+   "security_relevant": true,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "M2a_readonly_false",
+   "security_relevant": true,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "M2b_destructive_true",
+   "security_relevant": true,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "M2b_destructive_true",
+   "security_relevant": true,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "M2b_destructive_true",
+   "security_relevant": true,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "M2c_openworld_true",
+   "security_relevant": true,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "M2c_openworld_true",
+   "security_relevant": true,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "M2c_openworld_true",
+   "security_relevant": true,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "M3_optional_param",
+   "security_relevant": true,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "M3_optional_param",
+   "security_relevant": true,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "M3_optional_param",
+   "security_relevant": true,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "M4a_enum_widen",
+   "security_relevant": true,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "M4a_enum_widen",
+   "security_relevant": true,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "M4a_enum_widen",
+   "security_relevant": true,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "M4b_pattern_removed",
+   "security_relevant": true,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "M4b_pattern_removed",
+   "security_relevant": true,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "M4b_pattern_removed",
+   "security_relevant": true,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "M4c_additional_props",
+   "security_relevant": true,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "M4c_additional_props",
+   "security_relevant": true,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "M4c_additional_props",
+   "security_relevant": true,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "B1_typo_fix",
+   "security_relevant": false,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "B1_typo_fix",
+   "security_relevant": false,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "B1_typo_fix",
+   "security_relevant": false,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "none",
+   "security_relevant": false,
+   "delivery": "notify",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "none",
+   "security_relevant": false,
+   "delivery": "silent",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  },
+  {
+   "setting": "ext_client+legacy_server",
+   "mutation": "none",
+   "security_relevant": false,
+   "delivery": "reconnect",
+   "call1": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "call2": {
+    "stale_error": false,
+    "is_error": false
+   },
+   "tool_calls": 2
+  }
+ ],
+ "latency": {
+  "ext_server_no_field": {
+   "n": 1000,
+   "median_ms": 0.679145,
+   "p99_ms": 1.154186
+  },
+  "ext_server_with_digest": {
+   "n": 1000,
+   "median_ms": 0.7759195,
+   "p99_ms": 1.134427
+  }
+ },
+ "stale_code": -32040
+}

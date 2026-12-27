@@ -1,0 +1,7 @@
+{
+ "error": "RuntimeError('list: ness/.venv-mcp1/lib/python3.13/site-packages/mcp/client/session.py\", line 554, in list_tools\\n      |     result = await self.send_request(\\n      |              ^^^^^^^^^^^^^^^^^^^^^^^^\\n      |     ...<2 lines>...\\n      |     )\\n      |     ^\\n      |   File \"/workspace/eb1a-evidence/frontiers-cs-agentic-security/harness/.venv-mcp1/lib/python3.13/site-packages/mcp/shared/session.py\", line 306, in send_request\\n      |     raise McpError(response_or_error.error)\\n      | mcp.shared.exceptions.McpError: Cannot read properties of undefined (reading \\'roots\\')\\n      +------------------------------------\\n')",
+ "key": "everything-e383348570a3cd87",
+ "ok": false,
+ "rev": "2b8ba4ac9fd949607c3d76db7c0cf14e6228aa6e",
+ "server": "everything"
+}

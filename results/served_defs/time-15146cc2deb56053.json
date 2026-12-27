@@ -1,0 +1,63 @@
+{
+ "key": "time-15146cc2deb56053",
+ "ok": true,
+ "protocol": "2025-11-25",
+ "rev": "0763da673e4c22fd43183ee0bcde9100cd5256fd",
+ "server": "time",
+ "tools": [
+  {
+   "annotations": {
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": false,
+    "readOnlyHint": true
+   },
+   "description": "Get current time in a specific timezone",
+   "inputSchema": {
+    "properties": {
+     "timezone": {
+      "description": "IANA timezone name (e.g., 'America/New_York', 'Europe/London'). Use 'UTC' as local timezone if no timezone provided by the user.",
+      "type": "string"
+     }
+    },
+    "required": [
+     "timezone"
+    ],
+    "type": "object"
+   },
+   "name": "get_current_time"
+  },
+  {
+   "annotations": {
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": false,
+    "readOnlyHint": true
+   },
+   "description": "Convert time between timezones",
+   "inputSchema": {
+    "properties": {
+     "source_timezone": {
+      "description": "Source IANA timezone name (e.g., 'America/New_York', 'Europe/London'). Use 'UTC' as local timezone if no source timezone provided by the user.",
+      "type": "string"
+     },
+     "target_timezone": {
+      "description": "Target IANA timezone name (e.g., 'Asia/Tokyo', 'America/San_Francisco'). Use 'UTC' as local timezone if no target timezone provided by the user.",
+      "type": "string"
+     },
+     "time": {
+      "description": "Time to convert in 24-hour format (HH:MM)",
+      "type": "string"
+     }
+    },
+    "required": [
+     "source_timezone",
+     "time",
+     "target_timezone"
+    ],
+    "type": "object"
+   },
+   "name": "convert_time"
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "deps": {
+  "@modelcontextprotocol/sdk": "1.0.1",
+  "express": "4.21.2",
+  "zod": "3.23.8",
+  "zod-to-json-schema": "3.23.5"
+ },
+ "key": "everything-b206d71adc559d54",
+ "ok": true,
+ "protocol": "2024-11-05",
+ "rev": "e055e18f8c56951203fdf8f64a811802dad8144b",
+ "server": "everything",
+ "tools": [
+  {
+   "description": "Echoes back the input",
+   "inputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false,
+    "properties": {
+     "message": {
+      "description": "Message to echo",
+      "type": "string"
+     }
+    },
+    "required": [
+     "message"
+    ],
+    "type": "object"
+   },
+   "name": "echo"
+  },
+  {
+   "description": "Adds two numbers",
+   "inputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false,
+    "properties": {
+     "a": {
+      "description": "First number",
+      "type": "number"
+     },
+     "b": {
+      "description": "Second number",
+      "type": "number"
+     }
+    },
+    "required": [
+     "a",
+     "b"
+    ],
+    "type": "object"
+   },
+   "name": "add"
+  },
+  {
+   "description": "Prints all environment variables, helpful for debugging MCP server configuration",
+   "inputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false,
+    "properties": {},
+    "type": "object"
+   },
+   "name": "printEnv"
+  },
+  {
+   "description": "Demonstrates a long running operation with progress updates",
+   "inputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false,
+    "properties": {
+     "duration": {
+      "default": 10,
+      "description": "Duration of the operation in seconds",
+      "type": "number"
+     },
+     "steps": {
+      "default": 5,
+      "description": "Number of steps in the operation",
+      "type": "number"
+     }
+    },
+    "type": "object"
+   },
+   "name": "longRunningOperation"
+  },
+  {
+   "description": "Samples from an LLM using MCP's sampling feature",
+   "inputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false,
+    "properties": {
+     "maxTokens": {
+      "default": 100,
+      "description": "Maximum number of tokens to generate",
+      "type": "number"
+     },
+     "prompt": {
+      "description": "The prompt to send to the LLM",
+      "type": "string"
+     }
+    },
+    "required": [
+     "prompt"
+    ],
+    "type": "object"
+   },
+   "name": "sampleLLM"
+  },
+  {
+   "description": "Returns the MCP_TINY_IMAGE",
+   "inputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false,
+    "properties": {},
+    "type": "object"
+   },
+   "name": "getTinyImage"
+  }
+ ]
+}

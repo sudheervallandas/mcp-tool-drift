@@ -45,7 +45,7 @@ async def one(mode, mutation, delivery):
 
 async def main():
     out = []
-    for mode in ["relist", "cached"]:
+    for mode in ["relist", "cached-notify", "cached"]:
         for m in ALL_MUTATIONS:
             for d in DELIVERIES:
                 row = await one(mode, m, d); out.append(row)

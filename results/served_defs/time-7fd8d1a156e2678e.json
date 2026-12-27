@@ -1,0 +1,51 @@
+{
+ "key": "time-7fd8d1a156e2678e",
+ "ok": true,
+ "protocol": "2025-11-25",
+ "rev": "a1e5a9a9b186f00462a8a2448ee041728ce052d5",
+ "server": "time",
+ "tools": [
+  {
+   "description": "Get current time in a specific timezones",
+   "inputSchema": {
+    "properties": {
+     "timezone": {
+      "description": "IANA timezone name (e.g., 'America/New_York', 'Europe/London'). Use 'UTC' as local timezone if no timezone provided by the user.",
+      "type": "string"
+     }
+    },
+    "required": [
+     "timezone"
+    ],
+    "type": "object"
+   },
+   "name": "get_current_time"
+  },
+  {
+   "description": "Convert time between timezones",
+   "inputSchema": {
+    "properties": {
+     "source_timezone": {
+      "description": "Source IANA timezone name (e.g., 'America/New_York', 'Europe/London'). Use 'UTC' as local timezone if no source timezone provided by the user.",
+      "type": "string"
+     },
+     "target_timezone": {
+      "description": "Target IANA timezone name (e.g., 'Asia/Tokyo', 'America/San_Francisco'). Use 'UTC' as local timezone if no target timezone provided by the user.",
+      "type": "string"
+     },
+     "time": {
+      "description": "Time to convert in 24-hour format (HH:MM)",
+      "type": "string"
+     }
+    },
+    "required": [
+     "source_timezone",
+     "time",
+     "target_timezone"
+    ],
+    "type": "object"
+   },
+   "name": "convert_time"
+  }
+ ]
+}

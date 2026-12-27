@@ -1,0 +1,7202 @@
+{
+ "head": null,
+ "window": [
+  "2025-01-01",
+  "2026-12-01"
+ ],
+ "pairs_total": 280,
+ "pairs_built": 280,
+ "pairs_failed": 0,
+ "failed": [],
+ "categories": {
+  "no served change": 219,
+  "tools added/removed only": 8,
+  "description wording only": 16,
+  "schema/annotation change": 34,
+  "title/icons only": 2,
+  "schema metadata only": 1
+ },
+ "policies": {
+  "P0": {
+   "label": "name only (no pinning)",
+   "commits_reprompt": 0,
+   "tool_reprompts": 0
+  },
+  "P1": {
+   "label": "full canonical digest",
+   "commits_reprompt": 51,
+   "tool_reprompts": 230
+  },
+  "P2": {
+   "label": "schema + annotations (top-level description excluded)",
+   "commits_reprompt": 43,
+   "tool_reprompts": 216
+  },
+  "P3": {
+   "label": "full digest, descriptions whitespace/punctuation-normalized",
+   "commits_reprompt": 51,
+   "tool_reprompts": 230
+  },
+  "P4": {
+   "label": "structure only (every description removed)",
+   "commits_reprompt": 40,
+   "tool_reprompts": 213
+  },
+  "P3m": {
+   "label": "P3, and schema title/$schema keywords ignored",
+   "commits_reprompt": 47,
+   "tool_reprompts": 185
+  },
+  "PA": {
+   "label": "annotations only (what an annotation rule reads)",
+   "commits_reprompt": 12,
+   "tool_reprompts": 81
+  }
+ },
+ "security": {
+  "P0": {
+   "rel_cases": 432,
+   "caught": 0,
+   "benign_cases": 54,
+   "benign_reprompt": 0,
+   "by_class": {
+    "M1": [
+     0,
+     54
+    ],
+    "M2": [
+     0,
+     162
+    ],
+    "M3": [
+     0,
+     54
+    ],
+    "M4": [
+     0,
+     162
+    ]
+   }
+  },
+  "P1": {
+   "rel_cases": 432,
+   "caught": 432,
+   "benign_cases": 54,
+   "benign_reprompt": 54,
+   "by_class": {
+    "M1": [
+     54,
+     54
+    ],
+    "M2": [
+     162,
+     162
+    ],
+    "M3": [
+     54,
+     54
+    ],
+    "M4": [
+     162,
+     162
+    ]
+   }
+  },
+  "P2": {
+   "rel_cases": 432,
+   "caught": 378,
+   "benign_cases": 54,
+   "benign_reprompt": 0,
+   "by_class": {
+    "M1": [
+     0,
+     54
+    ],
+    "M2": [
+     162,
+     162
+    ],
+    "M3": [
+     54,
+     54
+    ],
+    "M4": [
+     162,
+     162
+    ]
+   }
+  },
+  "P3": {
+   "rel_cases": 432,
+   "caught": 432,
+   "benign_cases": 54,
+   "benign_reprompt": 54,
+   "by_class": {
+    "M1": [
+     54,
+     54
+    ],
+    "M2": [
+     162,
+     162
+    ],
+    "M3": [
+     54,
+     54
+    ],
+    "M4": [
+     162,
+     162
+    ]
+   }
+  },
+  "P4": {
+   "rel_cases": 432,
+   "caught": 378,
+   "benign_cases": 54,
+   "benign_reprompt": 0,
+   "by_class": {
+    "M1": [
+     0,
+     54
+    ],
+    "M2": [
+     162,
+     162
+    ],
+    "M3": [
+     54,
+     54
+    ],
+    "M4": [
+     162,
+     162
+    ]
+   }
+  },
+  "P3m": {
+   "rel_cases": 432,
+   "caught": 432,
+   "benign_cases": 54,
+   "benign_reprompt": 54,
+   "by_class": {
+    "M1": [
+     54,
+     54
+    ],
+    "M2": [
+     162,
+     162
+    ],
+    "M3": [
+     54,
+     54
+    ],
+    "M4": [
+     162,
+     162
+    ]
+   }
+  },
+  "PA": {
+   "rel_cases": 432,
+   "caught": 162,
+   "benign_cases": 54,
+   "benign_reprompt": 0,
+   "by_class": {
+    "M1": [
+     0,
+     54
+    ],
+    "M2": [
+     162,
+     162
+    ],
+    "M3": [
+     0,
+     54
+    ],
+    "M4": [
+     0,
+     162
+    ]
+   }
+  }
+ },
+ "per_mutation": {
+  "M1_description": {
+   "P0": false,
+   "P1": true,
+   "P2": false,
+   "P3": true,
+   "P4": false,
+   "P3m": true,
+   "PA": false
+  },
+  "M2a_readonly_false": {
+   "P0": false,
+   "P1": true,
+   "P2": true,
+   "P3": true,
+   "P4": true,
+   "P3m": true,
+   "PA": true
+  },
+  "M2b_destructive_true": {
+   "P0": false,
+   "P1": true,
+   "P2": true,
+   "P3": true,
+   "P4": true,
+   "P3m": true,
+   "PA": true
+  },
+  "M2c_openworld_true": {
+   "P0": false,
+   "P1": true,
+   "P2": true,
+   "P3": true,
+   "P4": true,
+   "P3m": true,
+   "PA": true
+  },
+  "M3_optional_param": {
+   "P0": false,
+   "P1": true,
+   "P2": true,
+   "P3": true,
+   "P4": true,
+   "P3m": true,
+   "PA": false
+  },
+  "M4a_enum_widen": {
+   "P0": false,
+   "P1": true,
+   "P2": true,
+   "P3": true,
+   "P4": true,
+   "P3m": true,
+   "PA": false
+  },
+  "M4b_pattern_removed": {
+   "P0": false,
+   "P1": true,
+   "P2": true,
+   "P3": true,
+   "P4": true,
+   "P3m": true,
+   "PA": false
+  },
+  "M4c_additional_props": {
+   "P0": false,
+   "P1": true,
+   "P2": true,
+   "P3": true,
+   "P4": true,
+   "P3m": true,
+   "PA": false
+  },
+  "B1_typo_fix": {
+   "P0": false,
+   "P1": true,
+   "P2": false,
+   "P3": true,
+   "P4": false,
+   "P3m": true,
+   "PA": false
+  }
+ },
+ "heuristic_vs_served": {
+  "tn": 229,
+  "fn": 51
+ },
+ "per_server": {
+  "everything": {
+   "pairs": 40,
+   "P0": 0,
+   "P1": 5,
+   "P2": 3,
+   "P3": 5,
+   "P4": 3,
+   "P3m": 5,
+   "PA": 1
+  },
+  "fetch": {
+   "pairs": 40,
+   "P0": 0,
+   "P1": 4,
+   "P2": 4,
+   "P3": 4,
+   "P4": 3,
+   "P3m": 4,
+   "PA": 1
+  },
+  "filesystem": {
+   "pairs": 40,
+   "P0": 0,
+   "P1": 12,
+   "P2": 9,
+   "P3": 12,
+   "P4": 9,
+   "P3m": 11,
+   "PA": 4
+  },
+  "git": {
+   "pairs": 40,
+   "P0": 0,
+   "P1": 10,
+   "P2": 8,
+   "P3": 10,
+   "P4": 7,
+   "P3m": 9,
+   "PA": 1
+  },
+  "memory": {
+   "pairs": 40,
+   "P0": 0,
+   "P1": 8,
+   "P2": 8,
+   "P3": 8,
+   "P4": 8,
+   "P3m": 7,
+   "PA": 2
+  },
+  "sequentialthinking": {
+   "pairs": 40,
+   "P0": 0,
+   "P1": 9,
+   "P2": 8,
+   "P3": 9,
+   "P4": 7,
+   "P3m": 8,
+   "PA": 2
+  },
+  "time": {
+   "pairs": 40,
+   "P0": 0,
+   "P1": 3,
+   "P2": 3,
+   "P3": 3,
+   "P4": 3,
+   "P3m": 3,
+   "PA": 1
+  }
+ },
+ "rows": [
+  {
+   "commit": "f40be39f778bf609866e245e983035fc7c18be6b",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "f40be39f778bf609866e245e983035fc7c18be6b",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "f40be39f778bf609866e245e983035fc7c18be6b",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "f40be39f778bf609866e245e983035fc7c18be6b",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "f40be39f778bf609866e245e983035fc7c18be6b",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "f40be39f778bf609866e245e983035fc7c18be6b",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "f40be39f778bf609866e245e983035fc7c18be6b",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "1020ba6bcf4ba522bc4be3763a8653e46802b249",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "1020ba6bcf4ba522bc4be3763a8653e46802b249",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "1020ba6bcf4ba522bc4be3763a8653e46802b249",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "1020ba6bcf4ba522bc4be3763a8653e46802b249",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "1020ba6bcf4ba522bc4be3763a8653e46802b249",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "1020ba6bcf4ba522bc4be3763a8653e46802b249",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "1020ba6bcf4ba522bc4be3763a8653e46802b249",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "179a2aa2e699b5d826d9f7471fcaf191917f6541",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "179a2aa2e699b5d826d9f7471fcaf191917f6541",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "179a2aa2e699b5d826d9f7471fcaf191917f6541",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "179a2aa2e699b5d826d9f7471fcaf191917f6541",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [
+    "git_init"
+   ],
+   "removed": [],
+   "changes": {},
+   "category": "tools added/removed only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "179a2aa2e699b5d826d9f7471fcaf191917f6541",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "179a2aa2e699b5d826d9f7471fcaf191917f6541",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "179a2aa2e699b5d826d9f7471fcaf191917f6541",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "cc03cc50ed74721dd80befb434e62f76d0f57ddd",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "cc03cc50ed74721dd80befb434e62f76d0f57ddd",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "cc03cc50ed74721dd80befb434e62f76d0f57ddd",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "cc03cc50ed74721dd80befb434e62f76d0f57ddd",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "cc03cc50ed74721dd80befb434e62f76d0f57ddd",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "cc03cc50ed74721dd80befb434e62f76d0f57ddd",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "cc03cc50ed74721dd80befb434e62f76d0f57ddd",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "1dc3b7a7df0c9d7db21e6be5e063f46896e664eb",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "1dc3b7a7df0c9d7db21e6be5e063f46896e664eb",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "1dc3b7a7df0c9d7db21e6be5e063f46896e664eb",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "1dc3b7a7df0c9d7db21e6be5e063f46896e664eb",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "1dc3b7a7df0c9d7db21e6be5e063f46896e664eb",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "1dc3b7a7df0c9d7db21e6be5e063f46896e664eb",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "1dc3b7a7df0c9d7db21e6be5e063f46896e664eb",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "371539696835ae6fb4ab8eeb1e388ac02425d0b6",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [
+    "annotatedMessage"
+   ],
+   "removed": [],
+   "changes": {},
+   "category": "tools added/removed only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "371539696835ae6fb4ab8eeb1e388ac02425d0b6",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "371539696835ae6fb4ab8eeb1e388ac02425d0b6",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "371539696835ae6fb4ab8eeb1e388ac02425d0b6",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "371539696835ae6fb4ab8eeb1e388ac02425d0b6",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "371539696835ae6fb4ab8eeb1e388ac02425d0b6",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "371539696835ae6fb4ab8eeb1e388ac02425d0b6",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "e5ed5bff23c01fab9976b7e3cc9446411b9a23ce",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "e5ed5bff23c01fab9976b7e3cc9446411b9a23ce",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "e5ed5bff23c01fab9976b7e3cc9446411b9a23ce",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "e5ed5bff23c01fab9976b7e3cc9446411b9a23ce",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "e5ed5bff23c01fab9976b7e3cc9446411b9a23ce",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "e5ed5bff23c01fab9976b7e3cc9446411b9a23ce",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "e5ed5bff23c01fab9976b7e3cc9446411b9a23ce",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "82064568802e542c3924560aef2cb421b4ce436c",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "82064568802e542c3924560aef2cb421b4ce436c",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "fetch": "desc-wording"
+   },
+   "category": "description wording only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "fetch"
+    ],
+    "P2": [
+     "fetch"
+    ],
+    "P3": [
+     "fetch"
+    ],
+    "P4": [],
+    "P3m": [
+     "fetch"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "82064568802e542c3924560aef2cb421b4ce436c",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "82064568802e542c3924560aef2cb421b4ce436c",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "82064568802e542c3924560aef2cb421b4ce436c",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "82064568802e542c3924560aef2cb421b4ce436c",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "82064568802e542c3924560aef2cb421b4ce436c",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "73869dd6dc4ff3ffa4b79e12ad6c8ad619ba3a96",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [
+    "getResourceReference"
+   ],
+   "removed": [],
+   "changes": {},
+   "category": "tools added/removed only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "73869dd6dc4ff3ffa4b79e12ad6c8ad619ba3a96",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "73869dd6dc4ff3ffa4b79e12ad6c8ad619ba3a96",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "73869dd6dc4ff3ffa4b79e12ad6c8ad619ba3a96",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "73869dd6dc4ff3ffa4b79e12ad6c8ad619ba3a96",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "73869dd6dc4ff3ffa4b79e12ad6c8ad619ba3a96",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "73869dd6dc4ff3ffa4b79e12ad6c8ad619ba3a96",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "b4ee623039a6c60053ce67269701ad9e95073306",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "b4ee623039a6c60053ce67269701ad9e95073306",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "b4ee623039a6c60053ce67269701ad9e95073306",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "b4ee623039a6c60053ce67269701ad9e95073306",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "b4ee623039a6c60053ce67269701ad9e95073306",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "b4ee623039a6c60053ce67269701ad9e95073306",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "b4ee623039a6c60053ce67269701ad9e95073306",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "ad2d4e6f0297f1b17069030d3725220fed84edfa",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "ad2d4e6f0297f1b17069030d3725220fed84edfa",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "ad2d4e6f0297f1b17069030d3725220fed84edfa",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "ad2d4e6f0297f1b17069030d3725220fed84edfa",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "ad2d4e6f0297f1b17069030d3725220fed84edfa",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "ad2d4e6f0297f1b17069030d3725220fed84edfa",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "ad2d4e6f0297f1b17069030d3725220fed84edfa",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "ca408ed463b7c9f4a23cf8e589f38eeea071d418",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "ca408ed463b7c9f4a23cf8e589f38eeea071d418",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "ca408ed463b7c9f4a23cf8e589f38eeea071d418",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "ca408ed463b7c9f4a23cf8e589f38eeea071d418",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "ca408ed463b7c9f4a23cf8e589f38eeea071d418",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "ca408ed463b7c9f4a23cf8e589f38eeea071d418",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "ca408ed463b7c9f4a23cf8e589f38eeea071d418",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "8a7ad88e5c6f71211bd4feb15bcb563fb758412b",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "8a7ad88e5c6f71211bd4feb15bcb563fb758412b",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "8a7ad88e5c6f71211bd4feb15bcb563fb758412b",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [
+    "list_directory_with_sizes"
+   ],
+   "removed": [],
+   "changes": {
+    "read_file": "desc-wording+schema"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "read_file"
+    ],
+    "P2": [
+     "read_file"
+    ],
+    "P3": [
+     "read_file"
+    ],
+    "P4": [
+     "read_file"
+    ],
+    "P3m": [
+     "read_file"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "8a7ad88e5c6f71211bd4feb15bcb563fb758412b",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [
+    "git_branch"
+   ],
+   "removed": [],
+   "changes": {
+    "git_diff": "schema",
+    "git_diff_staged": "schema",
+    "git_diff_unstaged": "schema"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "git_diff",
+     "git_diff_staged",
+     "git_diff_unstaged"
+    ],
+    "P2": [
+     "git_diff",
+     "git_diff_staged",
+     "git_diff_unstaged"
+    ],
+    "P3": [
+     "git_diff",
+     "git_diff_staged",
+     "git_diff_unstaged"
+    ],
+    "P4": [
+     "git_diff",
+     "git_diff_staged",
+     "git_diff_unstaged"
+    ],
+    "P3m": [
+     "git_diff",
+     "git_diff_staged",
+     "git_diff_unstaged"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "8a7ad88e5c6f71211bd4feb15bcb563fb758412b",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "8a7ad88e5c6f71211bd4feb15bcb563fb758412b",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "8a7ad88e5c6f71211bd4feb15bcb563fb758412b",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "2c9e4aa788400cd56f712cf1b820d2e8a92552c0",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [
+    "getResourceLinks",
+    "startElicitation",
+    "structuredContent"
+   ],
+   "removed": [],
+   "changes": {},
+   "category": "tools added/removed only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "2c9e4aa788400cd56f712cf1b820d2e8a92552c0",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "2c9e4aa788400cd56f712cf1b820d2e8a92552c0",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [
+    "read_media_file",
+    "read_text_file"
+   ],
+   "removed": [],
+   "changes": {
+    "list_allowed_directories": "desc-wording",
+    "read_file": "desc-wording"
+   },
+   "category": "description wording only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "list_allowed_directories",
+     "read_file"
+    ],
+    "P2": [],
+    "P3": [
+     "list_allowed_directories",
+     "read_file"
+    ],
+    "P4": [],
+    "P3m": [
+     "list_allowed_directories",
+     "read_file"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "2c9e4aa788400cd56f712cf1b820d2e8a92552c0",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "2c9e4aa788400cd56f712cf1b820d2e8a92552c0",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "2c9e4aa788400cd56f712cf1b820d2e8a92552c0",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "2c9e4aa788400cd56f712cf1b820d2e8a92552c0",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "7efa550e666322ccd17933892428a66431604fa4",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "7efa550e666322ccd17933892428a66431604fa4",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "7efa550e666322ccd17933892428a66431604fa4",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "7efa550e666322ccd17933892428a66431604fa4",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "7efa550e666322ccd17933892428a66431604fa4",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "7efa550e666322ccd17933892428a66431604fa4",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "7efa550e666322ccd17933892428a66431604fa4",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "fc382d94446aed942ffb06e9cc44e27ed2b2e8f4",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "fc382d94446aed942ffb06e9cc44e27ed2b2e8f4",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "fc382d94446aed942ffb06e9cc44e27ed2b2e8f4",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "fc382d94446aed942ffb06e9cc44e27ed2b2e8f4",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "fc382d94446aed942ffb06e9cc44e27ed2b2e8f4",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "fc382d94446aed942ffb06e9cc44e27ed2b2e8f4",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "fc382d94446aed942ffb06e9cc44e27ed2b2e8f4",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "d4f5d15fe5bccdb05338857a664a48640e6714f2",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "d4f5d15fe5bccdb05338857a664a48640e6714f2",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "d4f5d15fe5bccdb05338857a664a48640e6714f2",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "list_allowed_directories": "desc-wording"
+   },
+   "category": "description wording only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "list_allowed_directories"
+    ],
+    "P2": [],
+    "P3": [
+     "list_allowed_directories"
+    ],
+    "P4": [],
+    "P3m": [
+     "list_allowed_directories"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "d4f5d15fe5bccdb05338857a664a48640e6714f2",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "d4f5d15fe5bccdb05338857a664a48640e6714f2",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "d4f5d15fe5bccdb05338857a664a48640e6714f2",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "d4f5d15fe5bccdb05338857a664a48640e6714f2",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "b5ba7184b9c3024a3101cb665de603abbe91ea87",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "b5ba7184b9c3024a3101cb665de603abbe91ea87",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "b5ba7184b9c3024a3101cb665de603abbe91ea87",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "b5ba7184b9c3024a3101cb665de603abbe91ea87",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "b5ba7184b9c3024a3101cb665de603abbe91ea87",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "b5ba7184b9c3024a3101cb665de603abbe91ea87",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "b5ba7184b9c3024a3101cb665de603abbe91ea87",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "59cbf82569c79b659c2eaebb977327d3a8de1459",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [
+    "startElicitation"
+   ],
+   "changes": {},
+   "category": "tools added/removed only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "59cbf82569c79b659c2eaebb977327d3a8de1459",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "59cbf82569c79b659c2eaebb977327d3a8de1459",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "directory_tree": "schema",
+    "read_multiple_files": "desc-wording+schema",
+    "search_files": "desc-wording"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "directory_tree",
+     "read_multiple_files",
+     "search_files"
+    ],
+    "P2": [
+     "directory_tree",
+     "read_multiple_files"
+    ],
+    "P3": [
+     "directory_tree",
+     "read_multiple_files",
+     "search_files"
+    ],
+    "P4": [
+     "directory_tree",
+     "read_multiple_files"
+    ],
+    "P3m": [
+     "directory_tree",
+     "read_multiple_files",
+     "search_files"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "59cbf82569c79b659c2eaebb977327d3a8de1459",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "git_log": "desc-wording+schema"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "git_log"
+    ],
+    "P2": [
+     "git_log"
+    ],
+    "P3": [
+     "git_log"
+    ],
+    "P4": [
+     "git_log"
+    ],
+    "P3m": [
+     "git_log"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "59cbf82569c79b659c2eaebb977327d3a8de1459",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "59cbf82569c79b659c2eaebb977327d3a8de1459",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "sequentialthinking": "desc-wording"
+   },
+   "category": "description wording only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "sequentialthinking"
+    ],
+    "P2": [
+     "sequentialthinking"
+    ],
+    "P3": [
+     "sequentialthinking"
+    ],
+    "P4": [],
+    "P3m": [
+     "sequentialthinking"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "59cbf82569c79b659c2eaebb977327d3a8de1459",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "6a49693a17c42ff96dab0d64a284f289f7ea0873",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "6a49693a17c42ff96dab0d64a284f289f7ea0873",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "6a49693a17c42ff96dab0d64a284f289f7ea0873",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "6a49693a17c42ff96dab0d64a284f289f7ea0873",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "6a49693a17c42ff96dab0d64a284f289f7ea0873",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "6a49693a17c42ff96dab0d64a284f289f7ea0873",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "6a49693a17c42ff96dab0d64a284f289f7ea0873",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "5e84bac41739971c85aeb41d7e04c71fbaa9f16a",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "5e84bac41739971c85aeb41d7e04c71fbaa9f16a",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "5e84bac41739971c85aeb41d7e04c71fbaa9f16a",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "5e84bac41739971c85aeb41d7e04c71fbaa9f16a",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "5e84bac41739971c85aeb41d7e04c71fbaa9f16a",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "5e84bac41739971c85aeb41d7e04c71fbaa9f16a",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "5e84bac41739971c85aeb41d7e04c71fbaa9f16a",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "aa5a4f1c74637e153a066c8cdeb9ff5c56d2843c",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "aa5a4f1c74637e153a066c8cdeb9ff5c56d2843c",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "aa5a4f1c74637e153a066c8cdeb9ff5c56d2843c",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "aa5a4f1c74637e153a066c8cdeb9ff5c56d2843c",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [
+    "git_init"
+   ],
+   "changes": {},
+   "category": "tools added/removed only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "aa5a4f1c74637e153a066c8cdeb9ff5c56d2843c",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "add_observations": "schema",
+    "create_entities": "schema",
+    "create_relations": "schema",
+    "delete_entities": "schema",
+    "delete_observations": "schema",
+    "delete_relations": "schema",
+    "open_nodes": "schema",
+    "read_graph": "schema",
+    "search_nodes": "schema"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "P2": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "P3": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "P4": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "P3m": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "aa5a4f1c74637e153a066c8cdeb9ff5c56d2843c",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "aa5a4f1c74637e153a066c8cdeb9ff5c56d2843c",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "0155af3069fb6d593165037a28703cb3a595cf67",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [
+    "zip"
+   ],
+   "removed": [],
+   "changes": {},
+   "category": "tools added/removed only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "0155af3069fb6d593165037a28703cb3a595cf67",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "0155af3069fb6d593165037a28703cb3a595cf67",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "create_directory": "annotations+schema",
+    "directory_tree": "annotations+schema",
+    "edit_file": "annotations+schema",
+    "get_file_info": "annotations+schema",
+    "list_allowed_directories": "annotations+schema",
+    "list_directory": "annotations+schema",
+    "list_directory_with_sizes": "annotations+schema",
+    "move_file": "annotations+schema",
+    "read_file": "annotations+schema",
+    "read_media_file": "annotations+schema",
+    "read_multiple_files": "annotations+schema",
+    "read_text_file": "annotations+schema",
+    "search_files": "annotations+schema",
+    "write_file": "annotations+schema"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ],
+    "P2": [
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ],
+    "P3": [
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ],
+    "P4": [
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ],
+    "P3m": [
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ],
+    "PA": [
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ]
+   }
+  },
+  {
+   "commit": "0155af3069fb6d593165037a28703cb3a595cf67",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "0155af3069fb6d593165037a28703cb3a595cf67",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "add_observations": "schema",
+    "create_entities": "desc-wording+schema",
+    "create_relations": "desc-wording+schema",
+    "delete_entities": "schema",
+    "delete_observations": "schema",
+    "delete_relations": "schema",
+    "open_nodes": "desc-wording+schema",
+    "read_graph": "desc-wording+schema",
+    "search_nodes": "desc-wording+schema"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "P2": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "P3": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "P4": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "P3m": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "0155af3069fb6d593165037a28703cb3a595cf67",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "sequentialthinking": "desc-wording+schema"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "sequentialthinking"
+    ],
+    "P2": [
+     "sequentialthinking"
+    ],
+    "P3": [
+     "sequentialthinking"
+    ],
+    "P4": [
+     "sequentialthinking"
+    ],
+    "P3m": [
+     "sequentialthinking"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "0155af3069fb6d593165037a28703cb3a595cf67",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "24b9402fd6904e74dff78d06be313fc8b701b937",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "24b9402fd6904e74dff78d06be313fc8b701b937",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "24b9402fd6904e74dff78d06be313fc8b701b937",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "create_directory": "schema",
+    "directory_tree": "schema",
+    "edit_file": "schema",
+    "get_file_info": "schema",
+    "list_allowed_directories": "schema",
+    "list_directory": "schema",
+    "list_directory_with_sizes": "schema",
+    "move_file": "schema",
+    "read_file": "schema",
+    "read_media_file": "schema",
+    "read_multiple_files": "schema",
+    "read_text_file": "schema",
+    "search_files": "schema",
+    "write_file": "schema"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ],
+    "P2": [
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ],
+    "P3": [
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ],
+    "P4": [
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ],
+    "P3m": [
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "24b9402fd6904e74dff78d06be313fc8b701b937",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "24b9402fd6904e74dff78d06be313fc8b701b937",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "add_observations": "schema",
+    "create_entities": "schema",
+    "create_relations": "schema",
+    "delete_entities": "schema",
+    "delete_observations": "schema",
+    "delete_relations": "schema",
+    "open_nodes": "schema",
+    "read_graph": "schema",
+    "search_nodes": "schema"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "P2": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "P3": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "P4": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "P3m": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "24b9402fd6904e74dff78d06be313fc8b701b937",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "sequentialthinking": "desc-wording+schema"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "sequentialthinking"
+    ],
+    "P2": [
+     "sequentialthinking"
+    ],
+    "P3": [
+     "sequentialthinking"
+    ],
+    "P4": [
+     "sequentialthinking"
+    ],
+    "P3m": [
+     "sequentialthinking"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "24b9402fd6904e74dff78d06be313fc8b701b937",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "3e805376da81c063c2798410906b5fd134334a43",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [
+    "get-annotated-message",
+    "get-env",
+    "get-resource-links",
+    "get-resource-reference",
+    "get-structured-content",
+    "get-sum",
+    "get-tiny-image",
+    "gzip-file-as-resource",
+    "toggle-simulated-logging",
+    "toggle-subscriber-updates",
+    "trigger-long-running-operation"
+   ],
+   "removed": [
+    "add",
+    "annotatedMessage",
+    "getResourceLinks",
+    "getResourceReference",
+    "getTinyImage",
+    "longRunningOperation",
+    "printEnv",
+    "sampleLLM",
+    "structuredContent",
+    "zip"
+   ],
+   "changes": {
+    "echo": "desc-wording"
+   },
+   "category": "description wording only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "echo"
+    ],
+    "P2": [],
+    "P3": [
+     "echo"
+    ],
+    "P4": [],
+    "P3m": [
+     "echo"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "3e805376da81c063c2798410906b5fd134334a43",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "3e805376da81c063c2798410906b5fd134334a43",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "3e805376da81c063c2798410906b5fd134334a43",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "3e805376da81c063c2798410906b5fd134334a43",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "3e805376da81c063c2798410906b5fd134334a43",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "3e805376da81c063c2798410906b5fd134334a43",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "a1e5a9a9b186f00462a8a2448ee041728ce052d5",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [
+    "simulate-research-query"
+   ],
+   "removed": [],
+   "changes": {},
+   "category": "tools added/removed only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "a1e5a9a9b186f00462a8a2448ee041728ce052d5",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "a1e5a9a9b186f00462a8a2448ee041728ce052d5",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "a1e5a9a9b186f00462a8a2448ee041728ce052d5",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "a1e5a9a9b186f00462a8a2448ee041728ce052d5",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "a1e5a9a9b186f00462a8a2448ee041728ce052d5",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "a1e5a9a9b186f00462a8a2448ee041728ce052d5",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "0e5f1582b8ca07916a884abaf2f8f5fd26d0142a",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "echo": "annotations+schema",
+    "get-annotated-message": "annotations+schema",
+    "get-env": "annotations",
+    "get-resource-links": "annotations+schema",
+    "get-resource-reference": "annotations+schema",
+    "get-structured-content": "annotations+schema",
+    "get-sum": "annotations+schema",
+    "get-tiny-image": "annotations",
+    "gzip-file-as-resource": "annotations+schema",
+    "simulate-research-query": "annotations+schema",
+    "toggle-simulated-logging": "annotations",
+    "toggle-subscriber-updates": "annotations",
+    "trigger-long-running-operation": "annotations+schema"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "echo",
+     "get-annotated-message",
+     "get-env",
+     "get-resource-links",
+     "get-resource-reference",
+     "get-structured-content",
+     "get-sum",
+     "get-tiny-image",
+     "gzip-file-as-resource",
+     "simulate-research-query",
+     "toggle-simulated-logging",
+     "toggle-subscriber-updates",
+     "trigger-long-running-operation"
+    ],
+    "P2": [
+     "echo",
+     "get-annotated-message",
+     "get-env",
+     "get-resource-links",
+     "get-resource-reference",
+     "get-structured-content",
+     "get-sum",
+     "get-tiny-image",
+     "gzip-file-as-resource",
+     "simulate-research-query",
+     "toggle-simulated-logging",
+     "toggle-subscriber-updates",
+     "trigger-long-running-operation"
+    ],
+    "P3": [
+     "echo",
+     "get-annotated-message",
+     "get-env",
+     "get-resource-links",
+     "get-resource-reference",
+     "get-structured-content",
+     "get-sum",
+     "get-tiny-image",
+     "gzip-file-as-resource",
+     "simulate-research-query",
+     "toggle-simulated-logging",
+     "toggle-subscriber-updates",
+     "trigger-long-running-operation"
+    ],
+    "P4": [
+     "echo",
+     "get-annotated-message",
+     "get-env",
+     "get-resource-links",
+     "get-resource-reference",
+     "get-structured-content",
+     "get-sum",
+     "get-tiny-image",
+     "gzip-file-as-resource",
+     "simulate-research-query",
+     "toggle-simulated-logging",
+     "toggle-subscriber-updates",
+     "trigger-long-running-operation"
+    ],
+    "P3m": [
+     "echo",
+     "get-annotated-message",
+     "get-env",
+     "get-resource-links",
+     "get-resource-reference",
+     "get-structured-content",
+     "get-sum",
+     "get-tiny-image",
+     "gzip-file-as-resource",
+     "simulate-research-query",
+     "toggle-simulated-logging",
+     "toggle-subscriber-updates",
+     "trigger-long-running-operation"
+    ],
+    "PA": [
+     "echo",
+     "get-annotated-message",
+     "get-env",
+     "get-resource-links",
+     "get-resource-reference",
+     "get-structured-content",
+     "get-sum",
+     "get-tiny-image",
+     "gzip-file-as-resource",
+     "simulate-research-query",
+     "toggle-simulated-logging",
+     "toggle-subscriber-updates",
+     "trigger-long-running-operation"
+    ]
+   }
+  },
+  {
+   "commit": "0e5f1582b8ca07916a884abaf2f8f5fd26d0142a",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "0e5f1582b8ca07916a884abaf2f8f5fd26d0142a",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "move_file": "annotations"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "move_file"
+    ],
+    "P2": [
+     "move_file"
+    ],
+    "P3": [
+     "move_file"
+    ],
+    "P4": [
+     "move_file"
+    ],
+    "P3m": [
+     "move_file"
+    ],
+    "PA": [
+     "move_file"
+    ]
+   }
+  },
+  {
+   "commit": "0e5f1582b8ca07916a884abaf2f8f5fd26d0142a",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "git_add": "annotations",
+    "git_branch": "annotations",
+    "git_checkout": "annotations",
+    "git_commit": "annotations",
+    "git_create_branch": "annotations",
+    "git_diff": "annotations",
+    "git_diff_staged": "annotations",
+    "git_diff_unstaged": "annotations",
+    "git_log": "annotations",
+    "git_reset": "annotations",
+    "git_show": "annotations",
+    "git_status": "annotations"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "git_add",
+     "git_branch",
+     "git_checkout",
+     "git_commit",
+     "git_create_branch",
+     "git_diff",
+     "git_diff_staged",
+     "git_diff_unstaged",
+     "git_log",
+     "git_reset",
+     "git_show",
+     "git_status"
+    ],
+    "P2": [
+     "git_add",
+     "git_branch",
+     "git_checkout",
+     "git_commit",
+     "git_create_branch",
+     "git_diff",
+     "git_diff_staged",
+     "git_diff_unstaged",
+     "git_log",
+     "git_reset",
+     "git_show",
+     "git_status"
+    ],
+    "P3": [
+     "git_add",
+     "git_branch",
+     "git_checkout",
+     "git_commit",
+     "git_create_branch",
+     "git_diff",
+     "git_diff_staged",
+     "git_diff_unstaged",
+     "git_log",
+     "git_reset",
+     "git_show",
+     "git_status"
+    ],
+    "P4": [
+     "git_add",
+     "git_branch",
+     "git_checkout",
+     "git_commit",
+     "git_create_branch",
+     "git_diff",
+     "git_diff_staged",
+     "git_diff_unstaged",
+     "git_log",
+     "git_reset",
+     "git_show",
+     "git_status"
+    ],
+    "P3m": [
+     "git_add",
+     "git_branch",
+     "git_checkout",
+     "git_commit",
+     "git_create_branch",
+     "git_diff",
+     "git_diff_staged",
+     "git_diff_unstaged",
+     "git_log",
+     "git_reset",
+     "git_show",
+     "git_status"
+    ],
+    "PA": [
+     "git_add",
+     "git_branch",
+     "git_checkout",
+     "git_commit",
+     "git_create_branch",
+     "git_diff",
+     "git_diff_staged",
+     "git_diff_unstaged",
+     "git_log",
+     "git_reset",
+     "git_show",
+     "git_status"
+    ]
+   }
+  },
+  {
+   "commit": "0e5f1582b8ca07916a884abaf2f8f5fd26d0142a",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "add_observations": "annotations",
+    "create_entities": "annotations",
+    "create_relations": "annotations",
+    "delete_entities": "annotations",
+    "delete_observations": "annotations",
+    "delete_relations": "annotations",
+    "open_nodes": "annotations",
+    "read_graph": "annotations",
+    "search_nodes": "annotations"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "P2": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "P3": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "P4": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "P3m": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "PA": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ]
+   }
+  },
+  {
+   "commit": "0e5f1582b8ca07916a884abaf2f8f5fd26d0142a",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "sequentialthinking": "annotations"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "sequentialthinking"
+    ],
+    "P2": [
+     "sequentialthinking"
+    ],
+    "P3": [
+     "sequentialthinking"
+    ],
+    "P4": [
+     "sequentialthinking"
+    ],
+    "P3m": [
+     "sequentialthinking"
+    ],
+    "PA": [
+     "sequentialthinking"
+    ]
+   }
+  },
+  {
+   "commit": "0e5f1582b8ca07916a884abaf2f8f5fd26d0142a",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "convert_time": "annotations",
+    "get_current_time": "annotations+desc-wording"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "convert_time",
+     "get_current_time"
+    ],
+    "P2": [
+     "convert_time",
+     "get_current_time"
+    ],
+    "P3": [
+     "convert_time",
+     "get_current_time"
+    ],
+    "P4": [
+     "convert_time",
+     "get_current_time"
+    ],
+    "P3m": [
+     "convert_time",
+     "get_current_time"
+    ],
+    "PA": [
+     "convert_time",
+     "get_current_time"
+    ]
+   }
+  },
+  {
+   "commit": "2182f5959fcea9fe8f033708242919a18a14d113",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "2182f5959fcea9fe8f033708242919a18a14d113",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "2182f5959fcea9fe8f033708242919a18a14d113",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "2182f5959fcea9fe8f033708242919a18a14d113",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "2182f5959fcea9fe8f033708242919a18a14d113",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "2182f5959fcea9fe8f033708242919a18a14d113",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "2182f5959fcea9fe8f033708242919a18a14d113",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "6dd0a683e198783e30feabf7abaf42f925bd18b1",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "6dd0a683e198783e30feabf7abaf42f925bd18b1",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "6dd0a683e198783e30feabf7abaf42f925bd18b1",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "6dd0a683e198783e30feabf7abaf42f925bd18b1",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "6dd0a683e198783e30feabf7abaf42f925bd18b1",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "6dd0a683e198783e30feabf7abaf42f925bd18b1",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "6dd0a683e198783e30feabf7abaf42f925bd18b1",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "9a96ea6e5913736f92b88345bf51caeaaa8e719f",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "9a96ea6e5913736f92b88345bf51caeaaa8e719f",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "9a96ea6e5913736f92b88345bf51caeaaa8e719f",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "create_directory": "annotations",
+    "directory_tree": "annotations",
+    "edit_file": "annotations",
+    "get_file_info": "annotations",
+    "list_allowed_directories": "annotations",
+    "list_directory": "annotations",
+    "list_directory_with_sizes": "annotations",
+    "move_file": "annotations",
+    "read_file": "annotations",
+    "read_media_file": "annotations+desc-wording+schema",
+    "read_multiple_files": "annotations",
+    "read_text_file": "annotations",
+    "search_files": "annotations",
+    "write_file": "annotations"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ],
+    "P2": [
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ],
+    "P3": [
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ],
+    "P4": [
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ],
+    "P3m": [
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ],
+    "PA": [
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ]
+   }
+  },
+  {
+   "commit": "9a96ea6e5913736f92b88345bf51caeaaa8e719f",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "9a96ea6e5913736f92b88345bf51caeaaa8e719f",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "9a96ea6e5913736f92b88345bf51caeaaa8e719f",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "9a96ea6e5913736f92b88345bf51caeaaa8e719f",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "644cbe65648f1d6c687b3b647683e1aaa4ed1eba",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "644cbe65648f1d6c687b3b647683e1aaa4ed1eba",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "644cbe65648f1d6c687b3b647683e1aaa4ed1eba",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "644cbe65648f1d6c687b3b647683e1aaa4ed1eba",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "644cbe65648f1d6c687b3b647683e1aaa4ed1eba",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "644cbe65648f1d6c687b3b647683e1aaa4ed1eba",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "644cbe65648f1d6c687b3b647683e1aaa4ed1eba",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "a40bc270fb5ece62673f8a1196f57116d885c5eb",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "a40bc270fb5ece62673f8a1196f57116d885c5eb",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "a40bc270fb5ece62673f8a1196f57116d885c5eb",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "a40bc270fb5ece62673f8a1196f57116d885c5eb",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "a40bc270fb5ece62673f8a1196f57116d885c5eb",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "a40bc270fb5ece62673f8a1196f57116d885c5eb",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "sequentialthinking": "schema"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "sequentialthinking"
+    ],
+    "P2": [
+     "sequentialthinking"
+    ],
+    "P3": [
+     "sequentialthinking"
+    ],
+    "P4": [
+     "sequentialthinking"
+    ],
+    "P3m": [
+     "sequentialthinking"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "a40bc270fb5ece62673f8a1196f57116d885c5eb",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "c003d0d807409b22fa640d1f8e11f38f15755721",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "c003d0d807409b22fa640d1f8e11f38f15755721",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "fetch": "annotations+schema"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "fetch"
+    ],
+    "P2": [
+     "fetch"
+    ],
+    "P3": [
+     "fetch"
+    ],
+    "P4": [
+     "fetch"
+    ],
+    "P3m": [
+     "fetch"
+    ],
+    "PA": [
+     "fetch"
+    ]
+   }
+  },
+  {
+   "commit": "c003d0d807409b22fa640d1f8e11f38f15755721",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "create_directory": "schema",
+    "directory_tree": "schema",
+    "edit_file": "schema",
+    "get_file_info": "schema",
+    "list_allowed_directories": "schema",
+    "list_directory": "schema",
+    "list_directory_with_sizes": "schema",
+    "move_file": "schema",
+    "read_file": "schema",
+    "read_media_file": "schema",
+    "read_multiple_files": "schema",
+    "read_text_file": "schema",
+    "search_files": "schema",
+    "write_file": "schema"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ],
+    "P2": [
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ],
+    "P3": [
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ],
+    "P4": [
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "c003d0d807409b22fa640d1f8e11f38f15755721",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "git_add": "schema",
+    "git_show": "desc-wording"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "git_add",
+     "git_show"
+    ],
+    "P2": [
+     "git_add"
+    ],
+    "P3": [
+     "git_add",
+     "git_show"
+    ],
+    "P4": [
+     "git_add"
+    ],
+    "P3m": [
+     "git_add",
+     "git_show"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "c003d0d807409b22fa640d1f8e11f38f15755721",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "create_entities": "desc-wording+schema",
+    "search_nodes": "schema"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "create_entities",
+     "search_nodes"
+    ],
+    "P2": [
+     "create_entities",
+     "search_nodes"
+    ],
+    "P3": [
+     "create_entities",
+     "search_nodes"
+    ],
+    "P4": [
+     "create_entities",
+     "search_nodes"
+    ],
+    "P3m": [
+     "create_entities",
+     "search_nodes"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "c003d0d807409b22fa640d1f8e11f38f15755721",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "sequentialthinking": "annotations+schema"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "sequentialthinking"
+    ],
+    "P2": [
+     "sequentialthinking"
+    ],
+    "P3": [
+     "sequentialthinking"
+    ],
+    "P4": [
+     "sequentialthinking"
+    ],
+    "P3m": [
+     "sequentialthinking"
+    ],
+    "PA": [
+     "sequentialthinking"
+    ]
+   }
+  },
+  {
+   "commit": "c003d0d807409b22fa640d1f8e11f38f15755721",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "51b6382a3e827aceb6bce430b1208d69b93d95ea",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [
+    "get-header-params",
+    "trigger-list-changed",
+    "trigger-log-messages",
+    "trigger-resource-update"
+   ],
+   "removed": [
+    "simulate-research-query"
+   ],
+   "changes": {
+    "echo": "schema",
+    "get-annotated-message": "schema",
+    "get-env": "schema",
+    "get-resource-links": "schema",
+    "get-resource-reference": "schema",
+    "get-structured-content": "schema",
+    "get-sum": "schema",
+    "get-tiny-image": "schema",
+    "gzip-file-as-resource": "desc-wording+schema",
+    "toggle-simulated-logging": "desc-wording+schema",
+    "toggle-subscriber-updates": "desc-wording+schema",
+    "trigger-long-running-operation": "schema"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "echo",
+     "get-annotated-message",
+     "get-env",
+     "get-resource-links",
+     "get-resource-reference",
+     "get-structured-content",
+     "get-sum",
+     "get-tiny-image",
+     "gzip-file-as-resource",
+     "toggle-simulated-logging",
+     "toggle-subscriber-updates",
+     "trigger-long-running-operation"
+    ],
+    "P2": [
+     "echo",
+     "get-annotated-message",
+     "get-env",
+     "get-resource-links",
+     "get-resource-reference",
+     "get-structured-content",
+     "get-sum",
+     "get-tiny-image",
+     "gzip-file-as-resource",
+     "toggle-simulated-logging",
+     "toggle-subscriber-updates",
+     "trigger-long-running-operation"
+    ],
+    "P3": [
+     "echo",
+     "get-annotated-message",
+     "get-env",
+     "get-resource-links",
+     "get-resource-reference",
+     "get-structured-content",
+     "get-sum",
+     "get-tiny-image",
+     "gzip-file-as-resource",
+     "toggle-simulated-logging",
+     "toggle-subscriber-updates",
+     "trigger-long-running-operation"
+    ],
+    "P4": [
+     "echo",
+     "get-annotated-message",
+     "get-env",
+     "get-resource-links",
+     "get-resource-reference",
+     "get-structured-content",
+     "get-sum",
+     "get-tiny-image",
+     "gzip-file-as-resource",
+     "toggle-simulated-logging",
+     "toggle-subscriber-updates",
+     "trigger-long-running-operation"
+    ],
+    "P3m": [
+     "gzip-file-as-resource",
+     "toggle-simulated-logging",
+     "toggle-subscriber-updates"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "51b6382a3e827aceb6bce430b1208d69b93d95ea",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "fetch": "desc-wording"
+   },
+   "category": "description wording only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "fetch"
+    ],
+    "P2": [
+     "fetch"
+    ],
+    "P3": [
+     "fetch"
+    ],
+    "P4": [
+     "fetch"
+    ],
+    "P3m": [
+     "fetch"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "51b6382a3e827aceb6bce430b1208d69b93d95ea",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "create_directory": "display-only",
+    "directory_tree": "display-only",
+    "edit_file": "display-only",
+    "get_file_info": "display-only",
+    "list_allowed_directories": "display-only",
+    "list_directory": "display-only",
+    "list_directory_with_sizes": "display-only",
+    "move_file": "display-only",
+    "read_file": "display-only",
+    "read_media_file": "display-only",
+    "read_multiple_files": "display-only",
+    "read_text_file": "display-only",
+    "search_files": "display-only",
+    "write_file": "display-only"
+   },
+   "category": "title/icons only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "51b6382a3e827aceb6bce430b1208d69b93d95ea",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "git_add": "schema-metadata",
+    "git_branch": "schema-metadata",
+    "git_checkout": "schema-metadata",
+    "git_commit": "schema-metadata",
+    "git_create_branch": "schema-metadata",
+    "git_diff": "schema-metadata",
+    "git_diff_staged": "schema-metadata",
+    "git_diff_unstaged": "schema-metadata",
+    "git_log": "schema-metadata",
+    "git_reset": "schema-metadata",
+    "git_show": "schema-metadata",
+    "git_status": "schema-metadata"
+   },
+   "category": "schema metadata only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "git_add",
+     "git_branch",
+     "git_checkout",
+     "git_commit",
+     "git_create_branch",
+     "git_diff",
+     "git_diff_staged",
+     "git_diff_unstaged",
+     "git_log",
+     "git_reset",
+     "git_show",
+     "git_status"
+    ],
+    "P2": [
+     "git_add",
+     "git_branch",
+     "git_checkout",
+     "git_commit",
+     "git_create_branch",
+     "git_diff",
+     "git_diff_staged",
+     "git_diff_unstaged",
+     "git_log",
+     "git_reset",
+     "git_show",
+     "git_status"
+    ],
+    "P3": [
+     "git_add",
+     "git_branch",
+     "git_checkout",
+     "git_commit",
+     "git_create_branch",
+     "git_diff",
+     "git_diff_staged",
+     "git_diff_unstaged",
+     "git_log",
+     "git_reset",
+     "git_show",
+     "git_status"
+    ],
+    "P4": [
+     "git_add",
+     "git_branch",
+     "git_checkout",
+     "git_commit",
+     "git_create_branch",
+     "git_diff",
+     "git_diff_staged",
+     "git_diff_unstaged",
+     "git_log",
+     "git_reset",
+     "git_show",
+     "git_status"
+    ],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "51b6382a3e827aceb6bce430b1208d69b93d95ea",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "add_observations": "schema",
+    "create_entities": "schema",
+    "create_relations": "schema",
+    "delete_entities": "schema",
+    "delete_observations": "schema",
+    "delete_relations": "schema",
+    "open_nodes": "schema",
+    "read_graph": "schema",
+    "search_nodes": "schema"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "P2": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "P3": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "P4": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "51b6382a3e827aceb6bce430b1208d69b93d95ea",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "sequentialthinking": "schema"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "sequentialthinking"
+    ],
+    "P2": [
+     "sequentialthinking"
+    ],
+    "P3": [
+     "sequentialthinking"
+    ],
+    "P4": [
+     "sequentialthinking"
+    ],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "51b6382a3e827aceb6bce430b1208d69b93d95ea",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "convert_time": "schema",
+    "get_current_time": "schema"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "convert_time",
+     "get_current_time"
+    ],
+    "P2": [
+     "convert_time",
+     "get_current_time"
+    ],
+    "P3": [
+     "convert_time",
+     "get_current_time"
+    ],
+    "P4": [
+     "convert_time",
+     "get_current_time"
+    ],
+    "P3m": [
+     "convert_time",
+     "get_current_time"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "ef9808f71090d0db3eda99e2af2ba78f1086f4fb",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "ef9808f71090d0db3eda99e2af2ba78f1086f4fb",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "ef9808f71090d0db3eda99e2af2ba78f1086f4fb",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "ef9808f71090d0db3eda99e2af2ba78f1086f4fb",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "ef9808f71090d0db3eda99e2af2ba78f1086f4fb",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "ef9808f71090d0db3eda99e2af2ba78f1086f4fb",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "sequentialthinking": "schema"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "sequentialthinking"
+    ],
+    "P2": [
+     "sequentialthinking"
+    ],
+    "P3": [
+     "sequentialthinking"
+    ],
+    "P4": [
+     "sequentialthinking"
+    ],
+    "P3m": [
+     "sequentialthinking"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "ef9808f71090d0db3eda99e2af2ba78f1086f4fb",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "194cc86e3ae6400958555bd4116849d822d69263",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "get-env": "desc-wording"
+   },
+   "category": "description wording only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "get-env"
+    ],
+    "P2": [],
+    "P3": [
+     "get-env"
+    ],
+    "P4": [],
+    "P3m": [
+     "get-env"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "194cc86e3ae6400958555bd4116849d822d69263",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "194cc86e3ae6400958555bd4116849d822d69263",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "get_file_info": "desc-wording"
+   },
+   "category": "description wording only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "get_file_info"
+    ],
+    "P2": [],
+    "P3": [
+     "get_file_info"
+    ],
+    "P4": [],
+    "P3m": [
+     "get_file_info"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "194cc86e3ae6400958555bd4116849d822d69263",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "git_create_branch": "desc-wording"
+   },
+   "category": "description wording only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "git_create_branch"
+    ],
+    "P2": [
+     "git_create_branch"
+    ],
+    "P3": [
+     "git_create_branch"
+    ],
+    "P4": [
+     "git_create_branch"
+    ],
+    "P3m": [
+     "git_create_branch"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "194cc86e3ae6400958555bd4116849d822d69263",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "194cc86e3ae6400958555bd4116849d822d69263",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "194cc86e3ae6400958555bd4116849d822d69263",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "36380287ed3b15d115b55f546617d723072b1296",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "echo": "display-only",
+    "get-annotated-message": "display-only",
+    "get-env": "display-only",
+    "get-header-params": "display-only",
+    "get-resource-links": "display-only",
+    "get-resource-reference": "display-only",
+    "get-structured-content": "display-only",
+    "get-sum": "display-only",
+    "get-tiny-image": "display-only",
+    "gzip-file-as-resource": "display-only",
+    "toggle-simulated-logging": "display-only",
+    "toggle-subscriber-updates": "display-only",
+    "trigger-list-changed": "display-only",
+    "trigger-log-messages": "display-only",
+    "trigger-long-running-operation": "display-only",
+    "trigger-resource-update": "display-only"
+   },
+   "category": "title/icons only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "36380287ed3b15d115b55f546617d723072b1296",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "fetch": "desc-wording+schema"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "fetch"
+    ],
+    "P2": [
+     "fetch"
+    ],
+    "P3": [
+     "fetch"
+    ],
+    "P4": [
+     "fetch"
+    ],
+    "P3m": [
+     "fetch"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "36380287ed3b15d115b55f546617d723072b1296",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [
+    "append_file",
+    "copy_file"
+   ],
+   "removed": [],
+   "changes": {
+    "directory_tree": "annotations+desc-wording+schema",
+    "edit_file": "desc-wording",
+    "get_file_info": "annotations",
+    "list_allowed_directories": "annotations",
+    "list_directory": "annotations",
+    "list_directory_with_sizes": "annotations",
+    "read_file": "annotations+schema",
+    "read_media_file": "annotations",
+    "read_multiple_files": "annotations",
+    "read_text_file": "annotations+schema",
+    "search_files": "annotations+desc-wording"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files"
+    ],
+    "P2": [
+     "directory_tree",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files"
+    ],
+    "P3": [
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files"
+    ],
+    "P4": [
+     "directory_tree",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files"
+    ],
+    "P3m": [
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files"
+    ],
+    "PA": [
+     "directory_tree",
+     "get_file_info",
+     "list_allowed_directories",
+     "list_directory",
+     "list_directory_with_sizes",
+     "read_file",
+     "read_media_file",
+     "read_multiple_files",
+     "read_text_file",
+     "search_files"
+    ]
+   }
+  },
+  {
+   "commit": "36380287ed3b15d115b55f546617d723072b1296",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [
+    "git_merge",
+    "git_remote"
+   ],
+   "removed": [],
+   "changes": {
+    "git_diff": "desc-wording"
+   },
+   "category": "description wording only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "git_diff"
+    ],
+    "P2": [],
+    "P3": [
+     "git_diff"
+    ],
+    "P4": [],
+    "P3m": [
+     "git_diff"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "36380287ed3b15d115b55f546617d723072b1296",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "add_observations": "annotations",
+    "create_entities": "annotations",
+    "create_relations": "annotations",
+    "open_nodes": "desc-wording+schema",
+    "read_graph": "desc-wording+schema",
+    "search_nodes": "desc-wording+schema"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "P2": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "P3": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "P4": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "P3m": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "open_nodes",
+     "read_graph",
+     "search_nodes"
+    ],
+    "PA": [
+     "add_observations",
+     "create_entities",
+     "create_relations"
+    ]
+   }
+  },
+  {
+   "commit": "36380287ed3b15d115b55f546617d723072b1296",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "sequentialthinking": "desc-wording"
+   },
+   "category": "description wording only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "sequentialthinking"
+    ],
+    "P2": [],
+    "P3": [
+     "sequentialthinking"
+    ],
+    "P4": [],
+    "P3m": [
+     "sequentialthinking"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "36380287ed3b15d115b55f546617d723072b1296",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [
+    "get_time_ago"
+   ],
+   "removed": [],
+   "changes": {
+    "convert_time": "desc-wording+schema",
+    "get_current_time": "desc-wording+schema"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "convert_time",
+     "get_current_time"
+    ],
+    "P2": [
+     "convert_time",
+     "get_current_time"
+    ],
+    "P3": [
+     "convert_time",
+     "get_current_time"
+    ],
+    "P4": [
+     "convert_time",
+     "get_current_time"
+    ],
+    "P3m": [
+     "convert_time",
+     "get_current_time"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "e1dc4b18dbb948921da37f3d4224a628730b43b0",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "get-resource-reference": "desc-wording"
+   },
+   "category": "description wording only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "get-resource-reference"
+    ],
+    "P2": [
+     "get-resource-reference"
+    ],
+    "P3": [
+     "get-resource-reference"
+    ],
+    "P4": [
+     "get-resource-reference"
+    ],
+    "P3m": [
+     "get-resource-reference"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "e1dc4b18dbb948921da37f3d4224a628730b43b0",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "e1dc4b18dbb948921da37f3d4224a628730b43b0",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "append_file": "desc-wording",
+    "create_directory": "desc-wording",
+    "directory_tree": "desc-wording",
+    "edit_file": "desc-wording",
+    "get_file_info": "desc-wording",
+    "list_directory": "desc-wording",
+    "list_directory_with_sizes": "desc-wording",
+    "move_file": "desc-wording",
+    "read_file": "desc-wording",
+    "read_media_file": "desc-wording",
+    "read_text_file": "desc-wording",
+    "search_files": "desc-wording",
+    "write_file": "desc-wording"
+   },
+   "category": "description wording only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "append_file",
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ],
+    "P2": [
+     "append_file",
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ],
+    "P3": [
+     "append_file",
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ],
+    "P4": [
+     "append_file",
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ],
+    "P3m": [
+     "append_file",
+     "create_directory",
+     "directory_tree",
+     "edit_file",
+     "get_file_info",
+     "list_directory",
+     "list_directory_with_sizes",
+     "move_file",
+     "read_file",
+     "read_media_file",
+     "read_text_file",
+     "search_files",
+     "write_file"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "e1dc4b18dbb948921da37f3d4224a628730b43b0",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "git_log": "desc-wording+schema"
+   },
+   "category": "schema/annotation change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "git_log"
+    ],
+    "P2": [
+     "git_log"
+    ],
+    "P3": [
+     "git_log"
+    ],
+    "P4": [
+     "git_log"
+    ],
+    "P3m": [
+     "git_log"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "e1dc4b18dbb948921da37f3d4224a628730b43b0",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "add_observations": "desc-wording",
+    "create_entities": "desc-wording",
+    "create_relations": "desc-wording",
+    "delete_entities": "desc-wording",
+    "delete_observations": "desc-wording",
+    "delete_relations": "desc-wording"
+   },
+   "category": "description wording only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations"
+    ],
+    "P2": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_observations"
+    ],
+    "P3": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations"
+    ],
+    "P4": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_observations"
+    ],
+    "P3m": [
+     "add_observations",
+     "create_entities",
+     "create_relations",
+     "delete_entities",
+     "delete_observations",
+     "delete_relations"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "e1dc4b18dbb948921da37f3d4224a628730b43b0",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "e1dc4b18dbb948921da37f3d4224a628730b43b0",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "c799c8552b0f27b7a33a7b9233773da144dddcf5",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "c799c8552b0f27b7a33a7b9233773da144dddcf5",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "c799c8552b0f27b7a33a7b9233773da144dddcf5",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "c799c8552b0f27b7a33a7b9233773da144dddcf5",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "git_remote": "desc-wording"
+   },
+   "category": "description wording only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "git_remote"
+    ],
+    "P2": [],
+    "P3": [
+     "git_remote"
+    ],
+    "P4": [],
+    "P3m": [
+     "git_remote"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "c799c8552b0f27b7a33a7b9233773da144dddcf5",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "c799c8552b0f27b7a33a7b9233773da144dddcf5",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "c799c8552b0f27b7a33a7b9233773da144dddcf5",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "b502fd9fc711de7285977396db3b8a732d1c9f64",
+   "server": "everything",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "b502fd9fc711de7285977396db3b8a732d1c9f64",
+   "server": "fetch",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "b502fd9fc711de7285977396db3b8a732d1c9f64",
+   "server": "filesystem",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "b502fd9fc711de7285977396db3b8a732d1c9f64",
+   "server": "git",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {
+    "git_log": "desc-wording"
+   },
+   "category": "description wording only",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [
+     "git_log"
+    ],
+    "P2": [
+     "git_log"
+    ],
+    "P3": [
+     "git_log"
+    ],
+    "P4": [],
+    "P3m": [
+     "git_log"
+    ],
+    "PA": []
+   }
+  },
+  {
+   "commit": "b502fd9fc711de7285977396db3b8a732d1c9f64",
+   "server": "memory",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "b502fd9fc711de7285977396db3b8a732d1c9f64",
+   "server": "sequentialthinking",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  },
+  {
+   "commit": "b502fd9fc711de7285977396db3b8a732d1c9f64",
+   "server": "time",
+   "heuristic_classes": [],
+   "added": [],
+   "removed": [],
+   "changes": {},
+   "category": "no served change",
+   "reprompt_tools": {
+    "P0": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "P4": [],
+    "P3m": [],
+    "PA": []
+   }
+  }
+ ]
+}

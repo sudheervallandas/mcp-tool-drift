@@ -1,15 +1,35 @@
-== raw proxy 2026-12-26T23:57:26-06:00
+== raw proxy 2026-12-27T01:08:08-06:00
 exit 0
-== proxy probe_openai_agents.py 2026-12-27T00:00:00-06:00
+== proxy[relist] probe_openai_agents.py 2026-12-27T01:11:58-06:00
 exit 0
-== proxy probe_pydantic_ai.py 2026-12-27T00:05:45-06:00
+== proxy[relist] probe_pydantic_ai.py 2026-12-27T01:17:41-06:00
 exit 0
-== proxy probe_agent_framework.py 2026-12-27T00:09:05-06:00
+== proxy[relist] probe_agent_framework.py 2026-12-27T01:21:00-06:00
 exit 0
-== proxy probe_google_adk.py 2026-12-27T00:12:51-06:00
+== proxy[relist] probe_google_adk.py 2026-12-27T01:24:33-06:00
 exit 0
-== proxy probe_langchain.py 2026-12-27T00:17:35-06:00
+== proxy[relist] probe_langchain.py 2026-12-27T01:29:04-06:00
 exit 0
-== bench 2026-12-27T00:21:47-06:00
+== proxy[cached-notify] probe_openai_agents.py 2026-12-27T01:32:58-06:00
 exit 0
-done 2026-12-27T00:22:01-06:00
+== proxy[cached-notify] probe_pydantic_ai.py 2026-12-27T01:38:32-06:00
+exit 0
+== proxy[cached-notify] probe_agent_framework.py 2026-12-27T01:41:49-06:00
+exit 0
+== proxy[cached-notify] probe_google_adk.py 2026-12-27T01:45:24-06:00
+exit 0
+== proxy[cached-notify] probe_langchain.py 2026-12-27T01:49:51-06:00
+exit 0
+== proxy[cached] probe_openai_agents.py 2026-12-27T01:53:47-06:00
+exit 0
+== proxy[cached] probe_pydantic_ai.py 2026-12-27T01:59:27-06:00
+exit 0
+== proxy[cached] probe_agent_framework.py 2026-12-27T02:02:42-06:00
+exit 0
+== proxy[cached] probe_google_adk.py 2026-12-27T02:06:16-06:00
+exit 0
+== proxy[cached] probe_langchain.py 2026-12-27T02:10:44-06:00
+exit 0
+== bench 2026-12-27T02:14:52-06:00
+exit 0
+done 2026-12-27T02:15:08-06:00
